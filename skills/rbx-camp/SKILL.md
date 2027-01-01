@@ -1,29 +1,29 @@
 ---
 name: rbx-camp
-description: "Guider le placement d’une tente avec aperçu local, grille de terrain et arbitrage serveur des collisions."
+description: "Guide tent placement with a local preview, ground grid and server-side collision arbitration."
 ---
 
-# Monter une tente à plusieurs
+# Place a tent in multiplayer
 
-> « Montre où poser la tente et explique les emplacements refusés. »
+> "Show where to pitch the tent and why placement is rejected."
 
-## Intervention
+## Workflow
 
-1. Dans StarterPlayerScripts, projette le curseur vers le sol avec Workspace:Raycast ; exclus avatar et aperçu. Affiche une silhouette sans collision ni requête et un libellé précis : trop loin, pente, occupé ou poser. Prévois Confirmer et Annuler.
-2. Dans ce prototype plat, arrondis X et Z à des cellules de 8 studs. Envoie seulement les deux indices entiers. Le serveur limite le débit, vérifie personnage vivant, parcelle et inventaire puis appelle Cell(i, j, root.Position.X, root.Position.Z).
-3. À partir des coordonnées renvoyées, sonde le sol au centre et aux quatre coins. Refuse trou, étage interdit, dénivelé excessif ou distance 3D hors limite. Déduis pivot et volume du modèle serveur, jamais de l’aperçu.
-4. Vérifie le volume avec GetPartBoundsInBox et OverlapParams, hors support autorisé. Réserve toutes les cases couvertes sans suspension entre contrôle et écriture. Décompte un kit, pose le modèle serveur ; restitue kit et réservations si échec.
-5. Envoie la décision au client, supprime l’aperçu à l’acceptation ou à l’annulation, sans masquer le motif de refus. Libère les cases au démontage serveur.
+1. In StarterPlayerScripts, project the cursor onto the ground using Workspace:Raycast, excluding the avatar and preview. Show a non-colliding, non-queryable ghost and a clear status: too far, too steep, occupied or ready. Offer Confirm and Cancel.
+2. For the flat prototype, snap X and Z to 8-stud cells. Send only two integer indices. The server rate-limits requests, verifies that the character is alive, checks the plot and inventory, then calls `Cell(i, j, root.Position.X, root.Position.Z)`.
+3. Probe the ground at the center and four corners of the returned cell. Reject holes, forbidden floors, excessive elevation changes and out-of-range 3D distance. Derive the pivot and volume from the server model, never from the preview.
+4. Check the volume with GetPartBoundsInBox and OverlapParams, excluding the supporting surface. Reserve every covered cell without yielding between check and write. Consume one kit and place the server model. On failure, return the kit and release the reservations.
+5. Return the decision, remove the preview on acceptance or cancellation, and make the rejection reason visible. Release cells on server-side dismantling.
 
-**Piège :** Cell ne valide que le plan XZ ; ne jamais confondre son résultat avec une autorisation finale.
+**Pitfall:** Cell validates only XZ; its result is not final permission.
 
-## Preuve attendue
+## Acceptance criteria
 
-Deux joueurs valident la même case : exactement une tente et un seul kit consommé. Répète au bord du pont, au-dessus d’une autre plateforme et avec deux cases voisines dont les toiles se chevauchent.
+Two players confirm the same cell: exactly one tent and one kit consumed. Repeat at a bridge edge, above a second platform and with neighboring cells whose canopies overlap.
 
-## Ressources
+## Resources
 
 - [Roblox · raycasting](https://create.roblox.com/docs/workspace/raycasting)
 - [Roblox · WorldRoot](https://create.roblox.com/docs/reference/engine/classes/WorldRoot)
 - [Roblox · client-server-boundary](https://create.roblox.com/docs/scripting/security/client-server-boundary)
-- [Module Luau à adapter](scripts/Cell.luau)
+- [Adaptable Luau module](scripts/Cell.luau)

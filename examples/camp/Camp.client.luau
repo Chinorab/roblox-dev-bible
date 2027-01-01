@@ -1,12 +1,12 @@
--- LocalScript → StarterPlayerScripts. Incliner la caméra vers le sol au centre de l'écran.
+-- LocalScript → StarterPlayerScripts. Tilt the camera toward the ground at screen center.
 local Players = game:GetService("Players")
 local Storage = game:GetService("ReplicatedStorage")
 local Run = game:GetService("RunService")
 local player = Players.LocalPlayer
-local remote = Storage:WaitForChild("CampRequest", 15) or error("Vérifier Output côté serveur")
+local remote = Storage:WaitForChild("CampRequest", 15) or error("Check server Output")
 local Cell = require(Storage:WaitForChild("Cell"))
 local gui = Instance.new("ScreenGui")
-gui.Name = "AtelierCamp"
+gui.Name = "CampLab"
 gui.ResetOnSpawn = false
 gui.Parent = player:WaitForChild("PlayerGui")
 local function button(text, position)
@@ -21,8 +21,8 @@ local function button(text, position)
     b.Parent = gui
     return b
 end
-local confirm = button("Poser", 0.27)
-local cancel = button("Annuler", 0.73)
+local confirm = button("Place", 0.27)
+local cancel = button("Cancel", 0.73)
 local label = Instance.new("TextLabel")
 label.AnchorPoint = Vector2.new(0.5, 0)
 label.Position = UDim2.fromScale(0.5, 0.04)
@@ -33,7 +33,7 @@ label.TextSize = 17
 label.TextWrapped = true
 label.Parent = gui
 local preview = Instance.new("Part")
-preview.Name = "EmpreinteLocale"
+preview.Name = "LocalFootprint"
 preview.Anchored = true
 preview.CanCollide, preview.CanTouch, preview.CanQuery = false, false, false
 preview.Size = Vector3.new(6.4, 0.08, 6.4)
@@ -56,12 +56,12 @@ answer = remote.OnClientEvent:Connect(function(ok, reason)
     label.Text = reason
 end)
 cancel.Activated:Connect(function()
-    if os.clock() >= lockedUntil then finish("Aperçu fermé.") end
+    if os.clock() >= lockedUntil then finish("Preview closed.") end
 end)
 confirm.Activated:Connect(function()
     if i and os.clock() >= lockedUntil then
         lockedUntil = os.clock() + 3
-        label.Text = "Validation…"
+        label.Text = "Validating…"
         remote:FireServer(i, j)
     end
 end)
@@ -73,7 +73,7 @@ render = Run.RenderStepped:Connect(function()
     local cam = workspace.CurrentCamera
     local floor = workspace:FindFirstChild("Baseplate")
     i, j = nil, nil
-    local hint = "Vise le sol au centre de l’écran."
+    local hint = "Aim the center of the screen at the ground."
     if root and cam and floor then
         filter.ExcludeInstances = {avatar}
         local hit = workspace:Raycast(cam.CFrame.Position, cam.CFrame.LookVector * 120, filter)
@@ -84,9 +84,9 @@ render = Run.RenderStepped:Connect(function()
             local key = Cell(a, b, p.X, p.Z)
             if key and (p - location).Magnitude <= 16 then
                 i, j = a, b
-                hint = "Case " .. key .. " • Poser pour vérifier la place"
+                hint = "Cell " .. key .. " • Place to check availability"
             else
-                hint = "Rapproche-toi ou reviens vers le centre."
+                hint = "Move closer or back toward the center."
             end
             preview.Position = location + Vector3.new(0, 0.05, 0)
             preview.Color = if key and i then Color3.fromRGB(50, 201, 171) else Color3.fromRGB(242, 105, 75)

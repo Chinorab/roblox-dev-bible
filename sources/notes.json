@@ -3,360 +3,360 @@
     "id": "B3bZHRfnwdo",
     "t": 87,
     "api": "AnimationTrack",
-    "title": "Un contact, un bruit",
-    "idea": "Faire partir le son au contact du pied, pas à intervalles fixes. Pour une animation non modifiable, conserver les instants de contact dans une table par piste.",
-    "test": "Traverser bois, métal puis neige et sauter. On doit entendre trois timbres, aucun pas en l’air et aucun doublon au retour au sol.",
-    "skill": "pas"
+    "title": "One footfall, one sound",
+    "idea": "Trigger audio when the foot lands, not on a fixed timer. If you cannot edit the animation, keep a table of contact times for each track.",
+    "test": "Walk from wood to metal to snow, then jump. Listen for three distinct surfaces, silence in the air and no duplicate step on landing.",
+    "skill": "footsteps"
   },
   {
     "id": "N7n1xb3ucGU",
     "t": 571,
     "api": "IKControl",
-    "title": "Jambes R15 sans glissement",
-    "idea": "Dans Blender, séparer la cible du pied et la direction du genou. Le contrôle ne doit pas introduire une nouvelle articulation dans le squelette exporté.",
-    "test": "Déplacer le bassin au-dessus de deux appuis fixes. Sur l’animation réimportée, les genoux ne se retournent pas.",
+    "title": "Plant R15 feet with IK",
+    "idea": "In Blender, use separate controls for foot position and knee direction. Keep control bones out of the exported joint hierarchy.",
+    "test": "Move the hips above two planted feet. Reimport the animation and check that neither knee flips.",
     "skill": "ik"
   },
   {
     "id": "QYpRCc1zBlI",
     "t": 211,
     "api": "PVInstance",
-    "title": "Un monde sans bord visible",
-    "idea": "Boucler une zone finie en reportant le dépassement sur le bord opposé. Conserver l’orientation et la vitesse au passage.",
-    "test": "Traverser la jonction en diagonale puis à reculons. Vérifier les traces, la caméra et le second joueur, pas seulement la position.",
+    "title": "Hide the edge of a looping world",
+    "idea": "Wrap a finite area by carrying the distance past one boundary over to the opposite side. Preserve orientation and velocity.",
+    "test": "Cross the seam diagonally, then backwards. Check trails, camera continuity and what another player sees.",
     "skill": "stream"
   },
   {
     "id": "FsLTH64iWPw",
     "t": 302,
     "api": "Camera",
-    "title": "Composer une scène 2,5D",
-    "idea": "Distinguer le plan jouable des plans d’habillage. La profondeur se lit par la netteté, le contraste et le déplacement relatif du décor.",
-    "test": "Sur deux formats d’écran, traverser l’avant-plan. Le personnage reste lisible et le décor ne gêne pas les collisions.",
+    "title": "Compose a 2.5D scene",
+    "idea": "Separate the playable plane from decorative layers. Convey depth through focus, contrast and relative motion.",
+    "test": "Cross behind a foreground element at two aspect ratios. The character should stay readable and the scenery should not block movement.",
     "skill": "camera"
   },
   {
     "id": "kM1bDKESdvM",
     "t": 448,
     "api": "Accessory",
-    "title": "Fiabiliser le transfert Blender",
-    "idea": "Tester la chaîne d’import sur un mannequin minimal avant le personnage complet. Les accessoires sont un contrôle à part entière.",
-    "test": "Importer le même avatar avec puis sans un accessoire. Localiser la première étape où son orientation diverge.",
+    "title": "Test the Blender round trip",
+    "idea": "Start with a bare rig before moving a complete character between tools. Test accessories separately.",
+    "test": "Import the same avatar with and without a single accessory. Find the first stage where its orientation changes.",
     "skill": "import"
   },
   {
     "id": "2XP882xARSQ",
     "t": 512,
     "api": "BindableEvent",
-    "title": "Prototyper une interaction coopérative",
-    "idea": "Séparer le déclencheur du mécanisme et l’effet visible. La même entrée peut alors commander une porte ou une lampe.",
-    "test": "Faire intervenir deux joueurs presque simultanément : une seule transition est retenue et chacun voit le même résultat.",
+    "title": "Build a cooperative interaction",
+    "idea": "Keep the trigger, the mechanism and its visible effect separate. The same input can then operate a door or a lamp.",
+    "test": "Have two players activate a switch almost simultaneously. Only one transition should occur, with the same result on both screens.",
     "skill": "camp"
   },
   {
     "id": "4BDNkXHGBG0",
     "t": 186,
     "api": "Animator",
-    "title": "Exporter le mouvement, pas les contraintes",
-    "idea": "Calculer les poses finales sur les articulations exportables avant de retirer les contrôles du rig de travail.",
-    "test": "Dans une copie, désactiver les contraintes après cuisson. Comparer les contacts des pieds aux mêmes images clés.",
+    "title": "Export motion, not constraints",
+    "idea": "Bake the final poses onto exportable joints before removing the controls from a working copy of the rig.",
+    "test": "Disable constraints on the baked copy. Compare foot contacts at the same keyframes before and after import.",
     "skill": "animation"
   },
   {
     "id": "awH9TlwM6d4",
     "t": 408,
     "api": "ParticleEmitter",
-    "title": "Faire tomber la pluie au bon endroit",
-    "idea": "Estimer la hauteur disponible sous un toit en tenant compte de la direction de la pluie. Les éclaboussures appartiennent à la surface touchée.",
-    "test": "Marcher sous un auvent puis sortir. Vérifier les bords par vent latéral et l’absence de gouttes à l’intérieur.",
-    "skill": "pluie"
+    "title": "Keep rain outside",
+    "idea": "Account for rain direction when calculating clearance under a roof. Place splashes at the surface the drops hit.",
+    "test": "Walk under an awning and back out. Check the edges in a crosswind and look for stray indoor droplets.",
+    "skill": "rain"
   },
   {
     "id": "gu1iPJmyMgA",
     "t": 716,
     "api": "Model",
-    "title": "Construire par paramètres",
-    "idea": "Conserver les dimensions et les répétitions comme paramètres de conception plutôt que dupliquer les corrections géométriques.",
-    "test": "Changer la largeur de trois variantes et contrôler l’alignement des raccords ainsi que la collision.",
+    "title": "Build with parameters",
+    "idea": "Keep dimensions and repetition counts editable instead of manually correcting each copy of a shape.",
+    "test": "Change the width of three variants. Check seams and collision geometry on all three.",
     "skill": "import"
   },
   {
     "id": "nmJtH4a5xPQ",
     "t": 434,
     "api": "Bone",
-    "title": "Protéger les articulations d’un avatar",
-    "idea": "Contrôler la hiérarchie et l’objet actif avant toute fusion dans Blender. Les données faciales peuvent se perdre lors de cette étape.",
-    "test": "Comparer une rotation de clavicule et une expression avant et après export sur un modèle de test.",
+    "title": "Preserve avatar joints",
+    "idea": "Check the hierarchy and active object before joining meshes in Blender. Joining in the wrong order can strip facial animation data.",
+    "test": "Compare a clavicle rotation and one facial expression before and after exporting a test character.",
     "skill": "ik"
   },
   {
     "id": "-DJy_CfK2Vk",
     "t": 92,
     "api": "RunService",
-    "title": "Séparer simulation et présentation",
-    "idea": "Sur un projet compatible avec la simulation autoritaire, distinguer la règle de consommation du carburant de la jauge et des effets. Vérifier les fonctionnalités disponibles dans Studio.",
-    "test": "Avec latence, épuiser le réservoir. L’effet disparaît quand la simulation le décide, sans se rejouer à chaque correction.",
-    "skill": "multi"
+    "title": "Separate simulation from presentation",
+    "idea": "In an experience that supports server authority, keep fuel consumption separate from the gauge and visual effects. Check feature availability in Studio first.",
+    "test": "Run out of fuel under simulated latency. The effect should stop when the simulation says so, without replaying on every correction.",
+    "skill": "multiplayer"
   },
   {
     "id": "qx7T7EDPqPA",
     "t": 317,
     "api": "Camera",
-    "title": "Caméra vue du dessus",
-    "idea": "Donner à la caméra un cycle activation, rotation et restitution. Les boutons tactiles et les touches déclenchent la même action.",
-    "test": "Entrer deux fois en mode tactique, tourner puis sortir. Aucune commande ne reste active sur la caméra normale.",
+    "title": "Build a top-down camera",
+    "idea": "Give the camera an explicit activation, rotation and release cycle. Bind touch buttons and keyboard shortcuts to the same action.",
+    "test": "Enter tactical mode twice, rotate, then leave. No tactical control should affect the restored camera.",
     "skill": "camera"
   },
   {
     "id": "oemMqSgj7pw",
     "t": 274,
     "api": "TextLabel",
-    "title": "Dialogues faciles à modifier",
-    "idea": "Séparer les répliques, le rythme d’affichage et les animations. Une préférence de lecture ne doit pas réécrire les dialogues.",
-    "test": "Accélérer une phrase puis fermer le dialogue au milieu. Le texte précédent ne réapparaît pas à la réouverture.",
+    "title": "Make dialogue easy to edit",
+    "idea": "Separate dialogue content, typing speed and animation. A reading preference should not change the conversation itself.",
+    "test": "Speed up a line and close the dialogue halfway through. The old text must not resume when you reopen it.",
     "skill": "dialogue"
   },
   {
     "id": "hb14MxhZiOU",
     "t": 656,
     "api": "RunService",
-    "title": "Prévoir les corrections réseau",
-    "idea": "Distinguer la réaction locale immédiate de la décision qui fait foi. Un mouvement anticipé peut être corrigé sans redonner sa récompense.",
-    "test": "Comparer la même action sur deux clients avec latence. Observer les écarts de position puis leur résorption.",
-    "skill": "multi"
+    "title": "Handle network corrections",
+    "idea": "Separate immediate local feedback from the authoritative outcome. A predicted movement can be corrected without awarding its reward twice.",
+    "test": "Perform the same action with two clients under latency. Watch their positions diverge and converge.",
+    "skill": "multiplayer"
   },
   {
     "id": "uElRpN1ZQ-4",
     "t": 152,
     "api": "MeshPart",
-    "title": "Réimporter une porte sans la casser",
-    "idea": "Conserver la configuration d’import et des noms stables. Séparer la géométrie des contrôleurs et contraintes ajoutés dans Studio.",
-    "test": "Réimporter une porte redimensionnée dans une copie. Vérifier pivot, poignée, ancrages et ouverture.",
+    "title": "Reimport a door without breaking it",
+    "idea": "Keep stable names and import settings. Treat geometry and the controllers or constraints added in Studio as separate concerns.",
+    "test": "Reimport a resized door in a copy. Check the pivot, handle, anchoring and opening motion.",
     "skill": "import"
   },
   {
     "id": "m6zSJpk6neU",
     "t": 435,
     "api": "Stats",
-    "title": "Tester après la montée en température",
-    "idea": "Une minute sur un téléphone froid n’indique pas la performance d’une session longue. Rejouer le même parcours sur appareil réel.",
-    "test": "Mesurer les temps de trame au début puis au bout de quinze minutes, avec le même niveau graphique.",
+    "title": "Test a warm device",
+    "idea": "A minute on a cold phone tells you little about a long play session. Repeat the same route on real hardware.",
+    "test": "Measure frame times at the start and after fifteen minutes at the same graphics setting.",
     "skill": "mobile"
   },
   {
     "id": "Fg-Ksoa7b-s",
     "t": 110,
     "api": "InputAction",
-    "title": "Un verbe par commande",
-    "idea": "Rassembler clavier, manette et tactile autour d’une intention. Activer les commandes par contexte pour éviter deux actions simultanées.",
-    "test": "En ouvrant le menu pendant un déplacement, vérifier que valider un bouton ne déclenche pas aussi un saut.",
-    "skill": "entrees"
+    "title": "Name actions, not buttons",
+    "idea": "Map keyboard, gamepad and touch to a shared intent. Enable actions by context so a single input cannot trigger competing actions.",
+    "test": "Open the menu while moving. Confirming a button must not trigger a jump.",
+    "skill": "input"
   },
   {
     "id": "nlVpAZEkxgo",
     "t": 97,
     "api": "PathfindingService",
-    "title": "Un garde qui sait abandonner",
-    "idea": "Donner à chaque état une entrée, une sortie et des conditions de transition. Ne pas recalculer la patrouille à chaque image.",
-    "test": "Faire disparaître la cible au coin d’un mur. Le garde finit sa recherche et repart sans tourner en rond.",
-    "skill": "garde"
+    "title": "Give a guard a stopping rule",
+    "idea": "Define entry, exit and transition conditions for each state. Do not recalculate a patrol path every frame.",
+    "test": "Lose the target around a corner. The guard should finish searching and return to patrol without circling.",
+    "skill": "npc"
   },
   {
     "id": "ougjxNrDvQo",
     "t": 289,
     "api": "Workspace",
-    "title": "Penser aux clients incomplets",
-    "idea": "Une zone que le serveur connaît peut être absente du client avec le streaming. Ne pas confondre absence locale et destruction.",
-    "test": "Faire rejoindre un second joueur loin du premier, puis rapprocher les deux. Les objets deviennent utilisables sans attente infinie.",
+    "title": "Design for partial client worlds",
+    "idea": "Streaming can leave an area present on the server but absent on a client. Local absence does not prove an object was destroyed.",
+    "test": "Join with a second player far away, then approach each other. Objects should become usable without an endless wait.",
     "skill": "stream"
   },
   {
     "id": "Wwj8EkMWFhI",
     "t": 193,
     "api": "Model",
-    "title": "Distinguer silhouette et détail",
-    "idea": "Réserver les silhouettes lointaines aux repères utiles. Les accessoires minuscules n’ont pas besoin du même niveau de détail.",
-    "test": "Observer le trajet dans les deux sens : le point de destination reste identifiable avant le chargement des petits objets.",
+    "title": "Separate landmarks from detail",
+    "idea": "Preserve distant silhouettes that help players navigate. Small props do not need the same level of detail.",
+    "test": "Travel the route both ways. You should recognize the destination before the small props load.",
     "skill": "stream"
   },
   {
     "id": "fGaiAvh7Q-4",
     "t": 116,
     "api": "SpawnLocation",
-    "title": "Équilibrer une arène par le temps",
-    "idea": "Une arène n’a pas besoin d’être symétrique. Mesurer le délai d’accès au centre depuis chaque côté avant de décorer.",
-    "test": "Faire cinq départs de chaque côté à vitesse égale. Comparer les médianes et refaire les essais avec la mobilité réelle.",
-    "skill": "carte"
+    "title": "Balance an arena by travel time",
+    "idea": "An arena does not have to be symmetrical. Measure how long each side needs to reach the center before decorating.",
+    "test": "Run five starts per side at equal speed. Compare median times, then repeat with the actual movement abilities enabled.",
+    "skill": "map"
   },
   {
     "id": "T8XuL1CPEQI",
     "t": 54,
     "api": "Model",
-    "title": "Kit de construction modulaire",
-    "idea": "Ranger les modules par rôle : angle, ouverture, mur plein, couverture. Fixer un pas de grille et un pivot communs.",
-    "test": "Assembler un couloir puis remplacer une section par une porte sans déplacer les voisines.",
-    "skill": "carte"
+    "title": "Make a modular building kit",
+    "idea": "Group pieces by purpose: corners, openings, solid walls and cover. Agree on a grid size and pivot convention.",
+    "test": "Build a corridor and replace one segment with a doorway without moving either neighbor.",
+    "skill": "map"
   },
   {
     "id": "Iht0ddcLWFU",
     "t": 203,
     "api": "Camera",
-    "title": "Éviter le saut de caméra",
-    "idea": "Préparer le retour au contrôleur normal avant la fin d’une transition. La dernière pose de la cinématique doit rejoindre la pose réellement attendue.",
-    "test": "Interrompre la transition par une réapparition. La caméra suit le nouveau personnage, sans rester scriptée.",
+    "title": "Prevent camera snap",
+    "idea": "Prepare the handoff to the normal camera controller before the transition ends. Match the final cinematic pose to the expected gameplay pose.",
+    "test": "Respawn during the transition. The camera should follow the new character instead of staying in script control.",
     "skill": "camera"
   },
   {
     "id": "OCUZKJJR-TE",
     "t": 499,
     "api": "ServerStorage",
-    "title": "Réduire ce qui arrive au client",
-    "idea": "Distinguer les sons et modèles dont le client a immédiatement besoin des réserves qui peuvent rester sur le serveur.",
-    "test": "Comparer la mémoire du client avant et après déplacement du contenu non requis, puis contrôler la première utilisation.",
-    "skill": "profil"
+    "title": "Reduce client memory use",
+    "idea": "Separate sounds and models the client needs immediately from assets that can remain on the server.",
+    "test": "Measure client memory before and after moving unused assets. Check that the first use of each asset still feels responsive.",
+    "skill": "profiling"
   },
   {
     "id": "jLNgutvbALY",
     "t": 308,
     "api": "ModuleScript",
-    "title": "Organiser le code par fonctionnalité",
-    "idea": "Réunir les éléments d’une fonctionnalité par responsabilité tout en conservant la frontière entre code public et décisions serveur.",
-    "test": "Retirer un module optionnel : l’inventaire et le cycle de manche doivent encore démarrer.",
+    "title": "Organize code by feature",
+    "idea": "Group related code by responsibility while keeping public modules separate from server-only decisions.",
+    "test": "Remove an optional feature. Inventory and the round loop should still start.",
     "skill": "luau"
   },
   {
     "id": "Yxh8IsUIsZk",
     "t": 507,
     "api": "ModuleScript",
-    "title": "Ordonner les dépendances",
-    "idea": "Un point d’entrée unique ne résout pas une dépendance circulaire. Distinguer préparation des objets et démarrage des connexions.",
-    "test": "Initialiser les composants dans un autre ordre. Une dépendance absente produit une erreur claire, pas un blocage.",
+    "title": "Order module dependencies",
+    "idea": "A single entry point cannot fix circular dependencies. Separate object setup from connecting live events.",
+    "test": "Start components in a different order. A missing dependency should produce a useful error rather than hang.",
     "skill": "luau"
   },
   {
     "id": "sU9nTX0JFyY",
     "t": 225,
     "api": "PackageLink",
-    "title": "Choisir le bon retour arrière",
-    "idea": "Une version de lieu, un paquet partagé et un script ne se restaurent pas au même niveau. Identifier l’étendue avant tout remplacement.",
-    "test": "Dans une copie, restaurer une modification isolée et vérifier que les autres changements restent présents.",
-    "skill": "versions"
+    "title": "Pick the right rollback",
+    "idea": "Place versions, shared packages and individual scripts have different recovery scopes. Identify what needs to change before replacing anything.",
+    "test": "In a copy, roll back one change. Confirm the unrelated work is still there.",
+    "skill": "releases"
   },
   {
     "id": "4kasDMSDvcQ",
     "t": 679,
     "api": "ParticleEmitter",
-    "title": "Régler la lumière des particules",
-    "idea": "Travailler la couleur, la transparence et l’influence de la lumière avant de multiplier les particules.",
-    "test": "Comparer l’effet de jour et de nuit. Le motif reste lisible sans masquer la trajectoire.",
+    "title": "Light particles deliberately",
+    "idea": "Tune color, transparency and light influence before increasing the particle count.",
+    "test": "Compare the effect at noon and at night. It should remain legible without hiding the route.",
     "skill": "vfx"
   },
   {
     "id": "x1JgsC8c8VQ",
     "t": 262,
     "api": "Stats",
-    "title": "Distinguer fuite et pic mémoire",
-    "idea": "Comparer les catégories du tas Luau à phase de jeu égale. Chercher les références qui survivent à la fin de chaque manche.",
-    "test": "Après dix manches, contrôler les tables de joueurs et les connexions. Une courbe en dents de scie seule ne prouve pas une fuite.",
+    "title": "Distinguish a leak from a spike",
+    "idea": "Compare Luau heap categories at the same point in successive rounds. Look for references that survive teardown.",
+    "test": "After ten rounds, check player tables and connections. A sawtooth graph on its own does not prove a leak.",
     "skill": "session"
   },
   {
     "id": "RYzj4TjiMyE",
     "t": 96,
     "api": "TweenService",
-    "title": "Lisser une cible mobile",
-    "idea": "Avec SmoothDamp, conserver la vitesse renvoyée entre deux images. La réinitialiser à chaque appel casse la continuité.",
-    "test": "Inverser brusquement la cible à 30 puis 60 images par seconde. Contrôler le retour et la stabilité finale.",
+    "title": "Smooth a moving target",
+    "idea": "Feed the velocity returned by SmoothDamp into the next call. Resetting it every frame breaks continuity.",
+    "test": "Reverse direction abruptly at 30 and 60 frames per second. Compare settling behavior and final stability.",
     "skill": "menu"
   },
   {
     "id": "XgkmKxyRuWE",
     "t": 446,
     "api": "Terrain",
-    "title": "Passer du bloc au terrain",
-    "idea": "Préserver les dimensions utiles du prototype en tenant compte de la grille de voxels. La pente change le temps de parcours.",
-    "test": "Rejouer les sauts et traversées sur le terrain sculpté. Corriger le relief avant les matériaux.",
-    "skill": "carte"
+    "title": "Replace blockouts with terrain",
+    "idea": "Preserve useful dimensions when translating the blockout to a voxel grid. Slopes can change travel times.",
+    "test": "Repeat jumps and timed routes on the sculpted terrain. Fix the shape before painting materials.",
+    "skill": "map"
   },
   {
     "id": "n5uOVlCIUjI",
     "t": 431,
     "api": "UnreliableRemoteEvent",
-    "title": "Accepter la perte seulement pour le transitoire",
-    "idea": "Un indicateur de visée peut se remettre à jour au prochain échantillon. Un achat ou une fin de manche doit reposer sur un état serveur fiable.",
-    "test": "Interrompre le flux visuel. L’indicateur expire, le score reste juste et peut être resynchronisé.",
+    "title": "Reserve unreliable traffic for disposable updates",
+    "idea": "A pointer can recover on its next position update. A purchase or round result must rely on authoritative, recoverable server state.",
+    "test": "Interrupt visual updates. The pointer should expire while the score remains correct and can be synchronized again.",
     "skill": "remotes"
   },
   {
     "id": "VE56HDVNibI",
     "t": 472,
     "api": "Workspace",
-    "title": "Choisir la bonne horloge",
-    "idea": "La durée de vie du serveur ne permet pas de retrouver une échéance après reconnexion. Distinguer durée locale, instant partagé et date persistante.",
-    "test": "Se reconnecter sur un autre serveur pendant un délai. Vérifier que le compte à rebours converge vers la même échéance.",
-    "skill": "manches"
+    "title": "Choose the right clock",
+    "idea": "Server uptime cannot recover a deadline after reconnecting elsewhere. Distinguish elapsed time, shared simulation time and persistent dates.",
+    "test": "Reconnect to a different server during a cooldown. Check that the timer converges on the same expiry.",
+    "skill": "rounds"
   },
   {
     "id": "T--CNfkfBBQ",
     "t": 421,
     "api": "BasePart",
-    "title": "Guider sans flèche permanente",
-    "idea": "Placer un repère distinctif après chaque décision importante, dès la phase de blocs gris. Les détails viennent après le test de lecture.",
-    "test": "Faire parcourir la zone à un novice sans expliquer la route. Noter le premier carrefour où il hésite.",
-    "skill": "carte"
+    "title": "Guide players without permanent arrows",
+    "idea": "Place a distinctive landmark beyond each decision point while the map is still a blockout. Add detail only after testing readability.",
+    "test": "Ask a newcomer to find the route without instructions. Record the first junction where they hesitate.",
+    "skill": "map"
   },
   {
     "id": "yOmPc2g8tbY",
     "t": 525,
     "api": "Script",
-    "title": "Trouver le premier état incorrect",
-    "idea": "Remonter la pile d’appels depuis l’effet visible et comparer les variables au dernier endroit où elles étaient justes.",
-    "test": "Poser un point d’arrêt conditionnel sur une seule manche. Identifier l’appel responsable plutôt que masquer son résultat.",
+    "title": "Find the first incorrect state",
+    "idea": "Trace the call stack backwards from the visible symptom. Compare variables at the last point where they were correct.",
+    "test": "Set a conditional breakpoint for just one round. Identify the responsible call instead of hiding the result.",
     "skill": "debug"
   },
   {
     "id": "_k1ea0OIKaU",
     "t": 262,
     "api": "StyleSheet",
-    "title": "Partager une même direction d’interface",
-    "idea": "Nommer les couleurs par fonction et centraliser les états. Changer un thème doit suffire pour modifier le salon et les réglages.",
-    "test": "Changer la couleur d’accent une seule fois. Observer aussi le survol, la sélection manette et les boutons désactivés.",
+    "title": "Share a visual language across screens",
+    "idea": "Name colors by purpose and centralize component states. One theme change should reach both the lobby and settings.",
+    "test": "Change the accent once. Check hover, gamepad focus and disabled buttons as well as the default state.",
     "skill": "menu"
   },
   {
     "id": "VDO_amtWfDw",
     "t": 470,
     "api": "BasePart",
-    "title": "Mesurer le coût physique",
-    "idea": "Identifier les objets réellement mobiles avant de toucher aux scripts. Le décor immobile n’a pas à être simulé en permanence.",
-    "test": "Sur une copie, ancrer le décor non interactif et refaire le parcours. Comparer la durée des étapes physiques.",
-    "skill": "profil"
+    "title": "Measure physics cost",
+    "idea": "Identify what actually needs to move before rewriting scripts. Static decoration should not require constant physics simulation.",
+    "test": "Anchor noninteractive scenery in a copy and repeat the route. Compare physics step durations.",
+    "skill": "profiling"
   },
   {
     "id": "XLCZfGEm9tU",
     "t": 139,
     "api": "RunService",
-    "title": "Lire les trames lentes",
-    "idea": "À 60 images par seconde, une trame dispose d’environ 16,7 ms. Étudier une trame lente dans le détail au lieu de se fier à une moyenne.",
-    "test": "Comparer deux captures du même trajet et isoler la section qui déborde. Modifier un seul facteur puis mesurer à nouveau.",
-    "skill": "profil"
+    "title": "Read slow frames",
+    "idea": "At 60 frames per second each frame has about 16.7 milliseconds. Inspect a slow frame in detail rather than relying on an average.",
+    "test": "Compare captures of the same route. Isolate the overrun, change one variable and measure again.",
+    "skill": "profiling"
   },
   {
     "id": "K7jsk3bzmvE",
     "t": 51,
     "api": "AnalyticsService",
-    "title": "Lire la découverte sans promesse de viralité",
-    "idea": "Distinguer la sélection de candidats de leur classement. Ne pas mélanger le trafic publicitaire avec les joueurs arrivés depuis l’accueil.",
-    "test": "Pour deux versions d’une miniature, comparer des cohortes de même provenance puis leur engagement en jeu.",
-    "skill": "retour"
+    "title": "Understand discovery without promising virality",
+    "idea": "Distinguish candidate selection from ranking. Keep paid traffic separate from players who found the experience on Home.",
+    "test": "For two thumbnail variants, compare cohorts from the same source, then compare in-game engagement.",
+    "skill": "retention"
   },
   {
     "id": "-Q9mg1hyqMY",
     "t": 583,
     "api": "Model",
-    "title": "Décorer sans brouiller les routes",
-    "idea": "Différencier les secteurs par les matériaux et des indices narratifs. Conserver les volumes de collision du prototype.",
-    "test": "Rejouer chaque trajet après la passe artistique. Isoler tout accessoire qui ralentit le joueur ou cache une bifurcation.",
-    "skill": "carte"
+    "title": "Dress a map without obscuring routes",
+    "idea": "Use materials and environmental storytelling to distinguish areas. Keep collision volumes consistent with the blockout.",
+    "test": "Repeat every route after the art pass. Identify props that slow movement or hide a turn.",
+    "skill": "map"
   }
 ]

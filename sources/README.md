@@ -1,30 +1,34 @@
-# L’atelier Roblox Learn
+# The Roblox Learn workshop
 
-**Pars d’un problème, pas d’une liste de vidéos.** Après avoir décompressé le dépôt, ouvre `sources/Explorer.html` dans ton navigateur. Aucune installation ni connexion pour lire les fiches et le code. L’ouverture des références officielles demande Internet. Sur GitHub, utilise les liens ci-dessous : le site affiche le code source du fichier HTML.
+**Start with a problem.** Unzip the repository and open `sources/Explorer.html` in a browser. You can read the skills and code without a connection or installation. Videos and external references require internet access. On GitHub, use the links below instead of the HTML source view.
 
-| Point d’entrée | Ce qu’on y trouve |
+| Start here | What you get |
 |---|---|
-| [Ateliers vidéo](ateliers.md) | Pour chaque passage étudié : lien horodaté, technique, exercice, fiche et API associée. |
-| [Catalogue vidéo](videos.md) | Titres et liens YouTube. Une vidéo sans repère est une piste de lecture, pas une leçon déjà traitée. |
-| [Guides et API](docs.json) | Index local pour retrouver un membre comme `GetMarkerReachedSignal`, un type ou une rubrique. |
-| [Défi en conditions réelles](terrain.md) | Neuf points à tester dans un prototype de campement, du pont jusqu’au mixage du vent. |
+| [Video workshops](workshops.md) | A timestamp, a technique, a test to try, a skill and an API reference per workshop. |
+| [Video directory](videos.md) | Titles and YouTube links. A listing without a timestamp is a lead, not a completed lesson. |
+| [Documentation and API data](docs.json) | A local index for looking up a member such as `GetMarkerReachedSignal`, a type or a topic. |
+| [Field test](field-test.md) | Nine checks for a campsite prototype, from bridge collisions to balancing wind noise. |
 
-### Comment lire les résultats
+### How to read the explorer
 
-**Skill** : une consigne exploitable par un agent, avec un test. **Atelier** : une idée issue d’un passage sous-titré, suivie d’une expérience proposée. **Vidéos** : ensemble du catalogue, y compris les ateliers. **Guides**, **API** et **Cloud** : entrées techniques en anglais ; rechercher le nom de l’API sans le traduire. Les champs sont interrogeables hors ligne, pas le texte intégral des sources.
+**Skills** are instructions for a developer or coding assistant, each with a way to verify the result. **Workshops** turn a captioned passage into a proposed experiment. **Videos** includes the entire catalog, including entries with workshops. **Guides**, **API** and **Cloud** lead to official references. Search uses the local index, not the full text of every source. **Copy agent prompt** puts the selected skill and its example code on the clipboard, or selects them for manual copying. It never sends your files to a service.
 
-### Provenance et limites
+### Scope and provenance
 
-État du 1er janvier 2027, à partir de [Roblox Learn](https://create.roblox.com/docs), de [More](https://create.roblox.com/docs/learn/more) et de la [révision du 31 décembre de Roblox/creator-docs](https://github.com/Roblox/creator-docs/tree/589c6d4227f1c89145ba8735f279362ae51233cc/content/en-us).
+Snapshot: January 1, 2027. Sources: [Roblox Learn](https://create.roblox.com/docs), [More](https://create.roblox.com/docs/learn/more) and the [December 31 revision of Roblox/creator-docs](https://github.com/Roblox/creator-docs/tree/589c6d4227f1c89145ba8735f279362ae51233cc/content/en-us).
 
-- **1 051 fichiers Markdown** parcourus par programme pour relever les titres, chemins et références à des types du moteur. Ce total inclut les fragments, pas uniquement des pages autonomes.
-- **1 233 fichiers YAML** du moteur analysés pour relever les classes, types, énumérations, bibliothèques et variables globales. La recherche d’un membre ne valide ni ses permissions ni son contexte d’exécution. Consulter la fiche officielle avant emploi.
-- **111 entrées Open Cloud** relevées dans l’[index Cloud](https://create.roblox.com/docs/cloud/llms.txt). Il s’agit d’un répertoire de liens, pas de tests effectués sur des comptes. Ne jamais intégrer de clé au client.
-- **339 vidéos uniques** : union des identifiants relevés sur les pages Learn et More (140) et dans le [catalogue](https://github.com/Roblox/creator-docs/blob/589c6d4227f1c89145ba8735f279362ae51233cc/content/en-us/learn/videos.json) (338). Un même film n’est compté qu’une fois. Ne sont pas inclus tous les médias courts intégrés à chaque page de documentation ni tout YouTube.
-- **Première édition : 40 ateliers** à partir de passages de sous-titres, dont certains automatiques. Ni visionnage intégral des vidéos ni lecture manuelle exhaustive du corpus. Les gestes visibles seulement à l’écran, les noms techniques mal transcrits et les fonctions en bêta doivent être vérifiés. Les autres entrées vidéo restent à étudier. Les fiches, défis et exemples sont des créations indépendantes ; aucun média ni transcription intégrale n’est redistribué.
+- **1,051 Markdown files** scanned for titles, paths and references to engine types. This count includes fragments as well as standalone pages.
+- **1,233 engine YAML files** parsed for classes, types, enums, libraries and globals. A search result is not proof of API permissions or runtime availability. Check the official reference before using it.
+- **111 Open Cloud entries** from the [Cloud index](https://create.roblox.com/docs/cloud/llms.txt). These are links, not live API tests. Never embed credentials in client code.
+- **339 distinct videos** from the union of Learn and More (140 IDs) and the [official catalog](https://github.com/Roblox/creator-docs/blob/589c6d4227f1c89145ba8735f279362ae51233cc/content/en-us/learn/videos.json) (338 IDs). This inventory does not include every embedded clip across the documentation or the entire YouTube channel.
+- **40 initial workshops** based on selected captioned passages, some automatically transcribed. This is not an end-to-end viewing of every video or a manual review of every document. Check actions shown only on screen, technical names and beta features. The exercises and sample code are independent work. No full videos or transcripts are bundled.
 
-### Entretenir la bibliothèque
+### Maintaining the index
 
-1. Vérifier la date et le lien de la source. Pour une évolution d’API, comparer la [référence moteur](https://create.roblox.com/docs/reference/engine/llms.txt) et la [documentation générale](https://create.roblox.com/docs/llms.txt). Dans `docs.json`, chaque ligne contient catégorie, titre, URL, mots-clés ou membres, chemin, puis les 16 premiers caractères du SHA-256 du texte UTF-8 normalisé en LF (vide pour Cloud).
-2. Pour ajouter un atelier, identifier la vidéo par son `id` dans `videos.json`. Ajouter à `notes.json` un objet avec `id`, `t` (secondes), `api`, `title`, `idea`, `test` et `skill` (dossier sans le préfixe `rbx-`). Ne jamais convertir un titre seul en leçon.
-3. Depuis la racine, exécuter `python sources/build.py` puis `python tools/bible.py check`. Le premier régénère l’explorateur et les deux listes Markdown sans requête réseau. Il ne rafraîchit pas les sources distantes. Le second contrôle la structure et les références des skills. Vérifier séparément le comportement dans Studio.
+1. Check the date and source URL. For API changes, compare the [engine index](https://create.roblox.com/docs/reference/engine/llms.txt) and the [general index](https://create.roblox.com/docs/llms.txt). Rows in `docs.json` contain category, title, URL, keywords or members, source path and the first 16 hex characters of the LF-normalized UTF-8 text’s SHA-256 digest (blank for Cloud).
+2. To add a workshop, find the video ID in `videos.json`. Append an object to `notes.json` with `id`, `t` (seconds), `api`, `title`, `idea`, `test` and `skill` (directory name without the `rbx-` prefix). A title alone is not enough to write a lesson.
+3. From the repository root, run `python sources/build.py` and `python tools/bible.py check`. The first command rebuilds the explorer and both Markdown directories offline. It does not update remote sources. The second validates skill structure and cross-references. Test runtime behavior separately in Studio.
+
+### Source credit
+
+The documentation titles, identifiers and inventory metadata in this index were selected and reorganized from [Roblox Creator Documentation](https://github.com/Roblox/creator-docs/tree/589c6d4227f1c89145ba8735f279362ae51233cc) by Roblox and its contributors. Roblox provides its documentation prose under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and its own code samples under [its MIT license](https://github.com/Roblox/creator-docs/blob/589c6d4227f1c89145ba8735f279362ae51233cc/LICENSE-CODE). The search categories, skill cross-references, workshop exercises and tests are additions. Linked videos belong to their respective creators. No endorsement by Roblox is implied.

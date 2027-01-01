@@ -1,5 +1,5 @@
 --!strict
--- Renvoie un index ou nil si le serveur doit différer l'apparition.
+-- Return index or nil when server must defer spawning.
 type Site = {clear: boolean, reachable: boolean, exposed: boolean, distance: number}
 return function(sites: {Site}, minimum: number): number?
     local selected: number? = nil

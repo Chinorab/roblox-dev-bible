@@ -7,7 +7,7 @@
       <Properties>
         <string name="Name">Cell</string>
         <string name="Source"><![CDATA[--!strict
--- Grille horizontale centrée sur (0,0). L'appelant fournit une hauteur de sol fiable.
+-- Horizontal grid centered on (0,0); caller supplies trusted ground height.
 local function index(n: unknown): boolean
     return type(n) == "number" and n >= -12 and n <= 12 and n % 1 == 0
 end
@@ -29,7 +29,7 @@ end
       <Properties>
         <string name="Name">Budget</string>
         <string name="Source"><![CDATA[--!strict
--- Un compteur par joueur et par type de requête ; horloge serveur monotone en secondes.
+-- One counter per player and request type; monotonic server clock in seconds.
 return function(capacity: number, perSecond: number, start: number)
     assert(capacity >= 1 and perSecond > 0)
     local credit, last = capacity, start
@@ -49,14 +49,14 @@ end
       <Properties>
         <string name="Name">Camp</string>
         <token name="RunContext">0</token>
-        <string name="Source"><![CDATA[-- Script → ServerScriptService. Place de laboratoire « Baseplate » uniquement.
+        <string name="Source"><![CDATA[-- Script → ServerScriptService. Baseplate lab only.
 local Players = game:GetService("Players")
 local Storage = game:GetService("ReplicatedStorage")
-local Cell = require(Storage:WaitForChild("Cell", 10) or error("ModuleScript Cell absent"))
-local Budget = require(script.Parent:WaitForChild("Budget", 10) or error("ModuleScript Budget absent"))
-local floor = assert(workspace:FindFirstChild("Baseplate"), "Baseplate absente")
+local Cell = require(Storage:WaitForChild("Cell", 10) or error("Missing Cell ModuleScript"))
+local Budget = require(script.Parent:WaitForChild("Budget", 10) or error("Missing Budget ModuleScript"))
+local floor = assert(workspace:FindFirstChild("Baseplate"), "Missing Baseplate")
 assert(floor:IsA("BasePart") and floor.Anchored and floor.CFrame.UpVector.Y > 0.99999)
-assert(not Storage:FindFirstChild("CampRequest"), "Un autre atelier est déjà actif")
+assert(not Storage:FindFirstChild("CampRequest"), "Another lab is already active")
 local request = Instance.new("RemoteEvent")
 request.Name = "CampRequest"
 local y = floor.Position.Y + floor.Size.Y / 2
@@ -69,14 +69,14 @@ box.MaxParts = 1
 
 local function tentAt(x, z)
     local model = Instance.new("Model")
-    model.Name = "Bivouac"
+    model.Name = "Tent"
     for _, sign in {-1, 1} do
         local side = Instance.new("Part")
-        side.Name = "Toile"
+        side.Name = "Canvas"
         side.Size = Vector3.new(5, 0.16, 6)
         side.Color = if sign < 0 then Color3.fromRGB(37, 111, 95) else Color3.fromRGB(246, 145, 57)
         side.Anchored = true
-        side.CanCollide = false -- décor ; le registre serveur réserve la case
+        side.CanCollide = false -- decorative; server registry reserves the cell
         side.CFrame = CFrame.new(x + sign * 1.5, y + 2, z)
             * CFrame.Angles(0, 0, -sign * math.atan2(4, 3))
         side.Parent = model
@@ -85,28 +85,28 @@ local function tentAt(x, z)
 end
 
 local function place(player, i, j)
-    if owners[player] then return false, "Ton kit est déjà posé." end
+    if owners[player] then return false, "Your tent is already placed." end
     local avatar = player.Character
     local root = avatar and avatar:FindFirstChild("HumanoidRootPart")
     local body = avatar and avatar:FindFirstChildOfClass("Humanoid")
-    if not (root and body and body.Health > 0) then return false, "Personnage indisponible." end
+    if not (root and body and body.Health > 0) then return false, "Character unavailable." end
     local pos = root.Position
     local key, x, z = Cell(i, j, pos.X, pos.Z)
     if not key or (pos - Vector3.new(x, y, z)).Magnitude > 16 then
-        return false, "Rapproche-toi de la case."
+        return false, "Move closer to the cell."
     end
-    if sites[key] then return false, "Case réservée." end
-    -- Le laboratoire n'autorise qu'une seule surface plane, jamais un toit ni un autre étage.
+    if sites[key] then return false, "Cell reserved." end
+    -- The lab permits only one flat surface, never roofs or other floors.
     for _, offset in {Vector2.zero, Vector2.new(-3, -3), Vector2.new(3, -3),
         Vector2.new(-3, 3), Vector2.new(3, 3)} do
         local start = Vector3.new(x + offset.X, y + 5, z + offset.Y)
         local hit = workspace:Raycast(start, Vector3.new(0, -6, 0), rays)
-        if not hit or hit.Instance ~= floor then return false, "Il faut un sol libre." end
+        if not hit or hit.Instance ~= floor then return false, "Clear ground required." end
     end
     local occupied = workspace:GetPartBoundsInBox(
         CFrame.new(x, y + 2.3, z), Vector3.new(6.4, 4.5, 6.4), box)
-    if #occupied > 0 then return false, "Obstacle sur la case." end
-    -- Aucune suspension entre le contrôle et la réservation ; un seul script serveur.
+    if #occupied > 0 then return false, "Cell obstructed." end
+    -- No yield between check and reservation; one server script.
     local model = tentAt(x, z)
     sites[key] = model
     owners[player] = key
@@ -114,9 +114,9 @@ local function place(player, i, j)
     if not ok then
         sites[key], owners[player] = nil, nil
         model:Destroy()
-        return false, "Pose impossible. Kit conservé."
+        return false, "Cannot place. Kit preserved."
     end
-    return true, "Tente montée !"
+    return true, "Tent pitched!"
 end
 
 Players.PlayerRemoving:Connect(function(player)
@@ -151,15 +151,15 @@ request.Parent = Storage
       <Item class="LocalScript" referent="7">
         <Properties>
           <string name="Name">Camp</string>
-          <string name="Source"><![CDATA[-- LocalScript → StarterPlayerScripts. Incliner la caméra vers le sol au centre de l'écran.
+          <string name="Source"><![CDATA[-- LocalScript → StarterPlayerScripts. Tilt the camera toward the ground at screen center.
 local Players = game:GetService("Players")
 local Storage = game:GetService("ReplicatedStorage")
 local Run = game:GetService("RunService")
 local player = Players.LocalPlayer
-local remote = Storage:WaitForChild("CampRequest", 15) or error("Vérifier Output côté serveur")
+local remote = Storage:WaitForChild("CampRequest", 15) or error("Check server Output")
 local Cell = require(Storage:WaitForChild("Cell"))
 local gui = Instance.new("ScreenGui")
-gui.Name = "AtelierCamp"
+gui.Name = "CampLab"
 gui.ResetOnSpawn = false
 gui.Parent = player:WaitForChild("PlayerGui")
 local function button(text, position)
@@ -174,8 +174,8 @@ local function button(text, position)
     b.Parent = gui
     return b
 end
-local confirm = button("Poser", 0.27)
-local cancel = button("Annuler", 0.73)
+local confirm = button("Place", 0.27)
+local cancel = button("Cancel", 0.73)
 local label = Instance.new("TextLabel")
 label.AnchorPoint = Vector2.new(0.5, 0)
 label.Position = UDim2.fromScale(0.5, 0.04)
@@ -186,7 +186,7 @@ label.TextSize = 17
 label.TextWrapped = true
 label.Parent = gui
 local preview = Instance.new("Part")
-preview.Name = "EmpreinteLocale"
+preview.Name = "LocalFootprint"
 preview.Anchored = true
 preview.CanCollide, preview.CanTouch, preview.CanQuery = false, false, false
 preview.Size = Vector3.new(6.4, 0.08, 6.4)
@@ -209,12 +209,12 @@ answer = remote.OnClientEvent:Connect(function(ok, reason)
     label.Text = reason
 end)
 cancel.Activated:Connect(function()
-    if os.clock() >= lockedUntil then finish("Aperçu fermé.") end
+    if os.clock() >= lockedUntil then finish("Preview closed.") end
 end)
 confirm.Activated:Connect(function()
     if i and os.clock() >= lockedUntil then
         lockedUntil = os.clock() + 3
-        label.Text = "Validation…"
+        label.Text = "Validating…"
         remote:FireServer(i, j)
     end
 end)
@@ -226,7 +226,7 @@ render = Run.RenderStepped:Connect(function()
     local cam = workspace.CurrentCamera
     local floor = workspace:FindFirstChild("Baseplate")
     i, j = nil, nil
-    local hint = "Vise le sol au centre de l’écran."
+    local hint = "Aim the center of the screen at the ground."
     if root and cam and floor then
         filter.ExcludeInstances = {avatar}
         local hit = workspace:Raycast(cam.CFrame.Position, cam.CFrame.LookVector * 120, filter)
@@ -237,9 +237,9 @@ render = Run.RenderStepped:Connect(function()
             local key = Cell(a, b, p.X, p.Z)
             if key and (p - location).Magnitude <= 16 then
                 i, j = a, b
-                hint = "Case " .. key .. " • Poser pour vérifier la place"
+                hint = "Cell " .. key .. " • Place to check availability"
             else
-                hint = "Rapproche-toi ou reviens vers le centre."
+                hint = "Move closer or back toward the center."
             end
             preview.Position = location + Vector3.new(0, 0.05, 0)
             preview.Color = if key and i then Color3.fromRGB(50, 201, 171) else Color3.fromRGB(242, 105, 75)

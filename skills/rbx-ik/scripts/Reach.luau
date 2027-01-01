@@ -1,5 +1,5 @@
 --!strict
--- Cible extérieure à la chaîne pilotée. Appeler Destroy sur le résultat au déséquipement.
+-- Target outside controlled chain. Call Destroy on result when releasing.
 return function(humanoid: Humanoid, target: Attachment): IKControl
     assert(humanoid.RigType == Enum.HumanoidRigType.R15)
     local rig = assert(humanoid.Parent)

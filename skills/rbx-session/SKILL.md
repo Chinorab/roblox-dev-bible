@@ -1,26 +1,26 @@
 ---
 name: rbx-session
-description: "Corriger les doubles événements, fuites et scripts qui cessent de fonctionner après réapparition."
+description: "Fix duplicate events, connection leaks and scripts that stop working after respawn."
 ---
 
-# Un seul abonnement par vie
+# One subscription per character life
 
-> « Après trois morts, un clic joue quatre fois le même son. »
+> "After three deaths, a click plays the same sound four times."
 
-## Intervention
+## Workflow
 
-1. Identifie les durées : session du joueur, présence d’un personnage, ouverture d’un panneau. Range les raccourcis persistants dans StarterPlayerScripts et la logique par avatar dans StarterCharacterScripts, sans cloner les deux.
-2. Pour un contrôleur persistant, écoute CharacterAdded et traite aussi le Character courant. Rends l’attachement idempotent en comparant l’instance active.
-3. Regroupe par personnage les connexions, pistes et tâches. À CharacterRemoving du personnage correspondant, déconnecte, arrête puis libère tes références. Ignore un retrait tardif portant sur un autre avatar.
-4. Après chaque attente, revérifie l’identité active avant de poursuivre ; un compteur de génération évite de relancer un effet sur un avatar détruit.
+1. Separate player session, character lifetime and panel lifetime. Put persistent shortcuts in StarterPlayerScripts and avatar-specific logic in StarterCharacterScripts, not both.
+2. For persistent controllers, listen to CharacterAdded and process the current Character as well. Attach idempotently by comparing the active instance.
+3. Group connections, tracks and tasks by character. On CharacterRemoving for that character, disconnect, stop and release references. Ignore a late removal for a different avatar.
+4. After each yield, recheck the active identity. A generation counter prevents restarting effects on an avatar already destroyed.
 
-**Piège :** Un LocalScript dans une interface recréée au respawn ne doit pas réinstaller les abonnements globaux.
+**Pitfall:** A LocalScript recreated with the UI on respawn must not reinstall global subscriptions.
 
-## Preuve attendue
+## Acceptance criteria
 
-Trace l’identifiant de vie et le nombre d’abonnements actifs. Rejoins tardivement puis réapparais cinq fois : un clic doit produire un seul événement, zéro sur les anciennes vies.
+Log life identifier and active subscription count. Join late and respawn five times: one click should produce one event, none on old lives.
 
-## Ressources
+## Resources
 
 - [Roblox · locations](https://create.roblox.com/docs/scripting/locations)
 - [Roblox · Player](https://create.roblox.com/docs/reference/engine/classes/Player)

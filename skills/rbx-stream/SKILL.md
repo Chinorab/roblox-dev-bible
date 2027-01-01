@@ -1,26 +1,26 @@
 ---
 name: rbx-stream
-description: "Adapter une interface ou une interaction à StreamingEnabled et aux objets absents puis rechargés sur le client."
+description: "Adapt interactions and UI to StreamingEnabled and instances unloading and reappearing on the client."
 ---
 
-# Traverser un monde chargé par zones
+# Handle streamed worlds
 
-> « Une fois revenu au village je ne peux plus ouvrir certaines portes. »
+> "Returning to the village, I cannot open some doors."
 
-## Intervention
+## Workflow
 
-1. Vérifie StreamingEnabled dans Studio. Étiquette les portes côté serveur et donne à chaque interaction un identifiant stable. Le serveur reste propriétaire de l’état ouvert ou fermé.
-2. Sur le client, connecte les signaux d’ajout et de retrait de CollectionService puis traite GetTagged. Rends l’attachement idempotent ; attends les dépendances avec délai et revérifie leur présence.
-3. À la sortie de zone, retire l’interface et les connexions de l’instance sans effacer l’état métier. Au retour, reconstruis la vue depuis le dernier état confirmé.
-4. Si l’interaction exige toutes les pièces du modèle en même temps, étudie le mode Atomic sur ce seul groupe. Ne garde pas le village entier en mémoire pour masquer un défaut de synchronisation.
+1. Check StreamingEnabled in Studio. Tag doors on the server with stable interaction IDs. Open/closed state remains server-owned.
+2. On the client, connect CollectionService added and removed signals, then process GetTagged. Attach idempotently; wait for dependencies with timeout and recheck presence.
+3. When leaving a zone, remove local UI and connections without forgetting game state. Rebuild view on return from latest confirmed state.
+4. If a model requires all parts together, evaluate Atomic streaming for that group alone. Do not retain the entire village to hide synchronization bugs.
 
-**Piège :** La disparition locale d’un objet ne signifie pas que le serveur l’a détruit.
+**Pitfall:** A locally disappearing instance does not mean the server destroyed it.
 
-## Preuve attendue
+## Acceptance criteria
 
-Éloigne A jusqu’au déchargement confirmé ; B ouvre la porte. Au retour de A, la bonne pose doit apparaître avec une seule interaction disponible. Répète trois fois.
+Move A until unload is confirmed; B opens door. On A's return, correct pose and one interaction should appear. Repeat three times.
 
-## Ressources
+## Resources
 
 - [Roblox · streaming](https://create.roblox.com/docs/workspace/streaming)
 - [Roblox · techniques](https://create.roblox.com/docs/workspace/streaming/techniques)

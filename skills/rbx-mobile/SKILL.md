@@ -1,28 +1,28 @@
 ---
 name: rbx-mobile
-description: "Séparer les limites mémoire, les interactions tactiles et la chauffe sur appareil mobile des problèmes de mise en page."
+description: "Separate memory, touch and thermal issues from layout defects on mobile devices."
 ---
 
-# Valider sur téléphone réel
+# Validate on physical mobile hardware
 
-> « Sur mon PC tout va bien, sur téléphone ça ralentit après quelques parties. »
+> "PC runs fine but my phone slows after several games."
 
-## Intervention
+## Workflow
 
-1. Commence dans le simulateur par les zones d’écran masquées, les orientations et la portée des pouces. Repère les boutons dépendant du survol ou d’un clic droit.
-2. Sur matériel physique autorisé, note modèle ou catégorie, qualité, réseau et durée. Parcours le même niveau après ouverture, puis après plusieurs manches sans redémarrage.
-3. Enregistre mémoire et durée d’image au salon, au pic et après le retour. Si la mémoire monte à chaque tour, compte les connexions et instances conservées ; si le coût dérive à mémoire stable, compare chauffe et réglages graphiques.
-4. Allège d’abord transparences, effets et contenus lointains. Conserve les repères d’interaction et la lisibilité. Rejoue simultanément déplacement, caméra et action tactile.
+1. Start with the device emulator: safe areas, orientation and thumb reach. Locate hover-dependent or right-click controls.
+2. On a test device, record model/category, quality, network and duration. Replay the same route at startup and after several rounds without restarting.
+3. Record memory and frame times at lobby, peak and return. If memory rises each round count retained instances and connections; if cost drifts with stable memory compare heating and graphics settings.
+4. Reduce transparency, effects and distant content first. Preserve interaction cues and readability. Test concurrent movement, camera and touch actions.
 
-**Piège :** Une fenêtre redimensionnée ne reproduit ni la pression mémoire ni la latence tactile du téléphone.
+**Pitfall:** A resized window does not reproduce memory pressure or touch latency.
 
-## Preuve attendue
+## Acceptance criteria
 
-Livre deux colonnes simulateur / appareil réel. Mentionne les mesures indisponibles, l’évolution entre première et dernière manche et les gestes impossibles avec deux pouces.
+Provide emulator versus hardware columns. Record unavailable measurements, first-to-last round changes and gestures impractical for two thumbs.
 
-## Ressources
+## Resources
 
 - [Roblox · test-on-hardware](https://create.roblox.com/docs/performance-optimization/test-on-hardware)
 - [Roblox · device-simulator](https://create.roblox.com/docs/studio/device-simulator)
 - [Roblox · performance](https://create.roblox.com/docs/production/analytics/performance)
-- [Vidéo Roblox · 0:00](https://www.youtube.com/watch?v=m6zSJpk6neU&t=0s)
+- [Roblox video · 0:00](https://www.youtube.com/watch?v=m6zSJpk6neU&t=0s)

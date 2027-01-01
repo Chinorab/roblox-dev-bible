@@ -1,28 +1,28 @@
 ---
 name: rbx-ik
-description: "Adapter une pose R15 avec IKControl sans déplacer le point de prise ni bloquer les autres animations."
+description: "Adapt R15 poses with IKControl without moving the contact point or blocking other animations."
 ---
 
-# Poser une main R15 sur une poignée
+# Place an R15 hand on a handle
 
-> « La main gauche flotte devant la poignée quand le personnage marche. »
+> "The left hand floats in front of the handle while walking."
 
-## Intervention
+## Workflow
 
-1. Sur un mannequin R15 et un avatar de proportions différentes, vérifie la chaîne LeftUpperArm → LeftLowerArm → LeftHand. Prépare une prise extérieure à cette chaîne ; place un Attachment au point de contact voulu.
-2. Crée le contrôle avec `Reach(humanoid, target)`. Le module utilise Position et vise le centre de la main : décale la cible pour la paume. Si la rotation est essentielle, prépare les axes de prise et passe à Transform avec un décalage d’effecteur.
-3. Si le coude se retourne, place un Pole latéral cohérent ; teste une cible à portée avant de réduire SmoothTime. Diminue progressivement le poids quand la prise devient impossible.
-4. À la libération, coupe Enabled puis détruis le contrôle. Si tous les joueurs doivent voir la pose, vérifie que la cible et le contrôle existent pour chaque observateur.
+1. Test an R15 dummy and another body proportion; verify LeftUpperArm → LeftLowerArm → LeftHand. Prepare a target outside that chain; put an Attachment at the intended contact.
+2. Create the control using `Reach(humanoid, target)`. It uses Position and targets hand center: offset the point for the palm. If rotation matters, align handle axes and use Transform with an effector offset.
+3. If the elbow flips, position a consistent lateral Pole; test a reachable target before reducing SmoothTime. Gradually reduce weight when the target is unreachable.
+4. On release, set Enabled to false and destroy the control. If other players should see the pose, verify the control and target exist for each observer.
 
-**Piège :** Weight à zéro n’éteint pas forcément tous les effets du lissage ; pour restituer la pose, désactive le contrôle.
+**Pitfall:** Weight zero does not disable every smoothing effect; disable the control to restore the pose.
 
-## Preuve attendue
+## Acceptance criteria
 
-Documente un cycle prendre → marcher → relâcher → reprendre sur deux gabarits. Compte exactement un LeftGrip actif à la prise et zéro au repos. Vérifie un témoin distant.
+Record grab → walk → release → grab on two body types; exactly one LeftGrip active when grabbing and none otherwise. Check a distant witness.
 
-## Ressources
+## Resources
 
 - [Roblox · inverse-kinematics](https://create.roblox.com/docs/animation/inverse-kinematics)
 - [Roblox · IKControl](https://create.roblox.com/docs/reference/engine/classes/IKControl)
 - [Roblox · rig-builder](https://create.roblox.com/docs/studio/rig-builder)
-- [Module Luau à adapter](scripts/Reach.luau)
+- [Adaptable Luau module](scripts/Reach.luau)

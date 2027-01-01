@@ -1,127 +1,134 @@
 # Roblox Dev Bible
-**Du symptôme au test jouable.** Un guide francophone indépendant pour celles et ceux qui créent dans Roblox Studio, seuls ou avec un assistant de développement.
 
-[Premier script](guides/depart.md) · [Atelier à deux joueurs](examples/camp/README.md) · [Guide des agents](guides/agents.md) · [Ateliers vidéo](sources/ateliers.md) · [Sources](sources/README.md) · [Tests](tests/README.md)
+Practical recipes for Roblox Studio. Start with a symptom like **“My bot walks in circles”**, find the relevant Luau code, then run a test that tells you whether the fix worked.
 
-**37 fiches pratiques** dans 6 parcours · **10 modules Luau** · **40 ateliers vidéo** · **1 laboratoire multijoueur**
+**37 skills** across 6 tracks · **10 Luau modules** · **40 video workshops** · **1 multiplayer lab**
 
-> Deux personnages veulent monter leur tente sur la même case. Qui a le dernier mot ? Le serveur. Dans [le laboratoire du camp](examples/camp/README.md), tu peux suivre la décision depuis le centre de la caméra jusqu’au retour du serveur. Aucun modèle externe ni achat nécessaire.
+[**Download the ZIP**](https://github.com/Chinorab/roblox-dev-bible/archive/refs/heads/main.zip) · [First script](guides/getting-started.md) · [Multiplayer lab](examples/camp/README.md) · [Agent setup](guides/agents.md) · [Video workshops](sources/workshops.md) · [Tests](tests/README.md)
 
-**Essai direct dans Studio** : décompresse le dépôt et ouvre [Bivouac.rbxlx](examples/camp/Bivouac.rbxlx) comme **nouveau lieu local**. Les quatre scripts y sont déjà. Lance deux clients, vise la même case libre devant le point de départ, puis tente de planter les deux tentes. [Protocole](examples/camp/README.md) · [Neuf défis complémentaires](sources/terrain.md). Le fichier a été compilé et inspecté, pas exécuté dans Studio.
+Unzip the folder and open `sources/Explorer.html` in your browser. Search offline, read a guide, or click **Copy agent prompt** to take the instructions and code into your coding assistant. No account or setup required.
 
-## Choisis ton point d’entrée
+![Offline explorer showing the footstep sound workflow and the Copy agent prompt button](sources/preview.png)
 
-| Si tu veux… | Commence ici |
+## Try the two-player challenge
+
+Two players try to pitch a tent on the same plot. Can you make sure only one tent appears and the other player keeps their kit?
+
+Open [Bivouac.rbxlx](examples/camp/Bivouac.rbxlx) in Studio as a **separate local place**. The ground, spawn and four scripts are included. Start two clients and follow the [test instructions](examples/camp/README.md). The place has been built and inspected, but not playtested in Studio. For more exercises, try the [nine field tests](sources/field-test.md).
+
+## Pick an entry point
+
+| Goal | Start here |
 | :-- | :-- |
-| Comprendre Script, ModuleScript et Output | [Classe deux équipes à égalité](guides/depart.md) |
-| Corriger un problème concret | Recherche le symptôme dans les tableaux ci-dessous. |
-| Explorer sans connexion | Télécharge le ZIP du dépôt, décompresse-le, puis ouvre [sources/Explorer.html](sources/Explorer.html) dans ton navigateur. Les vidéos et sites d’origine restent en ligne. |
-| Donner une mission précise à un agent | [Choix et copie des dossiers SKILL.md](guides/agents.md) |
-| Vérifier ce qui est couvert | [Méthode et index des sources](sources/README.md) · [Exercices associés aux vidéos](sources/ateliers.md) |
+| Understand Script, ModuleScript and Output | [Rank two tied teams](guides/getting-started.md) |
+| Fix a specific problem | Find your symptom in the tables below. |
+| Explore offline | Download and extract the ZIP, then open [sources/Explorer.html](sources/Explorer.html) in your browser. Official reference sites and videos require Internet. |
+| Give an agent a precise mission | [Select and copy SKILL.md folders](guides/agents.md) |
+| Understand coverage | [Source methodology and index](sources/README.md) · [Video exercises](sources/workshops.md) |
 
-Une **fiche** contient une situation, une intervention ordonnée, un piège à éviter et une preuve à obtenir. Le signe **◆** indique un module Luau joint à la fiche. Les exemples sont à adapter : une règle testée localement ne prouve pas qu’une scène a été validée dans Studio.
+A **skill** describes a concrete situation, a workflow, a pitfall and acceptance criteria. **◆** denotes an included Luau module. Adapt examples to your game; locally tested logic does not prove a scene works in Studio.
 
-## Diagnostic express
+## Rapid diagnosis
 
-| Observation | Vérifie d’abord | Puis seulement |
+| Symptom | Check first | Then |
 | :-- | :-- | :-- |
-| Un PNJ piétine devant une sortie | [Volume de collision](skills/rbx-pont/SKILL.md) | [Progression vers le jalon](skills/rbx-chemins/SKILL.md) |
-| Un son se double après la mort | [Durée de vie des abonnements](skills/rbx-session/SKILL.md) | [Déclencheur au pied](skills/rbx-pas/SKILL.md) |
-| Une animation est invisible chez l’autre joueur | [Réplication de la piste](skills/rbx-animation/SKILL.md) | [Prise procédurale](skills/rbx-ik/SKILL.md) |
-| Un achat paraît perdu | [Lecture du profil](skills/rbx-donnees/SKILL.md) | [Rejeu du reçu fictif](skills/rbx-boutique/SKILL.md) |
-| Le jeu publié diffère de Play | [Version réellement jouée](skills/rbx-versions/SKILL.md) | [Comparaison des clients](skills/rbx-multi/SKILL.md) |
+| NPC stalls at exit | [Collision volumes](skills/rbx-bridge/SKILL.md) | [Progress toward waypoint](skills/rbx-pathfinding/SKILL.md) |
+| Sounds double after death | [Subscription lifetime](skills/rbx-session/SKILL.md) | [Footstep triggers](skills/rbx-footsteps/SKILL.md) |
+| Animation invisible to other players | [Track replication](skills/rbx-animation/SKILL.md) | [Procedural pose](skills/rbx-ik/SKILL.md) |
+| Purchase seems missing | [Profile load](skills/rbx-data/SKILL.md) | [Replay fictional receipt](skills/rbx-purchases/SKILL.md) |
+| Live differs from Studio Play | [Actual place version](skills/rbx-releases/SKILL.md) | [Client comparison](skills/rbx-multiplayer/SKILL.md) |
 
-## En ligne de commande
+## Command line
 
-Python 3.9+, sans dépendances. Remplace `python` par `py -3` sous Windows ou `python3` sur macOS/Linux si nécessaire. Pour la lecture manuelle, Python est facultatif.
+Python 3.9+, no dependencies. Substitute `py -3` on Windows or `python3` on macOS/Linux if needed. Python is optional for manual reading.
 
 ```sh
-python tools/bible.py list materiau
-python tools/bible.py show rbx-pas
+python tools/bible.py list material
+python tools/bible.py show rbx-footsteps
 python tools/bible.py check
-python tools/bible.py install rbx-pas rbx-ik --dest "../kit-studio"
+python tools/bible.py install rbx-footsteps rbx-ik --dest "../studio-kit"
 ```
 
-La dernière commande est une **prévisualisation**. Ajoute `--apply` pour copier uniquement les deux dossiers demandés. Il n’y a ni installation globale ni écrasement. [Lire le mode d’emploi](guides/agents.md).
+The last command is a **preview**. Add `--apply` to copy only the selected folders. No global installation or overwrites. [Instructions](guides/agents.md).
 
-## Les six parcours
+## Six tracks
 
-### 01 · Premiers systèmes
+### 01 · Core systems
 
-| Fiche | Cas concret |
+| Skill | Concrete problem |
 | :-- | :-- |
-| [Isoler la règle de jeu](skills/rbx-luau/SKILL.md) | Pourquoi le compteur de victoire se déclenche-t-il deux fois ? |
-| [Un seul abonnement par vie](skills/rbx-session/SKILL.md) | Après trois morts, un clic joue quatre fois le même son. |
-| [Valider une intention réseau](skills/rbx-remotes/SKILL.md) ◆ | Le joueur doit ouvrir un coffre, pas choisir la récompense. |
-| [Reproduire un défaut à deux clients](skills/rbx-multi/SKILL.md) | Chez moi tout marche, mais mon ami ne voit pas la porte. |
-| [Clore une partie sans double victoire](skills/rbx-manches/SKILL.md) ◆ | Affiche la bonne équipe à la fin, même sur une égalité. |
-| [Retrouver la première divergence](skills/rbx-debug/SKILL.md) | Le bouton de relance disparaît une partie sur trois. |
+| [Isolate a game rule](skills/rbx-luau/SKILL.md) | Why does the victory counter trigger twice? |
+| [One subscription per character life](skills/rbx-session/SKILL.md) | After three deaths, a click plays the same sound four times. |
+| [Validate a network intent](skills/rbx-remotes/SKILL.md) ◆ | The player should open a chest, not choose their reward. |
+| [Reproduce a two-client failure](skills/rbx-multiplayer/SKILL.md) | Everything works for me, but my friend cannot see the door. |
+| [Finish a round without duplicate winners](skills/rbx-rounds/SKILL.md) ◆ | Show the correct winning team, including ties. |
+| [Find the first divergence](skills/rbx-debug/SKILL.md) | The rematch button vanishes every third game. |
 
-### 02 · Construire et peupler le monde
+### 02 · Worlds and NPCs
 
-| Fiche | Cas concret |
+| Skill | Concrete problem |
 | :-- | :-- |
-| [Monter une tente à plusieurs](skills/rbx-camp/SKILL.md) ◆ | Montre où poser la tente et explique les emplacements refusés. |
-| [Fermer les brèches d’un pont](skills/rbx-pont/SKILL.md) | On traverse les barrières mais on bute sur une bordure invisible. |
-| [Sortir un bot d’une boucle](skills/rbx-chemins/SKILL.md) ◆ | Mes bots marchent mais ne quittent jamais leur zone. |
-| [Un PNJ qui sait renoncer](skills/rbx-garde/SKILL.md) | Le gardien change constamment de direction quand deux joueurs passent. |
-| [Répartir les réapparitions](skills/rbx-spawn/SKILL.md) ◆ | Les deux équipes arrivent parfois dans une impasse. |
-| [Prototyper une arène compacte](skills/rbx-carte/SKILL.md) | Le niveau ressemble à un couloir interminable. |
-| [Traverser un monde chargé par zones](skills/rbx-stream/SKILL.md) | Une fois revenu au village je ne peux plus ouvrir certaines portes. |
+| [Place a tent in multiplayer](skills/rbx-camp/SKILL.md) ◆ | Show where to pitch the tent and why placement is rejected. |
+| [Seal collision gaps on bridges](skills/rbx-bridge/SKILL.md) | Players cross railings but hit an invisible edge. |
+| [Get NPCs out of loops](skills/rbx-pathfinding/SKILL.md) ◆ | My bots walk but never leave their area. |
+| [Give an NPC a state machine](skills/rbx-npc/SKILL.md) | The guard keeps switching directions when two players pass. |
+| [Distribute respawns](skills/rbx-spawn/SKILL.md) ◆ | Sometimes both teams start in a dead end. |
+| [Prototype a compact arena](skills/rbx-map/SKILL.md) | The level feels like an endless hallway. |
+| [Handle streamed worlds](skills/rbx-stream/SKILL.md) | Returning to the village, I cannot open some doors. |
 
-### 03 · Animation, son et image
+### 03 · Animation, audio and visuals
 
-| Fiche | Cas concret |
+| Skill | Concrete problem |
 | :-- | :-- |
-| [Faire entendre le sol sous les pas](skills/rbx-pas/SKILL.md) ◆ | Quand je quitte le bois pour la pierre, le son doit changer au premier appui. |
-| [Séparer ambiance, voix et effets](skills/rbx-mix/SKILL.md) | Je veux entendre les indications et les pas malgré le vent. |
-| [Diagnostiquer le vocal sans bloquer la partie](skills/rbx-voix/SKILL.md) | L’icône du micro apparaît mais mon coéquipier ne m’entend pas. |
-| [Poser une main R15 sur une poignée](skills/rbx-ik/SKILL.md) ◆ | La main gauche flotte devant la poignée quand le personnage marche. |
-| [Répliquer une animation de personnage](skills/rbx-animation/SKILL.md) | Mon personnage salue, mais les autres ne le voient pas. |
-| [Limiter les particules sans perdre le signal](skills/rbx-vfx/SKILL.md) ◆ | Les étincelles font chuter le débit d’images quand plusieurs joueurs se rejoignent. |
-| [Garder la pluie hors des abris](skills/rbx-pluie/SKILL.md) | La pluie traverse le toit des maisons et s’arrête brutalement à la porte. |
-| [Contrôler un modèle Blender dans Studio](skills/rbx-import/SKILL.md) | Une charnière pivote autour du centre du bâtiment après import. |
+| [Make footsteps match the ground](skills/rbx-footsteps/SKILL.md) ◆ | I want a different sound on stone starting with the very first step. |
+| [Separate ambience, voice and effects](skills/rbx-mix/SKILL.md) | I need to hear instructions and steps over the wind. |
+| [Diagnose voice chat without blocking play](skills/rbx-voice/SKILL.md) | The microphone icon appears but my teammate cannot hear me. |
+| [Place an R15 hand on a handle](skills/rbx-ik/SKILL.md) ◆ | The left hand floats in front of the handle while walking. |
+| [Replicate character animation](skills/rbx-animation/SKILL.md) | My avatar waves but other players cannot see it. |
+| [Budget particles without losing feedback](skills/rbx-vfx/SKILL.md) ◆ | Sparks cause frame drops whenever several players arrive. |
+| [Keep rain outside shelters](skills/rbx-rain/SKILL.md) | Rain goes through roofs and stops abruptly at doors. |
+| [Inspect Blender models in Studio](skills/rbx-import/SKILL.md) | A hinge rotates around the center of the building after import. |
 
-### 04 · Interface et interaction
+### 04 · UI and interaction
 
-| Fiche | Cas concret |
+| Skill | Concrete problem |
 | :-- | :-- |
-| [Faire tenir le salon sur un petit écran](skills/rbx-menu/SKILL.md) | Le panneau des bots passe sous le bandeau du joueur. |
-| [Adapter le rendu aux préférences](skills/rbx-accessibilite/SKILL.md) | Quand le son est coupé, on ne sait plus que le pont va s’ouvrir. |
-| [Une action, plusieurs appareils](skills/rbx-entrees/SKILL.md) | Ouvrir le sac sur téléphone et manette sans activer le saut. |
-| [Rendre la caméra au bon avatar](skills/rbx-camera/SKILL.md) | Quand je quitte le salon, la caméra reste sur le mannequin. |
-| [Des dialogues qui résistent aux interruptions](skills/rbx-dialogue/SKILL.md) | Je veux passer le texte sans choisir la réponse par erreur. |
-| [Traduire sans casser les variables](skills/rbx-langues/SKILL.md) | Le texte de victoire en anglais ne tient plus en français. |
+| [Fit the lobby on a small screen](skills/rbx-menu/SKILL.md) | The NPC settings panel slides underneath the player banner. |
+| [Respect player accessibility preferences](skills/rbx-accessibility/SKILL.md) | When muted, I cannot tell that the bridge will open. |
+| [One action across devices](skills/rbx-input/SKILL.md) | Open inventory on mobile and controller without also jumping. |
+| [Return camera to the current avatar](skills/rbx-camera/SKILL.md) | When leaving lobby the camera remains on the mannequin. |
+| [Build interruptible dialogue](skills/rbx-dialogue/SKILL.md) | Skip the text without accidentally choosing a response. |
+| [Translate without breaking placeholders](skills/rbx-localization/SKILL.md) | Victory text fits in English but breaks in French. |
 
-### 05 · Persistance et exploitation
+### 05 · Persistence and operations
 
-| Fiche | Cas concret |
+| Skill | Concrete problem |
 | :-- | :-- |
-| [Migrer des sauvegardes sans les écraser](skills/rbx-donnees/SKILL.md) ◆ | Mes anciennes parties stockent gold et les nouvelles utilisent coins. |
-| [Accorder un achat une seule fois](skills/rbx-boutique/SKILL.md) ◆ | Une nouvelle tentative sur le même reçu ne doit pas rendre les pièces deux fois. |
-| [Distribuer une tâche entre serveurs](skills/rbx-file/SKILL.md) | Quand un serveur disparaît, la demande de groupe ne doit pas rester bloquée. |
-| [Trouver les images lentes](skills/rbx-profil/SKILL.md) | Le jeu est fluide sauf à l’arrivée du train. |
-| [Valider sur téléphone réel](skills/rbx-mobile/SKILL.md) | Sur mon PC tout va bien, sur téléphone ça ralentit après quelques parties. |
-| [Revenir à une version saine](skills/rbx-versions/SKILL.md) | Mon correctif marche en Play mais pas dans le jeu lancé depuis Roblox. |
+| [Migrate saves without overwriting them](skills/rbx-data/SKILL.md) ◆ | Old profiles store gold; new ones use coins. |
+| [Grant a purchase exactly once](skills/rbx-purchases/SKILL.md) ◆ | Retrying one receipt must not grant coins twice. |
+| [Distribute work across servers](skills/rbx-queue/SKILL.md) | A server disappearing should not leave a group request stuck. |
+| [Find slow frames](skills/rbx-profiling/SKILL.md) | The game is smooth except when the train arrives. |
+| [Validate on physical mobile hardware](skills/rbx-mobile/SKILL.md) | PC runs fine but my phone slows after several games. |
+| [Return to a known good version](skills/rbx-releases/SKILL.md) | My fix works in Play but not in the live Roblox game. |
 
-### 06 · Mesurer et améliorer
+### 06 · Measure and improve
 
-| Fiche | Cas concret |
+| Skill | Concrete problem |
 | :-- | :-- |
-| [Mesurer la première minute](skills/rbx-parcours/SKILL.md) | Combien de nouveaux joueurs posent leur première tente ? |
-| [Tester une raison de rejouer](skills/rbx-retour/SKILL.md) | Est-ce que proposer une revanche donne vraiment envie de revenir ? |
-| [Montrer le vrai jeu en une image](skills/rbx-miniature/SKILL.md) | Comment montrer une mécanique originale sans promettre une fonction absente ? |
-| [Jouer avant d’expliquer](skills/rbx-accueil/SKILL.md) | Quand personne n’est connecté, le premier joueur attend et quitte. |
+| [Measure the first minute](skills/rbx-funnel/SKILL.md) | How many newcomers place their first tent? |
+| [Test a reason to return](skills/rbx-retention/SKILL.md) | Does showing a rematch option really make players return? |
+| [Show the real game in one image](skills/rbx-thumbnail/SKILL.md) | How do I show a unique mechanic without promising an absent feature? |
+| [Let players play before explaining](skills/rbx-onboarding/SKILL.md) | With nobody online the first player waits and leaves. |
 
-## Ce que les contrôles vérifient
+## Scope and verification
 
-Les [tests reproductibles](tests/README.md) couvrent le catalogue, les copies sélectives, la syntaxe des exemples et les règles de jeu sans moteur. Les validations de physique, d’audio, de réplication et de matériel sont détaillées à part. Ne confonds pas un protocole proposé avec un essai réalisé.
+[Reproducible tests](tests/README.md) cover catalog structure, selective copies, example syntax and game logic without the engine. Physics, audio, replication and physical devices require separate validation. The video lessons are based on selected caption excerpts; the broader corpus is indexed, not exhaustively watched or manually read. See [source methodology](sources/README.md).
 
-## Enrichir la bibliothèque
+## Contribute a skill
 
-1. Pars d’un défaut reproductible. Évite les fiches qui se limitent à énumérer des API.
-2. Crée un dossier `skills/rbx-sujet` avec un `SKILL.md` calqué sur [cet exemple](skills/rbx-pas/SKILL.md). Garde la description sur une ligne entre guillemets doubles, le titre, les sections Intervention et Preuve attendue. Lie une source Roblox indexée et les éventuels modules locaux.
-3. Ajoute une ligne au sommaire, une contre-épreuve et, pour une règle pure, un test déterministe. Reconstruis l’explorateur avec `python sources/build.py` puis lance les contrôles.
-4. Signale la portée de ton essai et ce qui reste à confirmer. N’inclus aucun identifiant privé, projet de joueur, média non autorisé ni donnée de production.
+1. Start with a reproducible problem rather than an API list.
+2. Create `skills/rbx-topic/SKILL.md` following [this example](skills/rbx-footsteps/SKILL.md). Keep a one-line double-quoted description, title, Workflow and Acceptance criteria sections. Link indexed official Roblox sources and local modules.
+3. Add a table-of-contents row, a negative test case and deterministic test for pure rules. Rebuild the explorer using `python sources/build.py` and run the checks.
+4. State what was actually tested and what remains unverified. Do not include private identifiers, user projects, unauthorized media or production data.
 
-Ce projet n’est ni édité ni approuvé par Roblox. Les sources liées appartiennent à leurs auteurs. Les valeurs d’exemple sont des points de départ, pas des limites officielles du moteur.
+This project is neither produced nor endorsed by Roblox. Linked resources belong to their respective authors. Sample values are starting points, not official engine limits.

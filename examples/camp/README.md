@@ -1,68 +1,68 @@
-# Atelier · Deux joueurs veulent la même case
+# Lab · Two players contest one cell
 
-**Mission.** Montrer une empreinte sur le sol, puis monter une petite tente que les deux joueurs voient. Le serveur décide qui obtient la case. Le perdant garde son kit. Aucune image à importer, aucun compte ni service externe à configurer dans les scripts.
+**Mission.** Preview a footprint on the ground, then place a small tent visible to both players. The server decides who gets the cell. The losing player retains their kit. No external images, accounts or services required in scripts.
 
-### Démarrage rapide
+### Quick start
 
-Ouvre le fichier [Bivouac.rbxlx](Bivouac.rbxlx) téléchargé dans Roblox Studio comme **lieu local séparé**. Le sol, le point de départ et les quatre scripts y sont déjà. Passe à la section 2. Une fois la partie lancée, éloigne légèrement la caméra et incline-la vers une case voisine du point de départ. Le point de départ lui-même est occupé.
+Open the downloaded [Bivouac.rbxlx](Bivouac.rbxlx) in Roblox Studio as a **separate local place**. It includes the ground, a spawn point and four scripts. Skip to section 2. Once playing, move the camera back slightly and tilt it toward a nearby cell. The spawn point itself is occupied.
 
-Pour reconstruire ce fichier après une modification des modules, depuis la racine du dépôt avec [Rojo](https://rojo.space/docs/v7/project-format/) 7.8.1 : `rojo build examples/camp/camp.project.json -o examples/camp/Bivouac.rbxlx`. Aucun besoin de brancher Rojo à un jeu.
+Rebuild after changing modules from repository root with [Rojo](https://rojo.space/docs/v7/project-format/) 7.8.1: `rojo build examples/camp/camp.project.json -o examples/camp/Bivouac.rbxlx`. No connection to a live game required.
 
-### Autre option : montage manuel
+### Manual alternative
 
-Sur une **nouvelle Baseplate de laboratoire**, sans autre script métier, conserve le sol horizontal ancré nommé `Baseplate` et le point de départ. Ne travaille pas sur une place publique. Le modèle est volontairement fait de deux panneaux géométriques simples.
+In a **new Baseplate lab**, with no other gameplay scripts, keep horizontal anchored ground named `Baseplate` and spawn. Do not edit a public place. The model deliberately uses two simple geometric panels.
 
-## 1. Installer quatre fichiers
+## 1. Install four files
 
-Arrête la simulation. Dans l’Explorateur de Studio, survole le parent, clique sur **+**, choisis le type ci-dessous, renomme l’objet **sans extension** puis remplace tout son texte par le fichier lié. Pour la version manuelle, les noms `Cell` et `Budget` doivent correspondre exactement.
+Stop playtest. In Studio Explorer hover the parent, click **+**, choose type below, rename the object **without extension** and replace its contents with linked file. Names `Cell` and `Budget` must match exactly.
 
-| Parent | Type et nom | Contenu à copier |
+| Parent | Type and name | Content |
 | :-- | :-- | :-- |
 | ReplicatedStorage | ModuleScript · Cell | [Cell.luau](../../skills/rbx-camp/scripts/Cell.luau) |
 | ServerScriptService | ModuleScript · Budget | [Budget.luau](../../skills/rbx-remotes/scripts/Budget.luau) |
 | ServerScriptService | Script · Camp | [Camp.server.luau](Camp.server.luau) |
 | StarterPlayer → StarterPlayerScripts | LocalScript · Camp | [Camp.client.luau](Camp.client.luau) |
 
-Le serveur crée `ReplicatedStorage.CampRequest`. Ne crée pas une deuxième copie. Dans chaque session, chaque joueur dispose d’une tente ; quitter remet sa case en jeu. Ni monnaie, ni données persistantes. Arrête et relance pour recommencer après une pose ou une annulation.
+Server creates `ReplicatedStorage.CampRequest`. Do not create a duplicate. Each player receives one tent per session; leaving frees the cell. No currency or persistent storage. Stop and restart to repeat after successful placement or cancellation.
 
-## 2. Essayer à une personne
+## 2. Test solo
 
-1. Lance **Play**, pas une simulation sans joueur. Éloigne-toi de la plaque de départ. Oriente la caméra vers le sol, quelques pas devant toi ; le centre de la vue détermine la case.
-2. Avance jusqu’à ce que l’empreinte passe au vert avec une clé telle que `1:1`. Le vert signifie « à portée », pas « déjà autorisé ». Si le pointeur vise le ciel ou un autre objet, l’empreinte disparaît.
-3. Choisis **Poser**. Le serveur recontrôle la distance en 3D, le support, le volume et le kit. Une tente apparaît, ou le motif de refus s’affiche brièvement. Si le personnage est lui-même dans le volume, recule un peu.
-4. Redémarre. Choisis **Annuler**. Le serveur ne doit créer aucune tente.
+1. Use **Play**, not simulation without player. Walk away from spawn. Tilt camera toward ground a few steps ahead; center of view selects the cell.
+2. Approach until footprint turns green and shows key such as `1:1`. Green means in range, not approved. Aiming at sky or another object hides preview.
+3. Choose **Place**. Server rechecks 3D distance, ground support, occupancy and kit. Tent appears or rejection reason briefly shows. If your avatar is inside volume, step back.
+4. Restart. Choose **Cancel**. Server must create no tent.
 
-## 3. Prouver l’arbitrage à deux
+## 3. Prove arbitration with two clients
 
-Dans le mode **Server & Clients** de Studio, lance deux clients. Place-les hors de la future tente, sur deux côtés d’une même case. Compare les coordonnées affichées avant d’appuyer.
+Use Studio **Server & Clients** with two clients. Position them on opposite sides outside the future tent, aiming at the same cell. Compare displayed keys before confirming.
 
-| Action | Résultat requis |
+| Action | Required result |
 | :-- | :-- |
-| A et B confirment la même clé | Un seul modèle Bivouac dans le Workspace du serveur. L’autre joueur reçoit un refus ou doit réorienter sa vue si la tente occulte déjà le sol. |
-| Le joueur refusé vise une autre case | Deux tentes visibles depuis les deux clients. |
-| A quitte la session | Il ne reste que la tente de B. |
-| Une pièce solide occupe une partie de la surface | Le serveur refuse la pose ; aucun kit consommé. |
+| A and B confirm same key | Only one Tent model in server Workspace. Other player gets rejection or must re-aim if tent already hides ground. |
+| Rejected player aims elsewhere | Two tents visible from both clients. |
+| A leaves | Only B's tent remains. |
+| Solid part occupies some of the cell | Server rejects placement and preserves kit. |
 
-## 4. Lire le contrat
+## 4. Read the contract
 
 ```text
-caméra locale → indices i,j → CampRequest → budget individuel
-                                            │
-        silhouette seule                    ├─ vie, kit, grille, distance
-        (jamais répliquée)                   ├─ 5 sondes sol + boîte libre
-                                            └─ réservation + modèle serveur
-        message local ← succès / motif ←────────────┘
+local camera → i,j indices → CampRequest → per-player budget
+                                             │
+        preview only                         ├─ life, kit, grid, distance
+        (never replicated)                   ├─ 5 ground probes + empty box
+                                             └─ reservation + server model
+        local message ← success / reason ←────────────┘
 ```
 
-Le client peut prédire la géométrie car il connaît la grille, mais pas écrire la réservation. Le point d’arbitrage est un bloc sans pause dans **un seul** Script serveur, pas une transaction interserveurs. Le débit est limité ; les demandes excédentaires sont ignorées et l’interface se déverrouille après trois secondes. Sous une latence supérieure, une réponse peut arriver après cette attente : pour une version avec actions multiples, associe requête et réponse avec un identifiant.
+Client can predict geometry because it knows the grid, but cannot write reservations. Arbitration is a non-yielding block in **one server Script**, not a cross-server transaction. Excess requests are ignored and UI unlocks after three seconds. Under longer latency responses can arrive after this timeout: associate request and response IDs for a multi-action version.
 
-## Si rien ne s’affiche
+## Troubleshooting
 
-- **Output signale Cell ou Budget** : contrôle le parent, le type ModuleScript et les majuscules.
-- **CampRequest absent** : inspecte d’abord Output côté serveur. Vérifie le nom, l’ancrage et l’orientation du sol.
-- **Aucune empreinte** : vérifie que le rayon central rencontre directement Baseplate, pas le SpawnLocation. Vérifie aussi le type LocalScript et l’emplacement sous StarterPlayer.
-- **Aperçu vert, pose refusée** : normal si le volume est occupé. Déplace la caméra pour éviter ton avatar, la plaque de départ ou un obstacle.
+- **Output mentions Cell or Budget:** check parent, ModuleScript type and capitalization.
+- **Missing CampRequest:** inspect server Output first, then ground name, anchoring and orientation.
+- **No footprint:** ensure center ray hits Baseplate directly, not SpawnLocation. Check LocalScript type and location under StarterPlayer.
+- **Green preview, rejected placement:** expected when volume occupied. Move away from avatar, spawn plate or obstacle.
 
-### Limites avant un vrai jeu
+### Before using in a real game
 
-Cet exercice ne traite pas Terrain, les murs entre joueur et case, les parcelles privées, les inventaires persistants, ni les commandes de construction en continu. Pour évoluer, commence par [la fiche camp](../../skills/rbx-camp/SKILL.md), puis [les vérifications multijoueurs](../../skills/rbx-multi/SKILL.md). Vérifie dans Studio avant intégration : la compilation locale n’exécute pas la physique ni la réplication.
+This lab does not support Terrain, walls separating player from cell, private plots, persistent inventory or continuous construction. Start with [camp skill](../../skills/rbx-camp/SKILL.md) and [multiplayer verification](../../skills/rbx-multiplayer/SKILL.md). Validate in Studio before integration; local compilation does not execute physics or replication.

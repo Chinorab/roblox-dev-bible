@@ -19,7 +19,7 @@ for p in sorted((base.parent/'skills').glob('*/SKILL.md')):
     s=read(p);slug=p.parent.name
     skill=slug.removeprefix('rbx-')
     skills[skill]=[re.search(r'^# (.+)',s,re.M)[1],json.loads(re.search('^description: (.+)',s,re.M)[1]),s.split('---',2)[-1].strip(),{l.name:read(l) for l in p.parent.rglob('*.luau')}]
-head='# Ateliers vidéo\n\nChaque lien ouvre le passage étudié, pas simplement le début du tutoriel. Les repères proviennent des sous-titres et peuvent décaler de quelques secondes. Les tests sont des exercices originaux, pas des résultats mesurés. Vérifier la disponibilité des fonctions dans sa version de Studio.\n\n'
+head='# Video workshops\n\nEach timestamp links to a passage reviewed through captions. Timing may be off by a few seconds. These exercises are proposals, not measured results. Check feature availability in your Studio version.\n\n'
 body=''
 for index,a in enumerate(lessons):
     key=a['id'];assert key in db and a['api'] in api
@@ -31,20 +31,20 @@ for index,a in enumerate(lessons):
     v['note']=a
     body+=f"""## {index+1:02d} · {a['title']}
 
-[{safe(v['title'])} · {sec//60}:{sec%60:02d}]({yt}{key}&t={sec}s)  ·  [Fiche {slug}](../skills/rbx-{slug}/SKILL.md)  ·  [API {a['api']}]({api[a['api']]})
+[{safe(v['title'])} · {sec//60}:{sec%60:02d}]({yt}{key}&t={sec}s)  ·  [Skill: {slug}](../skills/rbx-{slug}/SKILL.md)  ·  [API {a['api']}]({api[a['api']]})
 
 {a['idea']}
 
-**Essai dans Studio.** {a['test']}
+**Try it in Studio.** {a['test']}
 
 """
-save('ateliers.md',(head+body).rstrip()+'\n')
-li='# Répertoire vidéo\n\nLes vidéos de Learn et de sa page « More » apparaissent en premier. Les autres viennent des archives du catalogue officiel. « Repère » désigne un passage étudié à partir de ses sous-titres, pas un visionnage intégral.\n\n'
+save('workshops.md',(head+body).rstrip()+'\n')
+li='# Video directory\n\nVideos featured on Learn and More come first, followed by the remaining official catalog. A timestamp marks a passage studied through captions, not an end-to-end viewing. Original titles are preserved.\n\n'
 for i,v in enumerate(vid):
-    if i==0:li+='## Learn et More\n\n'
-    elif vid[i-1]['featured'] and not v['featured']:li+='\n## Archives complémentaires\n\n'
+    if i==0:li+='## Learn and More\n\n'
+    elif vid[i-1]['featured'] and not v['featured']:li+='\n## More from the archive\n\n'
     t=v.get('note',{}).get('t')
-    m=f" · [Repère {t//60}:{t%60:02d}]({yt}{v['id']}&t={t}s)" if t is not None else ''
+    m=f" · [Jump to {t//60}:{t%60:02d}]({yt}{v['id']}&t={t}s)" if t is not None else ''
     li+=f"- [{safe(v['title'])}]({yt}{v['id']}) · {v['duration']}{m}\n"
 save('videos.md',li)
 # Prefer source links for partials and for entries not present in the official web index.
@@ -57,4 +57,4 @@ for v in vid:assert re.fullmatch('[a-zA-Z0-9_-]{11}',v['id'])
 slim=[d[:5] for d in docs]
 payload=json.dumps([skills,vid,slim],ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
 save('Explorer.html',read(base/'template.html').replace('/*PAYLOAD*/null',payload))
-print(len(skills),'skills,',len(lessons),'ateliers,',len(vid),'vidéos,',len(docs),'entrées de documentation')
+print(len(skills),'skills,',len(lessons),'workshops,',len(vid),'videos,',len(docs),'documentation entries')

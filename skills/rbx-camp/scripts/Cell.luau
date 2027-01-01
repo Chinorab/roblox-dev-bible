@@ -1,5 +1,5 @@
 --!strict
--- Grille horizontale centrée sur (0,0). L'appelant fournit une hauteur de sol fiable.
+-- Horizontal grid centered on (0,0); caller supplies trusted ground height.
 local function index(n: unknown): boolean
     return type(n) == "number" and n >= -12 and n <= 12 and n % 1 == 0
 end

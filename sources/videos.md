@@ -1,64 +1,64 @@
-# Répertoire vidéo
+# Video directory
 
-Les vidéos de Learn et de sa page « More » apparaissent en premier. Les autres viennent des archives du catalogue officiel. « Repère » désigne un passage étudié à partir de ses sous-titres, pas un visionnage intégral.
+Videos featured on Learn and More come first, followed by the remaining official catalog. A timestamp marks a passage studied through captions, not an end-to-end viewing. Original titles are preserved.
 
-## Learn et More
+## Learn and More
 
-- [How to make natural sounds on Roblox](https://www.youtube.com/watch?v=B3bZHRfnwdo) · 2:56 · [Repère 1:27](https://www.youtube.com/watch?v=B3bZHRfnwdo&t=87s)
-- [How to Make A Simple R15 Rig with IK Legs In Blender](https://www.youtube.com/watch?v=N7n1xb3ucGU) · 17:35 · [Repère 9:31](https://www.youtube.com/watch?v=N7n1xb3ucGU&t=571s)
-- [How to create infinite worlds on Roblox](https://www.youtube.com/watch?v=QYpRCc1zBlI) · 6:28 · [Repère 3:31](https://www.youtube.com/watch?v=QYpRCc1zBlI&t=211s)
-- [How to make a 2.5D game on Roblox](https://www.youtube.com/watch?v=FsLTH64iWPw) · 9:22 · [Repère 5:02](https://www.youtube.com/watch?v=FsLTH64iWPw&t=302s)
-- [Useful Plugins and Tools for Roblox Animations in Blender](https://www.youtube.com/watch?v=kM1bDKESdvM) · 9:30 · [Repère 7:28](https://www.youtube.com/watch?v=kM1bDKESdvM&t=448s)
-- [Roblox made a friendslop template](https://www.youtube.com/watch?v=2XP882xARSQ) · 15:02 · [Repère 8:32](https://www.youtube.com/watch?v=2XP882xARSQ&t=512s)
-- [How to Start Making Roblox Animations in Blender](https://www.youtube.com/watch?v=4BDNkXHGBG0) · 5:15 · [Repère 3:06](https://www.youtube.com/watch?v=4BDNkXHGBG0&t=186s)
-- [How to add rain to Roblox games](https://www.youtube.com/watch?v=awH9TlwM6d4) · 8:44 · [Repère 6:48](https://www.youtube.com/watch?v=awH9TlwM6d4&t=408s)
+- [How to make natural sounds on Roblox](https://www.youtube.com/watch?v=B3bZHRfnwdo) · 2:56 · [Jump to 1:27](https://www.youtube.com/watch?v=B3bZHRfnwdo&t=87s)
+- [How to Make A Simple R15 Rig with IK Legs In Blender](https://www.youtube.com/watch?v=N7n1xb3ucGU) · 17:35 · [Jump to 9:31](https://www.youtube.com/watch?v=N7n1xb3ucGU&t=571s)
+- [How to create infinite worlds on Roblox](https://www.youtube.com/watch?v=QYpRCc1zBlI) · 6:28 · [Jump to 3:31](https://www.youtube.com/watch?v=QYpRCc1zBlI&t=211s)
+- [How to make a 2.5D game on Roblox](https://www.youtube.com/watch?v=FsLTH64iWPw) · 9:22 · [Jump to 5:02](https://www.youtube.com/watch?v=FsLTH64iWPw&t=302s)
+- [Useful Plugins and Tools for Roblox Animations in Blender](https://www.youtube.com/watch?v=kM1bDKESdvM) · 9:30 · [Jump to 7:28](https://www.youtube.com/watch?v=kM1bDKESdvM&t=448s)
+- [Roblox made a friendslop template](https://www.youtube.com/watch?v=2XP882xARSQ) · 15:02 · [Jump to 8:32](https://www.youtube.com/watch?v=2XP882xARSQ&t=512s)
+- [How to Start Making Roblox Animations in Blender](https://www.youtube.com/watch?v=4BDNkXHGBG0) · 5:15 · [Jump to 3:06](https://www.youtube.com/watch?v=4BDNkXHGBG0&t=186s)
+- [How to add rain to Roblox games](https://www.youtube.com/watch?v=awH9TlwM6d4) · 8:44 · [Jump to 6:48](https://www.youtube.com/watch?v=awH9TlwM6d4&t=408s)
 - [Get a sneak peek at Bungie co-founder's new Roblox game](https://www.youtube.com/watch?v=Zn9u4sTNTag) · 30:45
-- [How Procedural Models work on Roblox](https://www.youtube.com/watch?v=gu1iPJmyMgA) · 15:13 · [Repère 11:56](https://www.youtube.com/watch?v=gu1iPJmyMgA&t=716s)
-- [Set up joints for the new advanced Avatars on Roblox](https://www.youtube.com/watch?v=nmJtH4a5xPQ) · 14:31 · [Repère 7:14](https://www.youtube.com/watch?v=nmJtH4a5xPQ&t=434s)
-- [How to start using Server Authority on Roblox](https://www.youtube.com/watch?v=-DJy_CfK2Vk) · 7:34 · [Repère 1:32](https://www.youtube.com/watch?v=-DJy_CfK2Vk&t=92s)
-- [How to make a top down camera system (MOBAs, RTS) on Roblox](https://www.youtube.com/watch?v=qx7T7EDPqPA) · 10:02 · [Repère 5:17](https://www.youtube.com/watch?v=qx7T7EDPqPA&t=317s)
-- [How to build a simple dialog system on Roblox](https://www.youtube.com/watch?v=oemMqSgj7pw) · 5:54 · [Repère 4:34](https://www.youtube.com/watch?v=oemMqSgj7pw&t=274s)
-- [How Server Authority works on Roblox](https://www.youtube.com/watch?v=hb14MxhZiOU) · 14:21 · [Repère 10:56](https://www.youtube.com/watch?v=hb14MxhZiOU&t=656s)
-- [How to not hate editing your 3D models on Roblox](https://www.youtube.com/watch?v=uElRpN1ZQ-4) · 4:37 · [Repère 2:32](https://www.youtube.com/watch?v=uElRpN1ZQ-4&t=152s)
-- [Hardware Testing Guide](https://www.youtube.com/watch?v=m6zSJpk6neU) · 13:19 · [Repère 7:15](https://www.youtube.com/watch?v=m6zSJpk6neU&t=435s)
+- [How Procedural Models work on Roblox](https://www.youtube.com/watch?v=gu1iPJmyMgA) · 15:13 · [Jump to 11:56](https://www.youtube.com/watch?v=gu1iPJmyMgA&t=716s)
+- [Set up joints for the new advanced Avatars on Roblox](https://www.youtube.com/watch?v=nmJtH4a5xPQ) · 14:31 · [Jump to 7:14](https://www.youtube.com/watch?v=nmJtH4a5xPQ&t=434s)
+- [How to start using Server Authority on Roblox](https://www.youtube.com/watch?v=-DJy_CfK2Vk) · 7:34 · [Jump to 1:32](https://www.youtube.com/watch?v=-DJy_CfK2Vk&t=92s)
+- [How to make a top down camera system (MOBAs, RTS) on Roblox](https://www.youtube.com/watch?v=qx7T7EDPqPA) · 10:02 · [Jump to 5:17](https://www.youtube.com/watch?v=qx7T7EDPqPA&t=317s)
+- [How to build a simple dialog system on Roblox](https://www.youtube.com/watch?v=oemMqSgj7pw) · 5:54 · [Jump to 4:34](https://www.youtube.com/watch?v=oemMqSgj7pw&t=274s)
+- [How Server Authority works on Roblox](https://www.youtube.com/watch?v=hb14MxhZiOU) · 14:21 · [Jump to 10:56](https://www.youtube.com/watch?v=hb14MxhZiOU&t=656s)
+- [How to not hate editing your 3D models on Roblox](https://www.youtube.com/watch?v=uElRpN1ZQ-4) · 4:37 · [Jump to 2:32](https://www.youtube.com/watch?v=uElRpN1ZQ-4&t=152s)
+- [Hardware Testing Guide](https://www.youtube.com/watch?v=m6zSJpk6neU) · 13:19 · [Jump to 7:15](https://www.youtube.com/watch?v=m6zSJpk6neU&t=435s)
 - [How to make a game using AI on Roblox](https://www.youtube.com/watch?v=XsY8xhluuZM) · 11:18
 - [How to start coding with AI on Roblox (MCP)](https://www.youtube.com/watch?v=v8r1d80DxOY) · 3:55
-- [How the Input Action System works on Roblox](https://www.youtube.com/watch?v=Fg-Ksoa7b-s) · 8:42 · [Repère 1:50](https://www.youtube.com/watch?v=Fg-Ksoa7b-s&t=110s)
+- [How the Input Action System works on Roblox](https://www.youtube.com/watch?v=Fg-Ksoa7b-s) · 8:42 · [Jump to 1:50](https://www.youtube.com/watch?v=Fg-Ksoa7b-s&t=110s)
 - [Next-gen workflows on Roblox](https://www.youtube.com/watch?v=ZlXA6QwJrHM) · 16:30
-- [How to make guard NPCs using a state machine](https://www.youtube.com/watch?v=nlVpAZEkxgo) · 8:25 · [Repère 1:37](https://www.youtube.com/watch?v=nlVpAZEkxgo&t=97s)
-- [How client-server architecture works on Roblox](https://www.youtube.com/watch?v=ougjxNrDvQo) · 8:43 · [Repère 4:49](https://www.youtube.com/watch?v=ougjxNrDvQo&t=289s)
+- [How to make guard NPCs using a state machine](https://www.youtube.com/watch?v=nlVpAZEkxgo) · 8:25 · [Jump to 1:37](https://www.youtube.com/watch?v=nlVpAZEkxgo&t=97s)
+- [How client-server architecture works on Roblox](https://www.youtube.com/watch?v=ougjxNrDvQo) · 8:43 · [Jump to 4:49](https://www.youtube.com/watch?v=ougjxNrDvQo&t=289s)
 - [How avatar head validation works on Roblox](https://www.youtube.com/watch?v=OwhkWzSBnf0) · 5:41
 - [How to make an ad campaign with Roblox Ads Manager](https://www.youtube.com/watch?v=5HcH-9E7USc) · 3:24
 - [How to create shoes for Roblox (using auto setup!)](https://www.youtube.com/watch?v=xy3xQB7V5Vk) · 15:11
-- [Manage level of detail settings on Roblox](https://www.youtube.com/watch?v=Wwj8EkMWFhI) · 6:03 · [Repère 3:13](https://www.youtube.com/watch?v=Wwj8EkMWFhI&t=193s)
-- [How to design a 3-lane FPS map on Roblox](https://www.youtube.com/watch?v=fGaiAvh7Q-4) · 11:52 · [Repère 1:56](https://www.youtube.com/watch?v=fGaiAvh7Q-4&t=116s)
+- [Manage level of detail settings on Roblox](https://www.youtube.com/watch?v=Wwj8EkMWFhI) · 6:03 · [Jump to 3:13](https://www.youtube.com/watch?v=Wwj8EkMWFhI&t=193s)
+- [How to design a 3-lane FPS map on Roblox](https://www.youtube.com/watch?v=fGaiAvh7Q-4) · 11:52 · [Jump to 1:56](https://www.youtube.com/watch?v=fGaiAvh7Q-4&t=116s)
 - [Learn more about Video Previews on Roblox](https://www.youtube.com/watch?v=ag569uHM96E) · 3:01
 - [How to make a bag on Roblox](https://www.youtube.com/watch?v=3DwmBNtf7rY) · 15:56
-- [How to make an Asset Repository on Roblox](https://www.youtube.com/watch?v=T8XuL1CPEQI) · 4:08 · [Repère 0:54](https://www.youtube.com/watch?v=T8XuL1CPEQI&t=54s)
-- [How to manipulate the camera on Roblox](https://www.youtube.com/watch?v=Iht0ddcLWFU) · 15:24 · [Repère 3:23](https://www.youtube.com/watch?v=Iht0ddcLWFU&t=203s)
+- [How to make an Asset Repository on Roblox](https://www.youtube.com/watch?v=T8XuL1CPEQI) · 4:08 · [Jump to 0:54](https://www.youtube.com/watch?v=T8XuL1CPEQI&t=54s)
+- [How to manipulate the camera on Roblox](https://www.youtube.com/watch?v=Iht0ddcLWFU) · 15:24 · [Jump to 3:23](https://www.youtube.com/watch?v=Iht0ddcLWFU&t=203s)
 - [How to make hair on Roblox](https://www.youtube.com/watch?v=TTfPdC6IkNY) · 10:47
-- [Minimize client memory usage on Roblox](https://www.youtube.com/watch?v=OCUZKJJR-TE) · 10:49 · [Repère 8:19](https://www.youtube.com/watch?v=OCUZKJJR-TE&t=499s)
-- [Code organization on Roblox](https://www.youtube.com/watch?v=jLNgutvbALY) · 6:19 · [Repère 5:08](https://www.youtube.com/watch?v=jLNgutvbALY&t=308s)
+- [Minimize client memory usage on Roblox](https://www.youtube.com/watch?v=OCUZKJJR-TE) · 10:49 · [Jump to 8:19](https://www.youtube.com/watch?v=OCUZKJJR-TE&t=499s)
+- [Code organization on Roblox](https://www.youtube.com/watch?v=jLNgutvbALY) · 6:19 · [Jump to 5:08](https://www.youtube.com/watch?v=jLNgutvbALY&t=308s)
 - [How to use Comments on Roblox](https://www.youtube.com/watch?v=OMoqgASUcwo) · 2:07
-- [Single vs Multi script architecture on Roblox](https://www.youtube.com/watch?v=Yxh8IsUIsZk) · 10:50 · [Repère 8:27](https://www.youtube.com/watch?v=Yxh8IsUIsZk&t=507s)
+- [Single vs Multi script architecture on Roblox](https://www.youtube.com/watch?v=Yxh8IsUIsZk) · 10:50 · [Jump to 8:27](https://www.youtube.com/watch?v=Yxh8IsUIsZk&t=507s)
 - [How to turn ANY model into a Roblox avatar in minutes (Avatar auto setup)](https://www.youtube.com/watch?v=Hp9pr2FpZa8) · 7:57
-- [How to version control on Roblox](https://www.youtube.com/watch?v=sU9nTX0JFyY) · 4:49 · [Repère 3:45](https://www.youtube.com/watch?v=sU9nTX0JFyY&t=225s)
+- [How to version control on Roblox](https://www.youtube.com/watch?v=sU9nTX0JFyY) · 4:49 · [Jump to 3:45](https://www.youtube.com/watch?v=sU9nTX0JFyY&t=225s)
 - [So you wanna do UGC as a business? (feat. Rush Bogin)](https://www.youtube.com/watch?v=KSez8Ecq50A) · 22:48
-- [How to polish your environment on Roblox](https://www.youtube.com/watch?v=4kasDMSDvcQ) · 14:55 · [Repère 11:19](https://www.youtube.com/watch?v=4kasDMSDvcQ&t=679s)
-- [How to find and fix memory leaks on Roblox](https://www.youtube.com/watch?v=x1JgsC8c8VQ) · 8:00 · [Repère 4:22](https://www.youtube.com/watch?v=x1JgsC8c8VQ&t=262s)
-- [How to use SmoothDamp for smooth UX on Roblox](https://www.youtube.com/watch?v=RYzj4TjiMyE) · 7:50 · [Repère 1:36](https://www.youtube.com/watch?v=RYzj4TjiMyE&t=96s)
-- [How to customize lighting and edit terrain on Roblox](https://www.youtube.com/watch?v=XgkmKxyRuWE) · 15:04 · [Repère 7:26](https://www.youtube.com/watch?v=XgkmKxyRuWE&t=446s)
+- [How to polish your environment on Roblox](https://www.youtube.com/watch?v=4kasDMSDvcQ) · 14:55 · [Jump to 11:19](https://www.youtube.com/watch?v=4kasDMSDvcQ&t=679s)
+- [How to find and fix memory leaks on Roblox](https://www.youtube.com/watch?v=x1JgsC8c8VQ) · 8:00 · [Jump to 4:22](https://www.youtube.com/watch?v=x1JgsC8c8VQ&t=262s)
+- [How to use SmoothDamp for smooth UX on Roblox](https://www.youtube.com/watch?v=RYzj4TjiMyE) · 7:50 · [Jump to 1:36](https://www.youtube.com/watch?v=RYzj4TjiMyE&t=96s)
+- [How to customize lighting and edit terrain on Roblox](https://www.youtube.com/watch?v=XgkmKxyRuWE) · 15:04 · [Jump to 7:26](https://www.youtube.com/watch?v=XgkmKxyRuWE&t=446s)
 - [Rewarded video ads](https://www.youtube.com/watch?v=Jpj0VnA-jmI) · 2:42
-- [Reliable vs Unreliable RemoteEvents on Roblox](https://www.youtube.com/watch?v=n5uOVlCIUjI) · 9:15 · [Repère 7:11](https://www.youtube.com/watch?v=n5uOVlCIUjI&t=431s)
-- [How to work with time in Roblox development](https://www.youtube.com/watch?v=VE56HDVNibI) · 10:08 · [Repère 7:52](https://www.youtube.com/watch?v=VE56HDVNibI&t=472s)
-- [How to graybox on Roblox](https://www.youtube.com/watch?v=T--CNfkfBBQ) · 12:19 · [Repère 7:01](https://www.youtube.com/watch?v=T--CNfkfBBQ&t=421s)
-- [How to use Roblox Studio's debugger](https://www.youtube.com/watch?v=yOmPc2g8tbY) · 11:08 · [Repère 8:45](https://www.youtube.com/watch?v=yOmPc2g8tbY&t=525s)
+- [Reliable vs Unreliable RemoteEvents on Roblox](https://www.youtube.com/watch?v=n5uOVlCIUjI) · 9:15 · [Jump to 7:11](https://www.youtube.com/watch?v=n5uOVlCIUjI&t=431s)
+- [How to work with time in Roblox development](https://www.youtube.com/watch?v=VE56HDVNibI) · 10:08 · [Jump to 7:52](https://www.youtube.com/watch?v=VE56HDVNibI&t=472s)
+- [How to graybox on Roblox](https://www.youtube.com/watch?v=T--CNfkfBBQ) · 12:19 · [Jump to 7:01](https://www.youtube.com/watch?v=T--CNfkfBBQ&t=421s)
+- [How to use Roblox Studio's debugger](https://www.youtube.com/watch?v=yOmPc2g8tbY) · 11:08 · [Jump to 8:45](https://www.youtube.com/watch?v=yOmPc2g8tbY&t=525s)
 - [How to use OOP with Luau on Roblox](https://www.youtube.com/watch?v=fByFKZarNiI) · 11:24
-- [How to style your UI on Roblox](https://www.youtube.com/watch?v=_k1ea0OIKaU) · 8:35 · [Repère 4:22](https://www.youtube.com/watch?v=_k1ea0OIKaU&t=262s)
+- [How to style your UI on Roblox](https://www.youtube.com/watch?v=_k1ea0OIKaU) · 8:35 · [Jump to 4:22](https://www.youtube.com/watch?v=_k1ea0OIKaU&t=262s)
 - [How to use module scripts on Roblox](https://www.youtube.com/watch?v=foKFpXZYXPk) · 5:42
 - [How to make an MMO on Roblox in 6 minutes](https://www.youtube.com/watch?v=PeIZN7tPutg) · 6:23
 - [How to make shoes for Roblox](https://www.youtube.com/watch?v=NHgYM78afqc) · 14:11
-- [How to optimize performance on Roblox](https://www.youtube.com/watch?v=VDO_amtWfDw) · 9:57 · [Repère 7:50](https://www.youtube.com/watch?v=VDO_amtWfDw&t=470s)
+- [How to optimize performance on Roblox](https://www.youtube.com/watch?v=VDO_amtWfDw) · 9:57 · [Jump to 7:50](https://www.youtube.com/watch?v=VDO_amtWfDw&t=470s)
 - [UGC Insights (feat. Reverse_Polarity and Madison_Hatter2)](https://www.youtube.com/watch?v=Zb1BJow0NV4) · 9:36
 - [Intro to modeling for UGC (feat. Reverse_Polarity)](https://www.youtube.com/watch?v=b0ugFLxrPIU) · 55:46
 - [Intro to texturing for UGC (feat. Madison_Hatter2)](https://www.youtube.com/watch?v=MlyJD_ix9CE) · 36:46
@@ -68,7 +68,7 @@ Les vidéos de Learn et de sa page « More » apparaissent en premier. Les autre
 - [Touring PolarCub's Homestore (feat. Temprist)](https://www.youtube.com/watch?v=0k4o_fGNOYQ) · 6:42
 - [How to use the Roblox MicroProfiler on mobile](https://www.youtube.com/watch?v=eWf-6Sh-9Os) · 6:03
 - [A Random Halloween Game Jam (feat. MrChickenRocket)](https://www.youtube.com/watch?v=VCqopgaVthA) · 2:34:56
-- [How to use the MicroProfiler on Roblox](https://www.youtube.com/watch?v=XLCZfGEm9tU) · 4:26 · [Repère 2:19](https://www.youtube.com/watch?v=XLCZfGEm9tU&t=139s)
+- [How to use the MicroProfiler on Roblox](https://www.youtube.com/watch?v=XLCZfGEm9tU) · 4:26 · [Jump to 2:19](https://www.youtube.com/watch?v=XLCZfGEm9tU&t=139s)
 - [How to create and sell your first layered clothing item on Roblox](https://www.youtube.com/watch?v=C-DwGRBHvmE) · 15:00
 - [How to create and sell a Rigid Accessory on Roblox in 12 minutes](https://www.youtube.com/watch?v=Eed29gV0hLA) · 12:22
 - [Intro to World Building on Roblox](https://www.youtube.com/watch?v=SgPU84AqpkY) · 1:51:03
@@ -100,12 +100,12 @@ Les vidéos de Learn et de sa page « More » apparaissent en premier. Les autre
 - [Inspire 2026 Opening Ceremony (feat. JParty & MangoBytz) \| Inspire 2026](https://www.youtube.com/watch?v=KHd0RT4uIMQ) · 15:37
 - [Input Action System Q&A](https://www.youtube.com/watch?v=KnFJl6z5UN0) · 45:50
 - [Recommended for you algorithm Q&A](https://www.youtube.com/watch?v=B3R1ybI3yzs) · 40:43
-- [How the “Recommended for You” algorithm works on Roblox](https://www.youtube.com/watch?v=K7jsk3bzmvE) · 1:37 · [Repère 0:51](https://www.youtube.com/watch?v=K7jsk3bzmvE&t=51s)
+- [How the “Recommended for You” algorithm works on Roblox](https://www.youtube.com/watch?v=K7jsk3bzmvE) · 1:37 · [Jump to 0:51](https://www.youtube.com/watch?v=K7jsk3bzmvE&t=51s)
 - [How to do video ads the right way on Roblox](https://www.youtube.com/watch?v=R6HbXwyuHzY) · 9:30
 - [Next-gen workflows on Roblox: Q&A](https://www.youtube.com/watch?v=nY9tDhsaH8o) · 27:42
 - [How to sell assets on the Creator Store](https://www.youtube.com/watch?v=qNocmxFyfxs) · 6:31
 - [Assistant, MCP server, and more: Roblox staff Q&A](https://www.youtube.com/watch?v=4jd-Yo-hFow) · 43:40
-- [How to polish a 3-lane FPS map on Roblox](https://www.youtube.com/watch?v=-Q9mg1hyqMY) · 11:28 · [Repère 9:43](https://www.youtube.com/watch?v=-Q9mg1hyqMY&t=583s)
+- [How to polish a 3-lane FPS map on Roblox](https://www.youtube.com/watch?v=-Q9mg1hyqMY) · 11:28 · [Jump to 9:43](https://www.youtube.com/watch?v=-Q9mg1hyqMY&t=583s)
 - [How to use Configs and Experimentation to grow your game faster](https://www.youtube.com/watch?v=-CdXP025MvU) · 22:13
 - [How Home Recommendations & Ads Actually Work](https://www.youtube.com/watch?v=tUz_OekIIiU) · 35:28
 - [Learn more about rewarded video ads](https://www.youtube.com/watch?v=7AtvvUxvCaU) · 50:36
@@ -145,7 +145,7 @@ Les vidéos de Learn et de sa page « More » apparaissent en premier. Les autre
 - [How to make a sliding door without code on Roblox](https://www.youtube.com/watch?v=qRew48qU7K0) · 3:16
 - [Building with Drag Detectors on Roblox](https://www.youtube.com/watch?v=D7AnUcXqDwo) · 3:53
 
-## Archives complémentaires
+## More from the archive
 
 - [Immersive from day one and still growing seven years later: Twin Atlas on building games that las...](https://www.youtube.com/watch?v=MOcPGbL1OZw) · 52:14
 - [Finding the Drive: Making a High-Fidelity Racing Game on Roblox](https://www.youtube.com/watch?v=yatnHuHf2ak) · 3:32

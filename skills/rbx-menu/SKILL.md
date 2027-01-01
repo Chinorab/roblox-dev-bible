@@ -1,26 +1,26 @@
 ---
 name: rbx-menu
-description: "Refondre un menu responsive, éviter les chevauchements et garder les réglages accessibles au tactile et à la manette."
+description: "Redesign responsive menus without overlap while retaining touch and gamepad accessibility."
 ---
 
-# Faire tenir le salon sur un petit écran
+# Fit the lobby on a small screen
 
-> « Le panneau des bots passe sous le bandeau du joueur. »
+> "The NPC settings panel slides underneath the player banner."
 
-## Intervention
+## Workflow
 
-1. Cartographie un écran réel et note l’ordre de lecture. Réserve des régions distinctes : navigation, contenu, pied. Respecte les zones sûres de ScreenGui ; le fond décoratif peut être séparé des commandes interactives.
-2. Place les options dans un UIListLayout avec UIPadding. Réserve le pied hors du défilement. Si la hauteur utile manque, active AutomaticCanvasSize sur l’axe vertical d’un ScrollingFrame et vérifie la dernière ligne.
-3. Quand les largeurs minimales des colonnes dépassent la place, remplace l’aperçu secondaire par un volet ouvrable. Garde un état partagé entre variantes sans réinitialiser les choix au redimensionnement.
-4. Relie GuiButton.Activated, définis la sélection initiale et rends le focus au bouton appelant à la fermeture. Pour un volet modal, bloque aussi les interactions sous-jacentes.
+1. Sketch the screen and its reading order. Reserve separate navigation, content and footer regions. Respect ScreenGui safe areas; separate decorative background from interactive controls.
+2. Place options in UIListLayout with UIPadding. Keep the footer outside the scroll area. When height is insufficient, enable vertical AutomaticCanvasSize on a ScrollingFrame and verify the last item.
+3. When minimum column widths no longer fit, replace the secondary preview with an expandable panel. Keep shared state when resizing.
+4. Use GuiButton.Activated, set initial selection and return focus to the button that opened the panel when it closes. For modals, block background interactions too.
 
-**Piège :** Augmenter ZIndex décide quelle option disparaît ; cela ne réserve pas de place.
+**Pitfall:** Raising ZIndex determines what gets hidden; it does not reserve space.
 
-## Preuve attendue
+## Acceptance criteria
 
-Capture volet ouvert et fermé en 390×844, 844×390 et 1594×608 avec libellés allongés. Atteins la dernière option sans souris et vérifie que Valider reste utilisable.
+Capture panel open and closed at 390×844, 844×390 and 1594×608 with long labels. Reach last option without mouse and confirm action remains usable.
 
-## Ressources
+## Resources
 
 - [Roblox · on-screen-containers](https://create.roblox.com/docs/ui/on-screen-containers)
 - [Roblox · list-flex-layouts](https://create.roblox.com/docs/ui/list-flex-layouts)

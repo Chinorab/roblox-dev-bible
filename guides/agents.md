@@ -1,40 +1,40 @@
-# Utiliser les fiches avec un assistant de développement
+# Use these skills with a development assistant
 
-## Sans installation
+## Without installation
 
-Une fiche est un dossier autonome, pas un plugin Studio. Fournis à l’agent le fichier SKILL.md de la compétence voulue et, s’il en contient, ses fichiers Luau. S’il peut lire le dépôt, indique simplement le chemin. Décris le résultat voulu, les éléments à préserver et la preuve attendue.
+A skill is a self-contained folder, not a Studio plugin. Supply its SKILL.md and any accompanying Luau files. If the agent can read the repository, give it the path. Describe the desired outcome, what must be preserved and how to prove success.
 
-> Lis skills/rbx-pas/SKILL.md et son module. Inspecte d’abord les pistes et les sons existants. Explique pourquoi il y a deux pas par contact. Sur une copie locale, ne change que les pas, sans changer l’ambiance. Si Studio est disponible, compare bois, béton et saut à deux clients. Distingue clairement observations, hypothèses et tests non exécutés. Ne publie rien.
+> Read skills/rbx-footsteps/SKILL.md and its module. Inspect the existing tracks and sounds first. Explain why two steps play on one contact. In a local copy, modify footsteps only, preserving ambience. If Studio is available compare wood, concrete and jumping from two clients. Distinguish observations, hypotheses and unexecuted tests. Do not publish.
 
-Autre exemple, sans accès à un jeu :
+Without access to a game:
 
-> À partir de skills/rbx-chemins/SKILL.md, écris un test minimal où un agent avance en cercle sans se rapprocher du jalon. Explique quand réinitialiser Progress. Je veux une simulation hors moteur, pas un accès à mon compte.
+> Using skills/rbx-pathfinding/SKILL.md, write a minimal test of an agent moving in circles without approaching a waypoint. Explain when to reset Progress. I want a simulation outside the engine, not account access.
 
-## Copier uniquement ce dont tu as besoin
+## Copy only needed skills
 
-Depuis la racine du dépôt extrait, avec Python 3.9 ou plus récent. Sous Windows, remplace `python` par `py -3` si nécessaire ; sur macOS/Linux, par `python3`. Aucun paquet à télécharger.
+From the repository root with Python 3.9+. On Windows substitute `py -3` if needed; macOS/Linux `python3`. No dependency download.
 
 ```sh
 python tools/bible.py list
-python tools/bible.py list materiau
-python tools/bible.py show rbx-pas
+python tools/bible.py list material
+python tools/bible.py show rbx-footsteps
 python tools/bible.py check
-python tools/bible.py install rbx-pas rbx-ik --dest "../kit-studio"
-python tools/bible.py install rbx-pas rbx-ik --dest "../kit-studio" --apply
+python tools/bible.py install rbx-footsteps rbx-ik --dest "../studio-kit"
+python tools/bible.py install rbx-footsteps rbx-ik --dest "../studio-kit" --apply
 ```
 
-La première commande install prévisualise. La seconde crée deux dossiers sous kit-studio ; elle refuse une fiche inconnue ou déjà présente avant le début des copies. S’il y a une erreur système pendant une copie, vérifie les dossiers déjà écrits. Aucun chemin d’agent n’est présumé, aucun compte connecté. Pour un outil compatible, désigne son dossier de compétences de projet à la place du dossier d’essai, après vérification de sa convention et des droits d’accès. Recharge le projet si nécessaire. Pour revenir en arrière, retire uniquement les dossiers que tu viens d’ajouter.
+The first install previews; the second copies two folders. Unknown or existing targets are rejected before copying. If a system error interrupts a copy, inspect partially written folders. No agent path presumed, no account connection. For compatible tools specify the project's skills folder after confirming conventions and permissions. Reload if necessary. To undo, remove only folders you just added.
 
-## Combiner sans créer trois auteurs du même code
+## Combine without conflicting authors
 
-| Projet | Ordre de lecture | Point de contrôle |
+| Project | Reading order | Checkpoint |
 | :-- | :-- | :-- |
-| Coopération au camp | rbx-camp → rbx-remotes → rbx-multi | Deux clients ne consomment pas deux kits sur une seule case. |
-| Personnage qui marche | rbx-animation → rbx-ik → rbx-pas | Un témoin voit le geste ; un seul son par appui. |
-| Ville vivante | rbx-pont → rbx-chemins → rbx-garde → rbx-stream | Le passage est valide avant de corriger les choix des PNJ. |
-| Sortie mobile | rbx-menu → rbx-accessibilite → rbx-mobile → rbx-profil | Joignable au pouce, compréhensible sans son, mesuré sur appareil. |
-| Rétention | rbx-accueil → rbx-parcours → rbx-retour | Séparer réussite immédiate, revanche et retour le lendemain. |
+| Camp co-op | rbx-camp → rbx-remotes → rbx-multiplayer | Two clients cannot consume two kits for one cell. |
+| Walking character | rbx-animation → rbx-ik → rbx-footsteps | Witness sees gesture; one sound per step. |
+| Living town | rbx-bridge → rbx-pathfinding → rbx-npc → rbx-stream | Validate passage before NPC choices. |
+| Mobile release | rbx-menu → rbx-accessibility → rbx-mobile → rbx-profiling | Reachable by thumb, understandable muted, measured on hardware. |
+| Retention | rbx-onboarding → rbx-funnel → rbx-retention | Separate immediate success, rematch and next-day return. |
 
-Confie les revues à plusieurs personnes si nécessaire, mais choisis un seul intégrateur pour une même ressource. Ne fournis ni cookie, ni jeton, ni données de joueurs. Ne confonds pas autorisation de modifier une copie et autorisation de publier.
+Delegate reviews if needed but choose one integrator per shared resource. Never supply cookies, tokens or player data. Permission to edit a copy is not permission to publish.
 
-**Fiche de restitution à demander :** état initial reproductible · fichiers touchés · plus petit changement suffisant · tests réellement exécutés et résultats · tests restants · point de retour.
+**Ask for a report:** initial reproducible state · files changed · smallest sufficient change · tests actually run and results · remaining checks · rollback point.

@@ -1,27 +1,27 @@
 ---
 name: rbx-remotes
-description: "Concevoir un RemoteEvent client vers serveur avec validation, limitation de débit et refus explicites."
+description: "Design client-to-server RemoteEvents with validation, rate limiting and explicit rejection."
 ---
 
-# Valider une intention réseau
+# Validate a network intent
 
-> « Le joueur doit ouvrir un coffre, pas choisir la récompense. »
+> "The player should open a chest, not choose their reward."
 
-## Intervention
+## Workflow
 
-1. Définis le contrat : le client transmet seulement un identifiant court de coffre. Le premier paramètre de OnServerEvent est le Player fourni par le moteur ; n’accepte pas un autre propriétaire dans la charge utile.
-2. Crée un Budget par joueur et par action, par exemple `Budget(4, 2, os.clock())` ; refuse si `take(os.clock())` est faux. Libère les compteurs lors de PlayerRemoving.
-3. Valide forme, longueur et identifiant dans un registre serveur. Vérifie état vivant, proximité, droit et disponibilité. Déduis la récompense de la configuration serveur.
-4. Réserve le coffre avant tout appel suspendu. Donne une seule fois, traite l’échec puis renvoie l’état confirmé au demandeur. Limite aussi les messages de refus.
+1. Define the contract: the client sends only a short chest identifier. The first OnServerEvent parameter is the engine-provided Player; never accept an alternative owner from the payload.
+2. Allocate a Budget per player and action, e.g. `Budget(4, 2, os.clock())`; reject when `take(os.clock())` is false. Release counters on PlayerRemoving.
+3. Validate shape, length and registry membership. Check alive state, distance, permission and availability on the server. Derive the reward from server configuration.
+4. Reserve the chest before any yield. Grant once, handle failure, then return confirmed state to the requester. Limit rejection messages too.
 
-**Piège :** Le budget freine une rafale mais ne prouve ni la propriété ni l’unicité d’un achat.
+**Pitfall:** Rate limiting does not establish ownership or purchase uniqueness.
 
-## Preuve attendue
+## Acceptance criteria
 
-Dans une place de test, deux clients ouvrent le même coffre ; un seul reçoit le gain. Simule aussi une clé inconnue, une distance excessive et six demandes simultanées : vérifie que les refus ne modifient aucun solde.
+In a test place, have two clients open the same chest; one reward only. Test unknown key, excessive distance and six simultaneous requests: rejected requests must not change balances.
 
-## Ressources
+## Resources
 
 - [Roblox · remote](https://create.roblox.com/docs/scripting/events/remote)
 - [Roblox · client-server-boundary](https://create.roblox.com/docs/scripting/security/client-server-boundary)
-- [Module Luau à adapter](scripts/Budget.luau)
+- [Adaptable Luau module](scripts/Budget.luau)

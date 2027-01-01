@@ -1,26 +1,26 @@
 ---
 name: rbx-mix
-description: "Corriger un vent trop fort, des impacts fatigants ou une lecture doublée sans changer le reste du mix."
+description: "Fix overwhelming wind, tiring impacts or duplicate playback without changing unrelated audio."
 ---
 
-# Séparer ambiance, voix et effets
+# Separate ambience, voice and effects
 
-> « Je veux entendre les indications et les pas malgré le vent. »
+> "I need to hear instructions and steps over the wind."
 
-## Intervention
+## Workflow
 
-1. Établis une scène répétable avec vent, pas, signal court et dialogue. Coupe chaque source séparément pour distinguer clip agressif, double lecture et accumulation de plusieurs sources.
-2. Dessine le routage. Pour les Sound existants, sépare les SoundGroup. Pour le graphe moderne, suis les Wire de chaque AudioPlayer vers l’émetteur spatial ou la sortie et contrôle le gain avec un AudioFader dédié.
-3. Commence par réduire le vent. Si le dialogue reste masqué, baisse temporairement l’ambiance pendant les répliques ; conserve le volume choisi par le joueur et restaure-le après la dernière voix.
-4. Vérifie les distances d’atténuation des sources 3D. Sur les événements simultanés, plafonne les lecteurs concurrents plutôt que d’augmenter le volume général.
+1. Create a repeatable scene with wind, footsteps, short alert and dialogue. Mute sources individually to distinguish harsh clips, duplicate playback and accumulated sources.
+2. Trace the audio routes. For existing Sound objects, use separate SoundGroups. For modern graphs trace Wires from AudioPlayer to spatial emitter or output, adjusting gains with dedicated AudioFaders.
+3. Reduce wind first. If dialogue is still masked, temporarily lower ambience during speech; retain player-selected gain and restore after the final line.
+4. Check 3D rolloff distances. For simultaneous events cap concurrent sources instead of increasing overall volume.
 
-**Piège :** Multiplier le gain courant à chaque changement finit par écraser le réglage de départ.
+**Pitfall:** Multiplying the current gain repeatedly destroys the original setting.
 
-## Preuve attendue
+## Acceptance criteria
 
-Livre les chemins de routage et valeurs avant/après. Sur casque puis haut-parleur, teste dialogue coupé, deux voix qui se chevauchent et cinq sources proches. Annonce explicitement si personne n’a écouté le résultat.
+Provide before/after routing and values. With headphones and speakers test interrupted dialogue, overlapping voices and five nearby sources. State explicitly if the result was not listened to.
 
-## Ressources
+## Resources
 
 - [Roblox · objects](https://create.roblox.com/docs/audio/objects)
 - [Roblox · effects](https://create.roblox.com/docs/audio/effects)

@@ -9049,7 +9049,7 @@
  ],
  [
   "API",
-  "BevelMesh · obsolète",
+  "BevelMesh · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/BevelMesh",
   "",
   "reference/engine/classes/BevelMesh.yaml",
@@ -9113,7 +9113,7 @@
  ],
  [
   "API",
-  "BodyAngularVelocity · obsolète",
+  "BodyAngularVelocity · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/BodyAngularVelocity",
   "AngularVelocity MaxTorque P",
   "reference/engine/classes/BodyAngularVelocity.yaml",
@@ -9129,7 +9129,7 @@
  ],
  [
   "API",
-  "BodyForce · obsolète",
+  "BodyForce · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/BodyForce",
   "Force",
   "reference/engine/classes/BodyForce.yaml",
@@ -9137,7 +9137,7 @@
  ],
  [
   "API",
-  "BodyGyro · obsolète",
+  "BodyGyro · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/BodyGyro",
   "CFrame D MaxTorque P",
   "reference/engine/classes/BodyGyro.yaml",
@@ -9145,7 +9145,7 @@
  ],
  [
   "API",
-  "BodyMover · obsolète",
+  "BodyMover · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/BodyMover",
   "",
   "reference/engine/classes/BodyMover.yaml",
@@ -9161,7 +9161,7 @@
  ],
  [
   "API",
-  "BodyPosition · obsolète",
+  "BodyPosition · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/BodyPosition",
   "D GetLastForce MaxForce P Position ReachedTarget",
   "reference/engine/classes/BodyPosition.yaml",
@@ -9169,7 +9169,7 @@
  ],
  [
   "API",
-  "BodyThrust · obsolète",
+  "BodyThrust · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/BodyThrust",
   "Force Location",
   "reference/engine/classes/BodyThrust.yaml",
@@ -9177,7 +9177,7 @@
  ],
  [
   "API",
-  "BodyVelocity · obsolète",
+  "BodyVelocity · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/BodyVelocity",
   "GetLastForce MaxForce P Velocity lastForce",
   "reference/engine/classes/BodyVelocity.yaml",
@@ -9657,7 +9657,7 @@
  ],
  [
   "API",
-  "CustomEvent · obsolète",
+  "CustomEvent · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/CustomEvent",
   "GetAttachedReceivers ReceiverConnected ReceiverDisconnected SetValue",
   "reference/engine/classes/CustomEvent.yaml",
@@ -9665,7 +9665,7 @@
  ],
  [
   "API",
-  "CustomEventReceiver · obsolète",
+  "CustomEventReceiver · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/CustomEventReceiver",
   "EventConnected EventDisconnected GetCurrentValue Source SourceValueChanged",
   "reference/engine/classes/CustomEventReceiver.yaml",
@@ -9689,7 +9689,7 @@
  ],
  [
   "API",
-  "CylinderMesh · obsolète",
+  "CylinderMesh · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/CylinderMesh",
   "",
   "reference/engine/classes/CylinderMesh.yaml",
@@ -9905,7 +9905,7 @@
  ],
  [
   "API",
-  "DoubleConstrainedValue · obsolète",
+  "DoubleConstrainedValue · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/DoubleConstrainedValue",
   "Changed MaxValue MinValue Value",
   "reference/engine/classes/DoubleConstrainedValue.yaml",
@@ -10073,7 +10073,7 @@
  ],
  [
   "API",
-  "Flag · obsolète",
+  "Flag · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/Flag",
   "TeamColor",
   "reference/engine/classes/Flag.yaml",
@@ -10081,7 +10081,7 @@
  ],
  [
   "API",
-  "FlagStand · obsolète",
+  "FlagStand · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/FlagStand",
   "FlagCaptured TeamColor",
   "reference/engine/classes/FlagStand.yaml",
@@ -10113,7 +10113,7 @@
  ],
  [
   "API",
-  "FloorWire · obsolète",
+  "FloorWire · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/FloorWire",
   "CycleOffset From StudsBetweenTextures Texture TextureSize To Velocity WireRadius",
   "reference/engine/classes/FloorWire.yaml",
@@ -10177,7 +10177,7 @@
  ],
  [
   "API",
-  "FunctionalTest · obsolète",
+  "FunctionalTest · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/FunctionalTest",
   "Description Error Failed Pass Passed Warn",
   "reference/engine/classes/FunctionalTest.yaml",
@@ -10273,7 +10273,7 @@
  ],
  [
   "API",
-  "Glue · obsolète",
+  "Glue · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/Glue",
   "F0 F1 F2 F3",
   "reference/engine/classes/Glue.yaml",
@@ -10337,7 +10337,7 @@
  ],
  [
   "API",
-  "GuiMain · obsolète",
+  "GuiMain · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/GuiMain",
   "",
   "reference/engine/classes/GuiMain.yaml",
@@ -10417,7 +10417,7 @@
  ],
  [
   "API",
-  "Hat · obsolète",
+  "Hat · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/Hat",
   "",
   "reference/engine/classes/Hat.yaml",
@@ -10465,7 +10465,7 @@
  ],
  [
   "API",
-  "Hint · obsolète",
+  "Hint · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/Hint",
   "",
   "reference/engine/classes/Hint.yaml",
@@ -10473,7 +10473,7 @@
  ],
  [
   "API",
-  "Hole · obsolète",
+  "Hole · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/Hole",
   "",
   "reference/engine/classes/Hole.yaml",
@@ -10481,7 +10481,7 @@
  ],
  [
   "API",
-  "Hopper · obsolète",
+  "Hopper · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/Hopper",
   "",
   "reference/engine/classes/Hopper.yaml",
@@ -10489,7 +10489,7 @@
  ],
  [
   "API",
-  "HopperBin · obsolète",
+  "HopperBin · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/HopperBin",
   "Active BinType Deselected Selected",
   "reference/engine/classes/HopperBin.yaml",
@@ -10657,7 +10657,7 @@
  ],
  [
   "API",
-  "IntConstrainedValue · obsolète",
+  "IntConstrainedValue · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/IntConstrainedValue",
   "Changed MaxValue MinValue Value",
   "reference/engine/classes/IntConstrainedValue.yaml",
@@ -10705,7 +10705,7 @@
  ],
  [
   "API",
-  "JointsService · obsolète",
+  "JointsService · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/JointsService",
   "ClearJoinAfterMoveJoints CreateJoinAfterMoveJoints SetJoinAfterMoveInstance SetJoinAfterMoveTarget ShowPermissibleJoints",
   "reference/engine/classes/JointsService.yaml",
@@ -10897,7 +10897,7 @@
  ],
  [
   "API",
-  "ManualGlue · obsolète",
+  "ManualGlue · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/ManualGlue",
   "",
   "reference/engine/classes/ManualGlue.yaml",
@@ -10905,7 +10905,7 @@
  ],
  [
   "API",
-  "ManualSurfaceJointInstance · obsolète",
+  "ManualSurfaceJointInstance · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/ManualSurfaceJointInstance",
   "",
   "reference/engine/classes/ManualSurfaceJointInstance.yaml",
@@ -10913,7 +10913,7 @@
  ],
  [
   "API",
-  "ManualWeld · obsolète",
+  "ManualWeld · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/ManualWeld",
   "",
   "reference/engine/classes/ManualWeld.yaml",
@@ -11025,7 +11025,7 @@
  ],
  [
   "API",
-  "Message · obsolète",
+  "Message · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/Message",
   "Text",
   "reference/engine/classes/Message.yaml",
@@ -11081,7 +11081,7 @@
  ],
  [
   "API",
-  "MotorFeature · obsolète",
+  "MotorFeature · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/MotorFeature",
   "",
   "reference/engine/classes/MotorFeature.yaml",
@@ -11201,7 +11201,7 @@
  ],
  [
   "API",
-  "OpenCloudApiV1 · obsolète",
+  "OpenCloudApiV1 · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/OpenCloudApiV1",
   "",
   "reference/engine/classes/OpenCloudApiV1.yaml",
@@ -11209,7 +11209,7 @@
  ],
  [
   "API",
-  "OpenCloudService · obsolète",
+  "OpenCloudService · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/OpenCloudService",
   "",
   "reference/engine/classes/OpenCloudService.yaml",
@@ -11401,7 +11401,7 @@
  ],
  [
   "API",
-  "Plane · obsolète",
+  "Plane · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/Plane",
   "",
   "reference/engine/classes/Plane.yaml",
@@ -11625,7 +11625,7 @@
  ],
  [
   "API",
-  "PointsService · obsolète",
+  "PointsService · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/PointsService",
   "PointsAwarded",
   "reference/engine/classes/PointsService.yaml",
@@ -11929,7 +11929,7 @@
  ],
  [
   "API",
-  "RocketPropulsion · obsolète",
+  "RocketPropulsion · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/RocketPropulsion",
   "Abort CartoonFactor Fire MaxSpeed MaxThrust MaxTorque ReachedTarget Target TargetOffset TargetRadius ThrustD ThrustP TurnD TurnP",
   "reference/engine/classes/RocketPropulsion.yaml",
@@ -11953,7 +11953,7 @@
  ],
  [
   "API",
-  "Rotate · obsolète",
+  "Rotate · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/Rotate",
   "",
   "reference/engine/classes/Rotate.yaml",
@@ -11961,7 +11961,7 @@
  ],
  [
   "API",
-  "RotateP · obsolète",
+  "RotateP · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/RotateP",
   "",
   "reference/engine/classes/RotateP.yaml",
@@ -11969,7 +11969,7 @@
  ],
  [
   "API",
-  "RotateV · obsolète",
+  "RotateV · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/RotateV",
   "",
   "reference/engine/classes/RotateV.yaml",
@@ -12153,7 +12153,7 @@
  ],
  [
   "API",
-  "SelectionPartLasso · obsolète",
+  "SelectionPartLasso · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/SelectionPartLasso",
   "Part",
   "reference/engine/classes/SelectionPartLasso.yaml",
@@ -12161,7 +12161,7 @@
  ],
  [
   "API",
-  "SelectionPointLasso · obsolète",
+  "SelectionPointLasso · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/SelectionPointLasso",
   "Point",
   "reference/engine/classes/SelectionPointLasso.yaml",
@@ -12265,7 +12265,7 @@
  ],
  [
   "API",
-  "SkateboardPlatform · obsolète",
+  "SkateboardPlatform · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/SkateboardPlatform",
   "ApplySpecificImpulse Controller ControllingHumanoid Equipped MoveStateChanged Steer StickyWheels Throttle Unequipped",
   "reference/engine/classes/SkateboardPlatform.yaml",
@@ -12273,7 +12273,7 @@
  ],
  [
   "API",
-  "Skin · obsolète",
+  "Skin · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/Skin",
   "SkinColor",
   "reference/engine/classes/Skin.yaml",
@@ -12313,7 +12313,7 @@
  ],
  [
   "API",
-  "Snap · obsolète",
+  "Snap · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/Snap",
   "",
   "reference/engine/classes/Snap.yaml",
@@ -12505,7 +12505,7 @@
  ],
  [
   "API",
-  "Status · obsolète",
+  "Status · deprecated",
   "https://create.roblox.com/docs/reference/engine/classes/Status",
   "",
   "reference/engine/classes/Status.yaml",
@@ -15553,7 +15553,7 @@
  ],
  [
   "API",
-  "GearGenreSetting · obsolète",
+  "GearGenreSetting · deprecated",
   "https://create.roblox.com/docs/reference/engine/enums/GearGenreSetting",
   "",
   "reference/engine/enums/GearGenreSetting.yaml",
@@ -15561,7 +15561,7 @@
  ],
  [
   "API",
-  "GearType · obsolète",
+  "GearType · deprecated",
   "https://create.roblox.com/docs/reference/engine/enums/GearType",
   "",
   "reference/engine/enums/GearType.yaml",
@@ -15569,7 +15569,7 @@
  ],
  [
   "API",
-  "Genre · obsolète",
+  "Genre · deprecated",
   "https://create.roblox.com/docs/reference/engine/enums/Genre",
   "Adventure All Fantasy Funny Ninja Pirate Scary SciFi SkatePark Sports TownAndCity Tutorial War WildWest",
   "reference/engine/enums/Genre.yaml",
@@ -17009,7 +17009,7 @@
  ],
  [
   "API",
-  "SaveFilter · obsolète",
+  "SaveFilter · deprecated",
   "https://create.roblox.com/docs/reference/engine/enums/SaveFilter",
   "SaveAll SaveGame SaveWorld",
   "reference/engine/enums/SaveFilter.yaml",
@@ -17257,7 +17257,7 @@
  ],
  [
   "API",
-  "Status · obsolète",
+  "Status · deprecated",
   "https://create.roblox.com/docs/reference/engine/enums/Status",
   "",
   "reference/engine/enums/Status.yaml",

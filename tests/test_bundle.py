@@ -1,4 +1,4 @@
-"""Tests hors Studio : structure du lieu, provenance des scripts et liens internes."""
+"""Offline checks: place structure, exact source embedding and internal links."""
 import json,re,unittest
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -38,4 +38,4 @@ class Package(unittest.TestCase):
         for n in notes:
             self.assertIn(n['id'],[v['id'] for v in videos])
             self.assertTrue((ROOT/'skills'/('rbx-'+n['skill'])/'SKILL.md').is_file())
-            self.assertIn(n['id']+'&t='+str(n['t'])+'s',read(ROOT/'sources/ateliers.md'))
+            self.assertIn(n['id']+'&t='+str(n['t'])+'s',read(ROOT/'sources/workshops.md'))

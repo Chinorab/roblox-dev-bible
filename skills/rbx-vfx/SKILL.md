@@ -1,27 +1,27 @@
 ---
 name: rbx-vfx
-description: "Créer des effets courts avec ParticleEmitter, qualité par distance et budget partagé côté client."
+description: "Create short ParticleEmitter effects with distance tiers and a shared local budget."
 ---
 
-# Limiter les particules sans perdre le signal
+# Budget particles without losing feedback
 
-> « Les étincelles font chuter le débit d’images quand plusieurs joueurs se rejoignent. »
+> "Sparks cause frame drops whenever several players arrive."
 
-## Intervention
+## Workflow
 
-1. Sépare le fait de jeu confirmé du rendu local. Transmets position et type d’effet plutôt que des instances physiques. Déduplique les événements déjà prédits par le client.
-2. Oriente un Attachment selon la surface. Pour un éclat ponctuel, mets Rate à zéro et appelle Emit avec le résultat de Burst(distance, remaining, reduced). remaining est un budget commun décrémenté après chaque émission.
-3. Écarte les effets invisibles, réduis taille à l’écran et durée de vie des couches transparentes. Garde un signal alternatif visible si le budget atteint zéro.
-4. Réutilise les émetteurs seulement après disparition des particules ; impose aussi une limite d’instances actives. Compare les captures MicroProfiler sur la même caméra.
+1. Separate the confirmed game event from local rendering. Send position and effect type rather than physics instances. Deduplicate client-predicted events.
+2. Orient an Attachment relative to the surface. For a burst set Rate to zero and Emit the count from Burst(distance, remaining, reduced). remaining is the shared budget decreased after each burst.
+3. Cull invisible effects, reduce screen coverage and transparent layer lifetime. Keep alternative feedback visible when budget reaches zero.
+4. Reuse emitters only when prior particles expire; cap active instances too. Compare MicroProfiler captures with identical camera.
 
-**Piège :** Compter seulement les émetteurs ne mesure ni les particules vivantes ni le recouvrement à l’écran.
+**Pitfall:** Counting emitters alone does not measure live particles or overdraw.
 
-## Preuve attendue
+## Acceptance criteria
 
-Regroupe vingt événements sur une image. Avec un budget fixé à 30, aucune émission cumulée supérieure à 30 ; vérifie les seuils de 30 et 100 studs ainsi que le mode réduit. Compare le coût mesuré.
+Group twenty events in one frame. With budget 30 the total must not exceed 30; test 30 and 100 stud thresholds and reduced mode. Compare measured cost.
 
-## Ressources
+## Resources
 
 - [Roblox · particle-emitters](https://create.roblox.com/docs/effects/particle-emitters)
 - [Roblox · microprofiler](https://create.roblox.com/docs/performance-optimization/microprofiler)
-- [Module Luau à adapter](scripts/Burst.luau)
+- [Adaptable Luau module](scripts/Burst.luau)

@@ -1,26 +1,26 @@
 ---
 name: rbx-luau
-description: "Extraire et typer en Luau strict une règle de score, de seuil ou de durée testable sans Studio."
+description: "Extract a strictly typed Luau rule for scoring, thresholds or timing that can be tested without Studio."
 ---
 
-# Isoler la règle de jeu
+# Isolate a game rule
 
-> « Pourquoi le compteur de victoire se déclenche-t-il deux fois ? »
+> "Why does the victory counter trigger twice?"
 
-## Intervention
+## Workflow
 
-1. Repère tous les auteurs du compteur. Confie le score au serveur ; transforme le HUD en lecteur de la valeur confirmée.
-2. Écris un ModuleScript sans accès à game ni horloge. Passe les nombres en paramètres : `local function franchit(avant: number, apres: number, but: number): boolean` puis `return avant < but and apres >= but`, `end`, `return franchit`. Active `--!strict` en tête.
-3. Décide si une baisse de score peut rouvrir le seuil. Si non, garde un drapeau par manche dans le contrôleur serveur ; ferme-le avant toute opération qui peut suspendre le script.
-4. Raccorde le module à une seule transition puis supprime les anciennes émissions concurrentes après comparaison. Ne confonds pas le cache du module et un état partagé entre client et serveur.
+1. Identify every writer of the counter. Let the server own the score and have the HUD read confirmed state.
+2. Extract a ModuleScript without game or clock dependencies. Pass numbers explicitly: `local function crossed(before: number, after: number, goal: number): boolean`, `return before < goal and after >= goal`, `end`, `return crossed`. Enable `--!strict`.
+3. Decide whether a score decrease can reopen the threshold. If not, keep a flag per round in the server controller and set it before any yielding operation.
+4. Connect the module to one transition and remove competing notifications after comparison. Module caching does not create shared memory between client and server.
 
-**Piège :** Un test d’égalité stricte rate le saut direct de 9 à 12.
+**Pitfall:** An exact equality check misses a jump from 9 directly to 12.
 
-## Preuve attendue
+## Acceptance criteria
 
-Pour un but de 10, teste 9→9, 9→10, 9→12 et 10→11 : faux, vrai, vrai, faux. Simule deux notifications à la même frame ; une seule victoire doit être attribuée. Livre la table entrée/sortie.
+With goal 10, test 9→9, 9→10, 9→12 and 10→11: false, true, true, false. Simulate two notifications in one frame; grant one victory. Provide the input/output table.
 
-## Ressources
+## Resources
 
 - [Roblox · type-checking](https://create.roblox.com/docs/luau/type-checking)
 - [Roblox · module](https://create.roblox.com/docs/scripting/module)

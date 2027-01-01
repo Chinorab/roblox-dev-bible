@@ -1,26 +1,26 @@
 ---
 name: rbx-debug
-description: "Utiliser Output, les points d’arrêt et la pile d’appels pour isoler une régression Luau reproductible."
+description: "Use Output, breakpoints and call stacks to isolate a reproducible Luau regression."
 ---
 
-# Retrouver la première divergence
+# Find the first divergence
 
-> « Le bouton de relance disparaît une partie sur trois. »
+> "The rematch button vanishes every third game."
 
-## Intervention
+## Workflow
 
-1. Fixe une suite d’actions et un état de départ. Sur une copie de test, compare une exécution réussie et une en échec.
-2. Filtre Output par contexte serveur ou client. Place une trace courte autour des trois frontières : événement source, écriture d’état, rendu. Note numéro de partie et ordre local sans données sensibles.
-3. Pose un point d’arrêt conditionnel sur la première écriture divergente. Inspecte les variables locales et remonte la pile ; vérifie les valeurs capturées par les callbacks.
-4. Si le défaut disparaît en pause, utilise plutôt des traces en mémoire de taille bornée. Corrige seulement la première rupture puis retire les traces temporaires.
+1. Keep the action sequence and initial state fixed. Compare a successful run with a failing one on a test copy.
+2. Filter Output by server or client. Add short traces at three boundaries: source event, state write and rendering. Include round number and local sequence, without sensitive data.
+3. Set a conditional breakpoint on the first divergent write. Inspect locals and stack; verify values captured by callbacks.
+4. If pausing hides the problem, use bounded in-memory traces instead. Fix the earliest break and remove temporary instrumentation.
 
-**Piège :** La dernière erreur visible peut être la conséquence d’une initialisation ratée beaucoup plus tôt.
+**Pitfall:** The last visible error may result from a much earlier initialization failure.
 
-## Preuve attendue
+## Acceptance criteria
 
-Livre les étapes minimales, l’invariant rompu et le nombre d’échecs avant/après sur la même série. Conserve une vérification qui échouait avant le correctif.
+Provide minimal reproduction, violated invariant and failures before/after for the same run series. Keep a check that failed before the fix.
 
-## Ressources
+## Resources
 
 - [Roblox · debugging](https://create.roblox.com/docs/studio/debugging)
 - [Roblox · output](https://create.roblox.com/docs/studio/output)

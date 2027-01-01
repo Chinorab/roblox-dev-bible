@@ -1,28 +1,28 @@
 ---
 name: rbx-dialogue
-description: "Concevoir un dialogue PNJ localisable, interrompable et sans double attribution de récompense."
+description: "Design localizable NPC dialogue with cancellation and no duplicate rewards."
 ---
 
-# Des dialogues qui résistent aux interruptions
+# Build interruptible dialogue
 
-> « Je veux passer le texte sans choisir la réponse par erreur. »
+> "Skip the text without accidentally choosing a response."
 
-## Intervention
+## Workflow
 
-1. Représente chaque nœud par identifiant, clé de localisation et transitions autorisées. Vérifie destinations manquantes, sorties accessibles et cycles intentionnels avant le rendu.
-2. Déclenche une session depuis le PNJ. Vérifie côté serveur accès, distance et progression au départ et à chaque choix utile. Le client ne transmet que l’identifiant du choix.
-3. Assigne la phrase entière au TextLabel. Révèle-la via MaxVisibleGraphemes plutôt qu’en découpant les octets. Une première activation termine la phrase ; seule la suivante sélectionne une réponse.
-4. À l’éloignement, au décès ou à la fermeture, invalide la session et annule les tâches d’écriture. Rends la caméra et les entrées. Toute récompense dépend d’une transition serveur unique.
+1. Represent nodes by identifier, localization key and allowed transitions. Validate missing destinations, reachable exits and intentional cycles before rendering.
+2. Start a session from the NPC. Validate access, distance and progression on server at entry and each meaningful choice. Client sends only choice ID.
+3. Assign the entire line to a TextLabel. Reveal via MaxVisibleGraphemes instead of slicing bytes. First activation completes phrase; next activation selects response.
+4. When the player walks away, dies or closes the dialogue, invalidate the session and cancel text tasks. Restore camera and input. Rewards depend on one server transition.
 
-**Piège :** Ne te fie pas à la longueur en octets d’une chaîne UTF-8 pour révéler les caractères.
+**Pitfall:** Byte length of UTF-8 is not a character count.
 
-## Preuve attendue
+## Acceptance criteria
 
-Teste « Étoile ⭐ », une phrase avec balise, un double appui et une disparition du PNJ pendant le texte. Aucun choix tardif ni gain en double.
+Test 'Café ⭐', a phrase with markup, two rapid clicks and an NPC that disappears mid-sentence. No stale choice or duplicate reward.
 
-## Ressources
+## Resources
 
 - [Roblox · proximity-prompts](https://create.roblox.com/docs/ui/proximity-prompts)
 - [Roblox · rich-text](https://create.roblox.com/docs/ui/rich-text)
 - [Roblox · TextLabel](https://create.roblox.com/docs/reference/engine/classes/TextLabel)
-- [Vidéo Roblox · 4:02](https://www.youtube.com/watch?v=oemMqSgj7pw&t=242s)
+- [Roblox video · 4:02](https://www.youtube.com/watch?v=oemMqSgj7pw&t=242s)

@@ -1,26 +1,26 @@
 ---
 name: rbx-import
-description: "Diagnostiquer échelle, pivot, textures et pièces mobiles d’un modèle 3D avant import définitif."
+description: "Diagnose scale, pivot, textures and moving parts before final 3D import."
 ---
 
-# Contrôler un modèle Blender dans Studio
+# Inspect Blender models in Studio
 
-> « Une charnière pivote autour du centre du bâtiment après import. »
+> "A hinge rotates around the center of the building after import."
 
-## Intervention
+## Workflow
 
-1. Définis dimensions cibles en studs et une pièce de référence mesurable. Sur une copie Blender, sépare éléments fixes et articulés, nomme les objets et vérifie les normales ainsi que les transformations.
-2. Place les origines sur les axes utiles. Exporte dans un format pris en charge puis inspecte l’arborescence et l’échelle dans l’aperçu Studio sans publier. Vérifie qu’une fusion automatique n’a pas supprimé les pièces mobiles.
-3. Dans une place de test, mesure les dimensions et compare les matériaux sous deux éclairages. Vérifie UV, couleur, normales et rugosité. Corrige l’échelle à une seule étape du pipeline.
-4. Vérifie le pivot importé et les attaches de rotation dans Studio. Utilise des collisions simplifiées ; garde le modèle précédent jusqu’à validation de l’animation complète et des droits d’utilisation.
+1. Define target dimensions in studs and a measurable reference. In a copy of the Blender file, separate fixed and articulated parts, name objects and check normals and transforms.
+2. Place origins on relevant axes. Export a supported format and inspect hierarchy and scale in Studio preview without publishing. Confirm automatic merging did not erase moving parts.
+3. In a test place, measure dimensions and compare materials under two lighting setups. Verify UVs, color, normals and roughness. Correct scale at one stage only.
+4. Check the imported pivot and rotation attachments. Use simplified collision; retain previous model until animation and usage rights are verified.
 
-**Piège :** Une origine Blender n’est pas à elle seule une liaison physique dans Studio.
+**Pitfall:** A Blender origin does not itself create a physical joint in Studio.
 
-## Preuve attendue
+## Acceptance criteria
 
-Livre dimensions attendues et obtenues, vue de face, profil et rotation à mi-course. Une porte ouverte doit libérer le passage sans déplacer le chambranle.
+Deliver expected versus actual dimensions, front and side views, and halfway rotation. The open door should clear the passage without shifting the frame.
 
-## Ressources
+## Resources
 
 - [Roblox · export-requirements](https://create.roblox.com/docs/art/modeling/export-requirements)
 - [Roblox · importer](https://create.roblox.com/docs/studio/importer)

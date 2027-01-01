@@ -1,5 +1,5 @@
 --!strict
--- Un compteur par joueur et par type de requête ; horloge serveur monotone en secondes.
+-- One counter per player and request type; monotonic server clock in seconds.
 return function(capacity: number, perSecond: number, start: number)
     assert(capacity >= 1 and perSecond > 0)
     local credit, last = capacity, start
