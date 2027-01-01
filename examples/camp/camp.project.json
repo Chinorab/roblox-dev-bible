@@ -1,0 +1,97 @@
+{
+  "name": "Bivouac",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Cell": {
+        "$path": "../../skills/rbx-camp/scripts/Cell.luau"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Camp": {
+        "$path": "Camp.server.luau"
+      },
+      "Budget": {
+        "$path": "../../skills/rbx-remotes/scripts/Budget.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Camp": {
+          "$path": "Camp.client.luau"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            224,
+            2,
+            224
+          ],
+          "Color": [
+            0.31,
+            0.43,
+            0.38
+          ],
+          "Material": "Grass",
+          "Locked": true,
+          "CFrame": [
+            0,
+            -1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            6,
+            0.6,
+            6
+          ],
+          "Neutral": true,
+          "Duration": 0,
+          "Color": [
+            0.98,
+            0.72,
+            0.28
+          ],
+          "CFrame": [
+            0,
+            0.3,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    }
+  }
+}

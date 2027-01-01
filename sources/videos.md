@@ -1,0 +1,348 @@
+# Répertoire vidéo
+
+Les vidéos de Learn et de sa page « More » apparaissent en premier. Les autres viennent des archives du catalogue officiel. « Repère » désigne un passage étudié à partir de ses sous-titres, pas un visionnage intégral.
+
+## Learn et More
+
+- [How to make natural sounds on Roblox](https://www.youtube.com/watch?v=B3bZHRfnwdo) · 2:56 · [Repère 1:27](https://www.youtube.com/watch?v=B3bZHRfnwdo&t=87s)
+- [How to Make A Simple R15 Rig with IK Legs In Blender](https://www.youtube.com/watch?v=N7n1xb3ucGU) · 17:35 · [Repère 9:31](https://www.youtube.com/watch?v=N7n1xb3ucGU&t=571s)
+- [How to create infinite worlds on Roblox](https://www.youtube.com/watch?v=QYpRCc1zBlI) · 6:28 · [Repère 3:31](https://www.youtube.com/watch?v=QYpRCc1zBlI&t=211s)
+- [How to make a 2.5D game on Roblox](https://www.youtube.com/watch?v=FsLTH64iWPw) · 9:22 · [Repère 5:02](https://www.youtube.com/watch?v=FsLTH64iWPw&t=302s)
+- [Useful Plugins and Tools for Roblox Animations in Blender](https://www.youtube.com/watch?v=kM1bDKESdvM) · 9:30 · [Repère 7:28](https://www.youtube.com/watch?v=kM1bDKESdvM&t=448s)
+- [Roblox made a friendslop template](https://www.youtube.com/watch?v=2XP882xARSQ) · 15:02 · [Repère 8:32](https://www.youtube.com/watch?v=2XP882xARSQ&t=512s)
+- [How to Start Making Roblox Animations in Blender](https://www.youtube.com/watch?v=4BDNkXHGBG0) · 5:15 · [Repère 3:06](https://www.youtube.com/watch?v=4BDNkXHGBG0&t=186s)
+- [How to add rain to Roblox games](https://www.youtube.com/watch?v=awH9TlwM6d4) · 8:44 · [Repère 6:48](https://www.youtube.com/watch?v=awH9TlwM6d4&t=408s)
+- [Get a sneak peek at Bungie co-founder's new Roblox game](https://www.youtube.com/watch?v=Zn9u4sTNTag) · 30:45
+- [How Procedural Models work on Roblox](https://www.youtube.com/watch?v=gu1iPJmyMgA) · 15:13 · [Repère 11:56](https://www.youtube.com/watch?v=gu1iPJmyMgA&t=716s)
+- [Set up joints for the new advanced Avatars on Roblox](https://www.youtube.com/watch?v=nmJtH4a5xPQ) · 14:31 · [Repère 7:14](https://www.youtube.com/watch?v=nmJtH4a5xPQ&t=434s)
+- [How to start using Server Authority on Roblox](https://www.youtube.com/watch?v=-DJy_CfK2Vk) · 7:34 · [Repère 1:32](https://www.youtube.com/watch?v=-DJy_CfK2Vk&t=92s)
+- [How to make a top down camera system (MOBAs, RTS) on Roblox](https://www.youtube.com/watch?v=qx7T7EDPqPA) · 10:02 · [Repère 5:17](https://www.youtube.com/watch?v=qx7T7EDPqPA&t=317s)
+- [How to build a simple dialog system on Roblox](https://www.youtube.com/watch?v=oemMqSgj7pw) · 5:54 · [Repère 4:34](https://www.youtube.com/watch?v=oemMqSgj7pw&t=274s)
+- [How Server Authority works on Roblox](https://www.youtube.com/watch?v=hb14MxhZiOU) · 14:21 · [Repère 10:56](https://www.youtube.com/watch?v=hb14MxhZiOU&t=656s)
+- [How to not hate editing your 3D models on Roblox](https://www.youtube.com/watch?v=uElRpN1ZQ-4) · 4:37 · [Repère 2:32](https://www.youtube.com/watch?v=uElRpN1ZQ-4&t=152s)
+- [Hardware Testing Guide](https://www.youtube.com/watch?v=m6zSJpk6neU) · 13:19 · [Repère 7:15](https://www.youtube.com/watch?v=m6zSJpk6neU&t=435s)
+- [How to make a game using AI on Roblox](https://www.youtube.com/watch?v=XsY8xhluuZM) · 11:18
+- [How to start coding with AI on Roblox (MCP)](https://www.youtube.com/watch?v=v8r1d80DxOY) · 3:55
+- [How the Input Action System works on Roblox](https://www.youtube.com/watch?v=Fg-Ksoa7b-s) · 8:42 · [Repère 1:50](https://www.youtube.com/watch?v=Fg-Ksoa7b-s&t=110s)
+- [Next-gen workflows on Roblox](https://www.youtube.com/watch?v=ZlXA6QwJrHM) · 16:30
+- [How to make guard NPCs using a state machine](https://www.youtube.com/watch?v=nlVpAZEkxgo) · 8:25 · [Repère 1:37](https://www.youtube.com/watch?v=nlVpAZEkxgo&t=97s)
+- [How client-server architecture works on Roblox](https://www.youtube.com/watch?v=ougjxNrDvQo) · 8:43 · [Repère 4:49](https://www.youtube.com/watch?v=ougjxNrDvQo&t=289s)
+- [How avatar head validation works on Roblox](https://www.youtube.com/watch?v=OwhkWzSBnf0) · 5:41
+- [How to make an ad campaign with Roblox Ads Manager](https://www.youtube.com/watch?v=5HcH-9E7USc) · 3:24
+- [How to create shoes for Roblox (using auto setup!)](https://www.youtube.com/watch?v=xy3xQB7V5Vk) · 15:11
+- [Manage level of detail settings on Roblox](https://www.youtube.com/watch?v=Wwj8EkMWFhI) · 6:03 · [Repère 3:13](https://www.youtube.com/watch?v=Wwj8EkMWFhI&t=193s)
+- [How to design a 3-lane FPS map on Roblox](https://www.youtube.com/watch?v=fGaiAvh7Q-4) · 11:52 · [Repère 1:56](https://www.youtube.com/watch?v=fGaiAvh7Q-4&t=116s)
+- [Learn more about Video Previews on Roblox](https://www.youtube.com/watch?v=ag569uHM96E) · 3:01
+- [How to make a bag on Roblox](https://www.youtube.com/watch?v=3DwmBNtf7rY) · 15:56
+- [How to make an Asset Repository on Roblox](https://www.youtube.com/watch?v=T8XuL1CPEQI) · 4:08 · [Repère 0:54](https://www.youtube.com/watch?v=T8XuL1CPEQI&t=54s)
+- [How to manipulate the camera on Roblox](https://www.youtube.com/watch?v=Iht0ddcLWFU) · 15:24 · [Repère 3:23](https://www.youtube.com/watch?v=Iht0ddcLWFU&t=203s)
+- [How to make hair on Roblox](https://www.youtube.com/watch?v=TTfPdC6IkNY) · 10:47
+- [Minimize client memory usage on Roblox](https://www.youtube.com/watch?v=OCUZKJJR-TE) · 10:49 · [Repère 8:19](https://www.youtube.com/watch?v=OCUZKJJR-TE&t=499s)
+- [Code organization on Roblox](https://www.youtube.com/watch?v=jLNgutvbALY) · 6:19 · [Repère 5:08](https://www.youtube.com/watch?v=jLNgutvbALY&t=308s)
+- [How to use Comments on Roblox](https://www.youtube.com/watch?v=OMoqgASUcwo) · 2:07
+- [Single vs Multi script architecture on Roblox](https://www.youtube.com/watch?v=Yxh8IsUIsZk) · 10:50 · [Repère 8:27](https://www.youtube.com/watch?v=Yxh8IsUIsZk&t=507s)
+- [How to turn ANY model into a Roblox avatar in minutes (Avatar auto setup)](https://www.youtube.com/watch?v=Hp9pr2FpZa8) · 7:57
+- [How to version control on Roblox](https://www.youtube.com/watch?v=sU9nTX0JFyY) · 4:49 · [Repère 3:45](https://www.youtube.com/watch?v=sU9nTX0JFyY&t=225s)
+- [So you wanna do UGC as a business? (feat. Rush Bogin)](https://www.youtube.com/watch?v=KSez8Ecq50A) · 22:48
+- [How to polish your environment on Roblox](https://www.youtube.com/watch?v=4kasDMSDvcQ) · 14:55 · [Repère 11:19](https://www.youtube.com/watch?v=4kasDMSDvcQ&t=679s)
+- [How to find and fix memory leaks on Roblox](https://www.youtube.com/watch?v=x1JgsC8c8VQ) · 8:00 · [Repère 4:22](https://www.youtube.com/watch?v=x1JgsC8c8VQ&t=262s)
+- [How to use SmoothDamp for smooth UX on Roblox](https://www.youtube.com/watch?v=RYzj4TjiMyE) · 7:50 · [Repère 1:36](https://www.youtube.com/watch?v=RYzj4TjiMyE&t=96s)
+- [How to customize lighting and edit terrain on Roblox](https://www.youtube.com/watch?v=XgkmKxyRuWE) · 15:04 · [Repère 7:26](https://www.youtube.com/watch?v=XgkmKxyRuWE&t=446s)
+- [Rewarded video ads](https://www.youtube.com/watch?v=Jpj0VnA-jmI) · 2:42
+- [Reliable vs Unreliable RemoteEvents on Roblox](https://www.youtube.com/watch?v=n5uOVlCIUjI) · 9:15 · [Repère 7:11](https://www.youtube.com/watch?v=n5uOVlCIUjI&t=431s)
+- [How to work with time in Roblox development](https://www.youtube.com/watch?v=VE56HDVNibI) · 10:08 · [Repère 7:52](https://www.youtube.com/watch?v=VE56HDVNibI&t=472s)
+- [How to graybox on Roblox](https://www.youtube.com/watch?v=T--CNfkfBBQ) · 12:19 · [Repère 7:01](https://www.youtube.com/watch?v=T--CNfkfBBQ&t=421s)
+- [How to use Roblox Studio's debugger](https://www.youtube.com/watch?v=yOmPc2g8tbY) · 11:08 · [Repère 8:45](https://www.youtube.com/watch?v=yOmPc2g8tbY&t=525s)
+- [How to use OOP with Luau on Roblox](https://www.youtube.com/watch?v=fByFKZarNiI) · 11:24
+- [How to style your UI on Roblox](https://www.youtube.com/watch?v=_k1ea0OIKaU) · 8:35 · [Repère 4:22](https://www.youtube.com/watch?v=_k1ea0OIKaU&t=262s)
+- [How to use module scripts on Roblox](https://www.youtube.com/watch?v=foKFpXZYXPk) · 5:42
+- [How to make an MMO on Roblox in 6 minutes](https://www.youtube.com/watch?v=PeIZN7tPutg) · 6:23
+- [How to make shoes for Roblox](https://www.youtube.com/watch?v=NHgYM78afqc) · 14:11
+- [How to optimize performance on Roblox](https://www.youtube.com/watch?v=VDO_amtWfDw) · 9:57 · [Repère 7:50](https://www.youtube.com/watch?v=VDO_amtWfDw&t=470s)
+- [UGC Insights (feat. Reverse_Polarity and Madison_Hatter2)](https://www.youtube.com/watch?v=Zb1BJow0NV4) · 9:36
+- [Intro to modeling for UGC (feat. Reverse_Polarity)](https://www.youtube.com/watch?v=b0ugFLxrPIU) · 55:46
+- [Intro to texturing for UGC (feat. Madison_Hatter2)](https://www.youtube.com/watch?v=MlyJD_ix9CE) · 36:46
+- [How to get your code to run on Roblox](https://www.youtube.com/watch?v=Mdgk49Evink) · 7:34
+- [Enyu opens Studio for the first time (feat. Enyu)](https://www.youtube.com/watch?v=lAKBYXLkNGU) · 22:08
+- [How to cage Roblox 3D clothing](https://www.youtube.com/watch?v=QwZaA9Gc-WQ) · 1:02:27
+- [Touring PolarCub's Homestore (feat. Temprist)](https://www.youtube.com/watch?v=0k4o_fGNOYQ) · 6:42
+- [How to use the Roblox MicroProfiler on mobile](https://www.youtube.com/watch?v=eWf-6Sh-9Os) · 6:03
+- [A Random Halloween Game Jam (feat. MrChickenRocket)](https://www.youtube.com/watch?v=VCqopgaVthA) · 2:34:56
+- [How to use the MicroProfiler on Roblox](https://www.youtube.com/watch?v=XLCZfGEm9tU) · 4:26 · [Repère 2:19](https://www.youtube.com/watch?v=XLCZfGEm9tU&t=139s)
+- [How to create and sell your first layered clothing item on Roblox](https://www.youtube.com/watch?v=C-DwGRBHvmE) · 15:00
+- [How to create and sell a Rigid Accessory on Roblox in 12 minutes](https://www.youtube.com/watch?v=Eed29gV0hLA) · 12:22
+- [Intro to World Building on Roblox](https://www.youtube.com/watch?v=SgPU84AqpkY) · 1:51:03
+- [How Asset Drafts work on Roblox](https://www.youtube.com/watch?v=-ZlBun6cab0) · 5:39
+- [Get your earnings with Roblox wallet](https://www.youtube.com/watch?v=0NXTMil8T3w) · 4:54
+- [From SEGA to Starforged...why a veteran game developer is going all in on Roblox \| Made on Roblox #3](https://www.youtube.com/watch?v=lQKUc9jJMr0) · 58:05
+- [Roblox Incubator - 2027 Applications Open Now](https://www.youtube.com/watch?v=3fr_hlMeF4s) · 0:37
+- [RIVALS launched with 20 players and zero marketing… then this happened \| Made on Roblox #2](https://www.youtube.com/watch?v=gy_fAtIkqfo) · 44:52
+- [They built 99 Nights in 3 months… it blew up overnight \| Made on Roblox #1](https://www.youtube.com/watch?v=hohwBQGQO7c) · 51:31
+- [Series Intro \| Made on Roblox #0](https://www.youtube.com/watch?v=4684aQ1sOKY) · 0:55
+- [Making a Animation Pack on Roblox](https://www.youtube.com/watch?v=PVD8TBkQiEE) · 5:17
+- [Emissive UGC on Roblox](https://www.youtube.com/watch?v=fNMgTXiMxBs) · 3:46
+- [(Italian) How to Build a Community for Roblox Games (ft. Stef2317) \| Inspire 2026](https://www.youtube.com/watch?v=yv3GO5AHwJk) · 36:29
+- [Designing Social & Multiplayer Mechanics (feat. RatIsMyUsername) \| Inspire 2026](https://www.youtube.com/watch?v=meyqIqVTzEs) · 55:56
+- [Designing Unique Games & Fun Core Loops (feat. Gavineo) \| Inspire 2026](https://www.youtube.com/watch?v=b4UX8up7kUo) · 54:14
+- [Level Design & Environmental Art: A Unique Combination (feat. ByJovian & RoxN_Roll) \| Inspire 2026](https://www.youtube.com/watch?v=2fUDLH3KZ2g) · 59:34
+- [(Korean) Game Planning and Avatar Design (feat. pond_official & may_pond) \| Inspire 2026](https://www.youtube.com/watch?v=ZYmpTQ2GssQ) · 57:18
+- [How to Strive for Success Before and After the Inspire Challenge (feat. Goober_ish) \| Inspire 2026](https://www.youtube.com/watch?v=ElBF3cKs8BE) · 39:38
+- [(Spanish) Dynamic Heads 101: from Blender to Roblox (feat. WawaFluff) \| Inspire 2026](https://www.youtube.com/watch?v=nvvFJsuCA-M) · 55:01
+- [Introduction to AI-powered Programming (feat. GlibDuke) \| Inspire 2026](https://www.youtube.com/watch?v=qfN8vUk0Yi8) · 56:54
+- [(Polish) Building responsive UI with React & Roblox-TS (feat. Dervex ) \| Inspire 2026](https://www.youtube.com/watch?v=RgF3_YbWtvk) · 53:23
+- [(Thai) Intro to Scripting: Making Your Game Interactive (feat. Femtrs) \| Inspire 2026](https://www.youtube.com/watch?v=WB8AsgUvO5w) · 56:33
+- [(Portuguese) From Player to Leading a Creative Team on Roblox (feat. yevertonnw) \| Inspire 2026](https://www.youtube.com/watch?v=4mEE-ifDdcw) · 40:31
+- [AI in Roblox Studio: Best Practices with LLMs & MCP (feat. DrakeRose) \| Inspire 2026](https://www.youtube.com/watch?v=wQ-0qeoPbyI) · 57:01
+- [Server Authority: Powering Competitive Gameplay (feat. ev1) \| Inspire 2026](https://www.youtube.com/watch?v=v_yyUwr0p2Q) · 43:01
+- [Intro to 3D Modeling and Building Your First Map (feat. harht & Krissy3D) \| Inspire 2026](https://www.youtube.com/watch?v=x7-x4Oy645M) · 1:21:36
+- [Your First Hour on Roblox Studio (feat. achutti1991 & Morniratu) \| Inspire 2026](https://www.youtube.com/watch?v=lqjpXOP5wjk) · 56:47
+- [The Importance of Thumbnails in QPTR (feat. StaredSystemized & yakiniky) \| Inspire 2026](https://www.youtube.com/watch?v=Qy9NAivcaXw) · 52:46
+- [Inspire 2026 Opening Ceremony (feat. JParty & MangoBytz) \| Inspire 2026](https://www.youtube.com/watch?v=KHd0RT4uIMQ) · 15:37
+- [Input Action System Q&A](https://www.youtube.com/watch?v=KnFJl6z5UN0) · 45:50
+- [Recommended for you algorithm Q&A](https://www.youtube.com/watch?v=B3R1ybI3yzs) · 40:43
+- [How the “Recommended for You” algorithm works on Roblox](https://www.youtube.com/watch?v=K7jsk3bzmvE) · 1:37 · [Repère 0:51](https://www.youtube.com/watch?v=K7jsk3bzmvE&t=51s)
+- [How to do video ads the right way on Roblox](https://www.youtube.com/watch?v=R6HbXwyuHzY) · 9:30
+- [Next-gen workflows on Roblox: Q&A](https://www.youtube.com/watch?v=nY9tDhsaH8o) · 27:42
+- [How to sell assets on the Creator Store](https://www.youtube.com/watch?v=qNocmxFyfxs) · 6:31
+- [Assistant, MCP server, and more: Roblox staff Q&A](https://www.youtube.com/watch?v=4jd-Yo-hFow) · 43:40
+- [How to polish a 3-lane FPS map on Roblox](https://www.youtube.com/watch?v=-Q9mg1hyqMY) · 11:28 · [Repère 9:43](https://www.youtube.com/watch?v=-Q9mg1hyqMY&t=583s)
+- [How to use Configs and Experimentation to grow your game faster](https://www.youtube.com/watch?v=-CdXP025MvU) · 22:13
+- [How Home Recommendations & Ads Actually Work](https://www.youtube.com/watch?v=tUz_OekIIiU) · 35:28
+- [Learn more about rewarded video ads](https://www.youtube.com/watch?v=7AtvvUxvCaU) · 50:36
+- [UGC Expert Feedback 3: feat. Reverse_Polarity and Madison_Hatter2](https://www.youtube.com/watch?v=xU3ikvnA5OM) · 46:12
+- [Making a UGC catalogue: making layered clothing](https://www.youtube.com/watch?v=0c6czWEP1UY) · 4:59
+- [UGC Expert Feedback 2: feat. Reverse_Polarity and Madison_Hatter2](https://www.youtube.com/watch?v=D64IOXAb6SM) · 1:09:46
+- [Making a UGC catalogue: making a necklace](https://www.youtube.com/watch?v=LRV85HyN2Z4) · 6:46
+- [UGC Expert Feedback 1: feat. Reverse_Polarity and Madison_Hatter2](https://www.youtube.com/watch?v=dlMWNO5iiGU) · 51:25
+- [Making a UGC catalogue: making a flower crown](https://www.youtube.com/watch?v=hLh5BfrhNgg) · 8:00
+- [How to grow your experience with Roblox Ads Manager](https://www.youtube.com/watch?v=D_YmdVZxIZw) · 1:00:26
+- [How to use post processing effects on Roblox](https://www.youtube.com/watch?v=_vByVrhQX6w) · 2:35
+- [How to use dynamic clouds on Roblox](https://www.youtube.com/watch?v=GbO89Hz3PjE) · 1:37
+- [How to use lighting and effects on Roblox](https://www.youtube.com/watch?v=UPMWq2viV5I) · 2:19
+- [How to turn Body Cages into Clothing Cages (and back again!)](https://www.youtube.com/watch?v=vATGE-2xhcw) · 5:25
+- [Learn how to create a custom experience banner](https://www.youtube.com/watch?v=rVFmc8gxu4s) · 2:07
+- [Learn how matchmaking works on Roblox](https://www.youtube.com/watch?v=fUMlnldI53A) · 6:41
+- [How to use light sources on Roblox](https://www.youtube.com/watch?v=ARlkfuisU1w) · 6:18
+- [Tailor Swiftly - Dynamic Cloth in Roblox](https://www.youtube.com/watch?v=pc9KZbkYv4E) · 11:03
+- [How to create and sell your first classic clothing item on Roblox](https://www.youtube.com/watch?v=r_unfGZT5Ps) · 5:03
+- [Thumbnail Personalization on Roblox](https://www.youtube.com/watch?v=I65eJ_uUsY8) · 9:28
+- [Touring the Roblox UGC Homestore Template with Minty and SCHLEEMPH](https://www.youtube.com/watch?v=6MPWLQmIKLk) · 5:56
+- [Making a Halloween Scene Using AI in Roblox](https://www.youtube.com/watch?v=vMaOGgeuR4Y) · 1:01:58
+- [Roblox Chat builds an Obby](https://www.youtube.com/watch?v=TfOzyA8e-Qw) · 56:27
+- [Constraints and Physics in Roblox](https://www.youtube.com/watch?v=_q0Isx5zU2A) · 1:06:13
+- [Intro to Modeling in Blender for Roblox](https://www.youtube.com/watch?v=fFHlrTAGwxw) · 1:00:12
+- [Tracking funnel and economy events on Roblox](https://www.youtube.com/watch?v=NFLP-FVv834) · 20:51
+- [Advanced Roblox Packages Techniques on Roblox](https://www.youtube.com/watch?v=B2hJlre1sOk) · 7:01
+- [Understanding the Roblox Packages Workflow on Roblox](https://www.youtube.com/watch?v=oDQQ5IYZ5Y0) · 27:45
+- [How to use Roblox Packages for Beginners on Roblox](https://www.youtube.com/watch?v=AzKZy2BqIh8) · 14:57
+- [Increasing Performance with Native Code Generation on Roblox](https://www.youtube.com/watch?v=llR_pNlJDQw) · 10:15
+- [Getting Started with UGC (feat. PolarCub)](https://www.youtube.com/watch?v=QAJ2Qg5RmiU) · 6:40
+- [How Physics work on Roblox](https://www.youtube.com/watch?v=9mXvhYSv7fc) · 1:45:25
+- [Finalizing and Importing Custom R15 Characters on Roblox](https://www.youtube.com/watch?v=FR1RiVpoMeM) · 1:06:45
+- [Creating Custom Skyboxes on Roblox](https://www.youtube.com/watch?v=ds9FjZUc2tg) · 7:21
+- [How to use AI to generate textures on Roblox](https://www.youtube.com/watch?v=CS7bxH4FOzw) · 2:47
+- [How to make a laser beam that damages players on Roblox](https://www.youtube.com/watch?v=WmipiUI1Hlc) · 5:11
+- [How to make a sliding door without code on Roblox](https://www.youtube.com/watch?v=qRew48qU7K0) · 3:16
+- [Building with Drag Detectors on Roblox](https://www.youtube.com/watch?v=D7AnUcXqDwo) · 3:53
+
+## Archives complémentaires
+
+- [Immersive from day one and still growing seven years later: Twin Atlas on building games that las...](https://www.youtube.com/watch?v=MOcPGbL1OZw) · 52:14
+- [Finding the Drive: Making a High-Fidelity Racing Game on Roblox](https://www.youtube.com/watch?v=yatnHuHf2ak) · 3:32
+- [Making a Dreamcore Extraction Shooter on Roblox](https://www.youtube.com/watch?v=A1qHOmWczQ8) · 4:17
+- [What's the Creator Store?](https://www.youtube.com/watch?v=NAwQr9sTy74) · 3:39
+- [What's Assistant?](https://www.youtube.com/watch?v=PqB6DC_kxHM) · 2:20
+- [(Korean) Fast & Focused Roblox Development (feat. Adonis_Scripter, 98beans) \| Inspire 2025](https://www.youtube.com/watch?v=yY_lzjHBToE) · 54:00
+- [(Korean) Concise Scripting on Roblox (feat. ProgramArtist) \| Inspire 2025](https://www.youtube.com/watch?v=pjchZdJ2xSI) · 48:04
+- [Theming a Soundtrack & Building for Rapid Prototyping (feat. Skarletbun, Zomebody) \| Inspire 2025](https://www.youtube.com/watch?v=Q-Z48f9BTnE) · 1:00:16
+- [(German) UGC Illusions: Vector & Normal Art (feat. ASUS_ROG) \| Inspire 2025](https://www.youtube.com/watch?v=Q7P_49pNwUE) · 55:02
+- [(Italian) Developing on Roblox: From Variables to Teamwork (feat. Sonostrano20) \| Inspire 2025](https://www.youtube.com/watch?v=7DxgcVy8eF4) · 44:58
+- [(Portuguese) Clean Code in Luau (feat. RodDev15) \| Inspire 2025](https://www.youtube.com/watch?v=0YfPQjZRZvg) · 1:00:40
+- [(Polish) Increasing Replayability on Roblox Games (feat. RostekTV) \| Inspire 2025](https://www.youtube.com/watch?v=6AvEU-3FKRk) · 54:35
+- [(Spanish) Boosting your Roblox Experience with Social Media (feat. Xjacupp) \| Inspire 2025](https://www.youtube.com/watch?v=nHHGH5-MSLI) · 47:44
+- [(Korean) Mastering Blender's Modifiers & Curves (feat. Gold_Octopus) \| Inspire 2025](https://www.youtube.com/watch?v=uVCNWrw7G8k) · 59:54
+- [Engaging Communities with Live Events (feat. Astra_X2) \| Inspire 2025](https://www.youtube.com/watch?v=dpLa1G6w8Bk) · 54:36
+- [(Portuguese) UI Design & the Player's Mind (feat. EnderWinn) \| Inspire 2025](https://www.youtube.com/watch?v=cO593cRbQEM) · 1:05:37
+- [(Italian) Automating Workflow with Plugins (Feat. mattqdev) \| Inspire 2025](https://www.youtube.com/watch?v=R5Gp1kOBY0c) · 41:13
+- [(Japanese) Supervising IP Projects on Roblox (feat. yoko_ch0, wappaboyboy, tbutcoffee) Inspire 2025](https://www.youtube.com/watch?v=4SwNj9OmP6U) · 56:06
+- [Getting Started Scripting with LuaU on Roblox (feat. GlibDuke) \| Inspire 2025](https://www.youtube.com/watch?v=1w-P4Q-OiNE) · 59:53
+- [Map Design: Lighting and Environment (feat. Nikii13) \| Inspire 2025](https://www.youtube.com/watch?v=nh-wfkm3W_U) · 56:23
+- [(Polish) Creating Unique Roblox Experiences (feat. T34P07D3V) \| Inspire 2025](https://www.youtube.com/watch?v=iw0KegOiLNw) · 53:00
+- [(Spanish) Building a Community and Player Support (feat. GM_TacoBot) \| Inspire 2025](https://www.youtube.com/watch?v=7FGF8F0bREY) · 41:32
+- [Creating Immersive Environmental Audio on Roblox (feat. AmbientSorcery) \| Inspire 2025](https://www.youtube.com/watch?v=tBUZG5udBcc) · 42:24
+- [(Portuguese) Building Branded Experiences on Roblox (feat. IsadoraOhata1) \| Inspire 2025](https://www.youtube.com/watch?v=3F2ejv9CbiU) · 48:40
+- [How to use global wind on Roblox](https://www.youtube.com/watch?v=IlM7wCiTOIo) · 2:42
+- [What are objects?](https://www.youtube.com/watch?v=FzmFAm00A8g) · 5:37
+- [What are experiences?](https://www.youtube.com/watch?v=_RxK6l2y7Ac) · 3:51
+- [What are data models?](https://www.youtube.com/watch?v=3Q0R1-Xkw9U) · 5:40
+- [What's Roblox's Referral System?](https://www.youtube.com/watch?v=qfWKYgO63OI) · 2:49
+- [(Tagalog) Connecting with Creators & Discovering Talents by clarkonp \| Inspire 2024](https://www.youtube.com/watch?v=pN4mjoMevog) · 50:42
+- [(Spanish) Master Remote Events: Beginner's Guide by xmaanzach \| Inspire 2024](https://www.youtube.com/watch?v=duECoYGUw94) · 1:14:09
+- [(English) Game Feel: The Basics of Engaging Input by Plutonem \| Inspire 2024](https://www.youtube.com/watch?v=q2MNOqHPQ_Q) · 59:17
+- [(French) Efficiently Running Large Numbers of NPC AI by Florianne10 \| Inspire 2024](https://www.youtube.com/watch?v=K4GdZJXhNDI) · 1:01:46
+- [(English) Enhancing Gameplay Through Storytelling by MiniToon \| Inspire 2024](https://www.youtube.com/watch?v=yNmBjt-o67c) · 47:40
+- [(Korean) Crafting Compelling Designs: An Effective Approach by tlllik \| Inspire 2024](https://www.youtube.com/watch?v=QmlfCxP4iYE) · 51:41
+- [(Spanish) Create Your Own Stylized Materials by Nikii13 \| Inspire 2024](https://www.youtube.com/watch?v=wu-U45YZ8FI) · 1:25:03
+- [(Portuguese) Layered Clothing: Start Creating Yours Today! by GreenBiak \| Inspire 2024](https://www.youtube.com/watch?v=T7uIoouDMao) · 41:38
+- [(Portuguese) Behind the Scenes of the Roblox Cup by Luisigabriel & Morniratu \| Inspire 2024](https://www.youtube.com/watch?v=p_kbHqhvfyw) · 43:46
+- [(Japanese) Understanding and Applying Obby Scripting on Roblox by GODPOTATO_Official \| Inspire 2024](https://www.youtube.com/watch?v=xtprMYALfOk) · 1:04:56
+- [(English) UGC 101: Digital Fashion on Roblox by Mimi_Dev \| Inspire 2024](https://www.youtube.com/watch?v=BzLNDUGj3ZI) · 1:01:32
+- [(Turkish) Connecting with a Global Community: Game Localization by Q3sh \| Inspire 2024](https://www.youtube.com/watch?v=oVOxwADTa_Y) · 28:01
+- [(German) Create Game Objects with Blender & Texture in Substance Painter by kevini44 \| Inspire 2024](https://www.youtube.com/watch?v=Bc1Zh0xMc1M) · 39:45
+- [(Korean) Sol's RNG History by 2word7, 54_xyz, hschu_hschu, and xcvbwer123 \| Inspire 2024](https://www.youtube.com/watch?v=1ScJwhELKd0) · 43:47
+- [(Polish) Creating and Animating Graphical User Interfaces by Gromaniak85 \| Inspire 2024](https://www.youtube.com/watch?v=D8A5eja5AqA) · 1:05:17
+- [(English) What We Wish We Knew When Developing Rift Hunters by Brave Turtles \| Inspire 2024](https://www.youtube.com/watch?v=2t_zhxyLOJ8) · 58:04
+- [(Polish) How to Promote Your Roblox Experience with Influencers by mendire \| Inspire 2024](https://www.youtube.com/watch?v=4W4agyvMFZY) · 54:53
+- [(Italian) Programming on Roblox: Boolean Algebra by ADeveloperZ \| Inspire 2024](https://www.youtube.com/watch?v=rMZzSXRjB2k) · 1:29:00
+- [(English) Accelerated Game Creation with Nevermore and NPM by Quenty \| Inspire 2024](https://www.youtube.com/watch?v=ii-x8p1y_PE) · 1:10:28
+- [(English) Introduction to Programming for Roblox by WooleyWool \| Inspire 2024](https://www.youtube.com/watch?v=3GPJR5IKqUc) · 43:12
+- [(English) Opening Ceremony & Introduction to Development on Roblox \| Inspire 2024](https://www.youtube.com/watch?v=AaOLltVQcMI) · 1:00:54
+- [How to get started creating on Roblox](https://www.youtube.com/watch?v=vIiVbFiDbBE) · 3:00
+- [What are custom characters on Roblox?](https://www.youtube.com/watch?v=2My8jE47clI) · 3:22
+- [What's layered clothing on Roblox?](https://www.youtube.com/watch?v=gXXukd6yOSs) · 3:22
+- [What are accessories on Roblox?](https://www.youtube.com/watch?v=tzPn6QvU8Bo) · 2:40
+- [What are Avatar Items on Roblox?](https://www.youtube.com/watch?v=EUDSIUmLjxA) · 2:27
+- [Introduction to 3D Modeling on Roblox by EvilArtist \| Developer Challenge 2024](https://www.youtube.com/watch?v=_BezG_qf0og) · 34:00
+- [Introduction to Programming on Roblox by WooleyWool \| Developer Challenge 2024](https://www.youtube.com/watch?v=cvUSE2Q0hcw) · 31:57
+- [Introduction to Development on Roblox by Myzta \| Developer Challenge 2024](https://www.youtube.com/watch?v=wHifocuLZKE) · 22:54
+- [What are onboarding techniques on Roblox?](https://www.youtube.com/watch?v=dXqZC4x2Vn8) · 2:49
+- [What are retention metrics on Roblox?](https://www.youtube.com/watch?v=LpAU6TheAZ4) · 2:53
+- [What are engagement metrics on Roblox?](https://www.youtube.com/watch?v=N2l0BDgSNtQ) · 2:11
+- [What's good game design on Roblox?](https://www.youtube.com/watch?v=EvikDSBtaCc) · 1:13
+- [UI/UX Essentials](https://www.youtube.com/watch?v=lOOvOIJoMi4) · 16:44
+- [LiveOps Essentials](https://www.youtube.com/watch?v=kNE757v3Bwg) · 18:04
+- [What's paper prototyping for Roblox?](https://www.youtube.com/watch?v=IJSih2t_jso) · 1:08
+- [What's studio prototyping on Roblox?](https://www.youtube.com/watch?v=Q4Cec876KLU) · 1:03
+- [What's prototyping on Roblox?](https://www.youtube.com/watch?v=wN4-AERPU9g) · 1:08
+- [What's a core loop on Roblox?](https://www.youtube.com/watch?v=gkFKF9A-snY) · 1:37
+- [Onboarding Essentials](https://www.youtube.com/watch?v=XfxbdKtSbOI) · 12:11
+- [(ENGLISH) Marketplace Fundamentals: UGC by WhoseTrade \| Connect 2023](https://www.youtube.com/watch?v=_xjIMBY9Qug) · 37:23
+- [(SPANISH) Connecting Languages in Experiences by x_Bearly \| Connect 2023](https://www.youtube.com/watch?v=7CpuhFWhoFs) · 42:39
+- [(PORTUGUESE) What Do My Players Like? A Practical Guide to Game Stats by khain3005 \| Connect 2023](https://www.youtube.com/watch?v=9jU3u5S2mF0) · 1:18:03
+- [(KOREAN) Art Education with Technology by JONGWON SEO \| Connect 2023](https://www.youtube.com/watch?v=UTv7BcAQSQs) · 39:25
+- [(PORTUGUESE) UGC Marketing: How to Succeed with Your Items by CaioAlbarnBr \| Connect 2023](https://www.youtube.com/watch?v=XpbPv61cK_s) · 20:49
+- [(PORTUGUESE) Next Level as Developer and Music Composer by LordKitar_u \| Connect 2023](https://www.youtube.com/watch?v=zjonVkLRKBA) · 1:11:42
+- [(FILIPINO) Environment Design and Optimization by Rald_s \| Connect 2023](https://www.youtube.com/watch?v=KwrCsslkDNQ) · 47:58
+- [(ENGLISH) Game Fund Next-Gen Tech by Doonkahn \| Connect 2023](https://www.youtube.com/watch?v=bcfURFjdAxM) · 31:09
+- [(ENGLISH) Accessibility in Games by WooleyWool \| Connect 2023](https://www.youtube.com/watch?v=u-A3w-Tnllk) · 40:34
+- [(FRENCH) From Chaos to Creation: Organizing Game Development by Florianne10 & Vlncain \| Connect 2023](https://www.youtube.com/watch?v=OaL-rFkYyyo) · 45:14
+- [(ENGLISH) But What Is a CFrame? by AstroCode \| Connect 2023](https://www.youtube.com/watch?v=XqU4HZY9P1A) · 1:00:03
+- [(ENGLISH) Moderation: UGC and IP by flipnic13 & Newcurlorder \| Connect 2023](https://www.youtube.com/watch?v=a-yejdiJUYc) · 16:08
+- [(POLISH) The World of Roblox: A Practical Introduction for Creators by PrzemekV5 \| Connect 2023](https://www.youtube.com/watch?v=YOtyU0h0k9o) · 40:34
+- [(PORTUGUESE) Graphic Design and Its Importance in Game Design by H3ichou \| Connect 2023](https://www.youtube.com/watch?v=H7uaCKe-TSY) · 47:01
+- [(PORTUGUESE) Layered Clothing: What They Are and How to Create Yours by GreenBlak \| Connect 2023](https://www.youtube.com/watch?v=-RUyElZi-u0) · 39:01
+- [(SPANISH) Create a Professional Development Plan as a Roblox Developer by Salinas23 \| Connect 2023](https://www.youtube.com/watch?v=hzB6jzrsqzw) · 35:25
+- [(PORTUGUESE) Code Optimization and Game Performance by RaFaeL_LRFL \| Connect 2023](https://www.youtube.com/watch?v=gOgYhwS22tU) · 53:01
+- [(ENGLISH) Introduction to Level Design by ebur1n \| Connect 2023](https://www.youtube.com/watch?v=tbcXxPwCqIE) · 48:41
+- [(SPANISH) Optimization in Video Game Programming by VirtualEscritory \| Connect 2023](https://www.youtube.com/watch?v=BMm30Oo76sI) · 1:00:13
+- [(ENGLISH) Best Practices with Brands by Anareloux \| Connect 2023](https://www.youtube.com/watch?v=VirmLPx8J5o) · 54:00
+- [(JAPANESE) Introduction to Roblox by M3LR2019 \| Connect 2023](https://www.youtube.com/watch?v=q9-aVetw95o) · 21:31
+- [(SPANISH) Introduction to Creating Music for Experiences by rodeldev \| Connect 2023](https://www.youtube.com/watch?v=GSTIscpZMbs) · 51:39
+- [(ENGLISH) Cinematic Experiences by ChiefWildin & DesignCheeeese \| Connect 2023](https://www.youtube.com/watch?v=qAJMbsmBgEw) · 35:28
+- [(ENGLISH) UI Programming Architecture Best Practices with Blend by Quenty \| Connect 2023](https://www.youtube.com/watch?v=ccRydE3HN4Q) · 1:27:50
+- [(ENGLISH) The Automative Potential of Open-Cloud Workflows by CJ_Oyer \| Connect 2023](https://www.youtube.com/watch?v=gapG2tH-etI) · 1:07:17
+- [(ITALIAN) Introduction to Roblox Scripting: Unleash Your Creativity! by ADeveloperZ \| Connect 2023](https://www.youtube.com/watch?v=qP7yc0qtdK4) · 57:25
+- [(SPANISH) Creating Magic: Skills and Effects in Game Programming by Fabiox99 \| Connect 2023](https://www.youtube.com/watch?v=iB95Z65dpxc) · 54:48
+- [(ENGLISH) 25 Ways Switching to Rojo will Improve your Experience by CJ_Oyer \| Connect 2023](https://www.youtube.com/watch?v=oaaAf3_5S7g) · 1:00:00
+- [(ENGLISH) What is Roblox? by ArchAnemone \| Connect 2023](https://www.youtube.com/watch?v=VwNouPMosow) · 46:24
+- [Clip! Empowering Community Creativity with Bluay](https://www.youtube.com/watch?v=MW-QvpIxO4I) · 2:10
+- [Clip! Analytics for Educational Games with Boatbomber](https://www.youtube.com/watch?v=pWF06iX9_Gg) · 3:05
+- [Clip! Addressing Monetization Mistakes with Shawnyg](https://www.youtube.com/watch?v=yn4V-fBdUm8) · 1:16
+- [Designing for Accessibility Q&A with WooleyWool, ControlCoreAngel, & BitwiseAndrea](https://www.youtube.com/watch?v=5Ex0tW-n9_w) · 24:03
+- [Designing for Accessibility with BitwiseAndrea, WooleyWool, and ControlCoreAngel](https://www.youtube.com/watch?v=K1pEI6LVJJA) · 1:03:57
+- [Clip! Reaching out to Brands with Eybuddys & Bodybreakerabs](https://www.youtube.com/watch?v=3Y4_B5-EHjY) · 2:35
+- [Clip! Mobile-First UI Design with Cindering & UndoneBuilder](https://www.youtube.com/watch?v=QayAH3whpyc) · 3:18
+- [Clip! Marketing New Games on Roblox with KreekCraft & WonderWorksZach](https://www.youtube.com/watch?v=vNKPlYeXj0Q) · 3:36
+- [Clip! Motor Accessibility with BitwiseAndrea, WooleyWool, Dspav & ControlCoreAngel](https://www.youtube.com/watch?v=y0-zjymOhu8) · 7:14
+- [Clip! Color Contrast Best Practices with BitwiseAndrea, ControlCoreAngel, Dspav & WooleyWool](https://www.youtube.com/watch?v=syQcaeRqqc4) · 5:51
+- [Clip! Accessibility Starter Pack with WooleyWool & ControlCoreAngel](https://www.youtube.com/watch?v=uumqDp020jk) · 2:33
+- [Clip! The Goal of Accessibility with BitwiseAndrea](https://www.youtube.com/watch?v=uphF_Gah9jw) · 1:12
+- [Clip! The Importance of Social Media with Ruddev_Ethan and x_o](https://www.youtube.com/watch?v=M6qQtpjQkXs) · 2:38
+- [Clip! Level Design Mistakes on Roblox with Erythia, MiniToon, Skeledonut & Tohb](https://www.youtube.com/watch?v=CmXyiJw5N_Y) · 2:05
+- [Clip! Increasing Conversion Rates with Erythia](https://www.youtube.com/watch?v=Cli3ogW-azk) · 1:17
+- [Mobile UI/UX for Roblox Q&A with Cindering and UndoneBuilder](https://www.youtube.com/watch?v=PjwJb_nSePY) · 16:08
+- [Mobile UI/UX for Roblox with Cindering and UndoneBuilder](https://www.youtube.com/watch?v=BsyU-SJ9L-c) · 45:23
+- [Clip! Implementing Scalable UI with Cindering](https://www.youtube.com/watch?v=NJybvfCYEb4) · 5:21
+- [Clip! Universal UI with UndoneBuilder](https://www.youtube.com/watch?v=zDU4QNJTFJ0) · 2:07
+- [Clip! Building an Audience on Roblox with Jandel & Foryxe](https://www.youtube.com/watch?v=91UcqDk115s) · 1:15
+- [Monetizing a Roblox Experience Q&A with MrFergie, Shawnyg and Erythia](https://www.youtube.com/watch?v=vQNJztcS2AI) · 23:08
+- [Monetizing a Roblox Experience with Erythia, MrFergie & Shawnyg](https://www.youtube.com/watch?v=YdplC2WVkWc) · 1:06:23
+- [Clip! In-Game Currencies with Mrfergie, Shawnyg, Erythia & Dspav](https://www.youtube.com/watch?v=okAygI1sxsA) · 7:07
+- [Clip! Content LiveOps on Roblox with Ruddev_Ethan and x_o](https://www.youtube.com/watch?v=bEEd75mnBIg) · 3:25
+- [Clip! Making Streamer Friendly Games](https://www.youtube.com/watch?v=oMyAQ67is0U) · 1:07
+- [Designing for Older Players Q&A with Bluay, MidnightKrystal, Looty_Haga, cbmaximillian & 101airsoft](https://www.youtube.com/watch?v=0PEBFsguCdw) · 31:23
+- [Designing for Older Players with Bluay, MidnightKrystal, Looty_Haga, cbmaximillian, & 101airsoft](https://www.youtube.com/watch?v=xXIc-p9hatU) · 1:03:17
+- [Clip! Avoiding "Pay to Win" with Bluay and MidnightKrystal](https://www.youtube.com/watch?v=2kUFhwfuZ-w) · 3:49
+- [Clip! Thinking Like an Older Player with Looty_Haga](https://www.youtube.com/watch?v=foQjWE0MN3M) · 5:53
+- [Clip! Player Goals in Dragon Blade ft. FriendlyStoneGolem](https://www.youtube.com/watch?v=KD3YTfRH6fQ) · 8:02
+- [Clip! Player Goals in Phantom Forces ft. litozinnamon](https://www.youtube.com/watch?v=VKsbd4hadpk) · 5:40
+- [Clip! Progression in Sonic Speed Simulator with Dademaiolo](https://www.youtube.com/watch?v=lJAEKxoIUAs) · 3:07
+- [Designing Educational Experiences Q&A with Boatbomber, CollyPark, & Sigm_nd](https://www.youtube.com/watch?v=97MahOa0tns) · 44:37
+- [(ENGLISH) Production: Working at the Heart of the Team by Roblox Accelerator Program \| Connect 2022](https://www.youtube.com/watch?v=CyXUi2ZnYM0) · 33:55
+- [(ENGLISH) Talent Hub: Make Your Dream Team a Reality by Roblox Creator Resources \| Connect 2022](https://www.youtube.com/watch?v=-XRIIeflU4Y) · 38:49
+- [(ENGLISH) Roblox VR Fundamentals by Quenty \| Connect 2022](https://www.youtube.com/watch?v=eJ0cMSXE82A) · 55:27
+- [(SPANISH) Game Creation for Phones and Consoles by Ckolmos \| Connect 2022](https://www.youtube.com/watch?v=whI5P8znz1E) · 1:06:04
+- [(FRENCH) Live Events in Experiences by chichine \| Connect 2022](https://www.youtube.com/watch?v=LqEfwIkP3ps) · 19:27
+- [Designing Educational Experiences with Boatbomber, CollyPark, & Sigm_nd](https://www.youtube.com/watch?v=hCT9zCJ1M5c) · 1:03:54
+- [(ENGLISH) SurfaceAppearance: Optimization and Workflows by Aotrou \| Connect 2022](https://www.youtube.com/watch?v=JP8gkvnjrEs) · 42:40
+- [(ENGLISH) Experience Analytics by CJ_Oyer \| Connect 2022](https://www.youtube.com/watch?v=-CXBUi6vZDE) · 1:08:45
+- [(ENGLISH) Education in Experiences by Roblox Education \| Connect 2022](https://www.youtube.com/watch?v=J14Jbazi4e8) · 56:43
+- [(PORTUGUESE) 3D Modeling Tips for UGC by Morniratu and CaioAlbarnBR \| Connect 2022](https://www.youtube.com/watch?v=F0fsBYJNOrg) · 1:17:29
+- [(ENGLISH) Layered Clothing by CoffeeNerdz \| Connect 2022](https://www.youtube.com/watch?v=NuRVvLe_FLw) · 35:09
+- [(ENGLISH) Localization in the Metaverse by ItsKoiske \| Connect 2022](https://www.youtube.com/watch?v=wjlDoDrNCrE) · 40:43
+- [(ENGLISH) Building Performant VFX in Roblox by Looty Games \| Connect 2022](https://www.youtube.com/watch?v=KPywPQ_ruTU) · 18:02
+- [(ENGLISH) Core Loops and Prototyping by Roblox Level Up \| Connect 2022](https://www.youtube.com/watch?v=Mep4_w8qxeE) · 56:46
+- [(PORTUGUESE) User-generated Libraries I Often Use by RicoFox \| Connect 2022](https://www.youtube.com/watch?v=WroUPnDp4tc) · 39:33
+- [(ENGLISH) Writing Maintainable Codebases by MrAsync \| Connect 2022](https://www.youtube.com/watch?v=KSCN__Nd17Y) · 52:46
+- [(PORTUGUESE) Community Management: Strategy and Best Practices by CM School \| Connect 2022](https://www.youtube.com/watch?v=3LG8w4AwWVA) · 53:39
+- [(ENGLISH) Creating Immersive Environments by ebur1n \| Connect 2022](https://www.youtube.com/watch?v=kLY-x126w3w) · 47:00
+- [(SPANISH) Introduction to Lua by RodelDev \| Connect 2022](https://www.youtube.com/watch?v=3HSExKEYfXA) · 53:00
+- [(KOREAN) Creating your First Roblox Experience by 와글와글팩토리 \| Connect 2022](https://www.youtube.com/watch?v=i3rR-k2kZSE) · 33:47
+- [(ENGLISH) What is Roblox and Kickstarting by Adam Capps \| Connect 2022](https://www.youtube.com/watch?v=TqnXrbKfciQ) · 57:43
+- [Clip! The Value of Roblox Events with ruddev_ethan and x_o](https://www.youtube.com/watch?v=G08BEZWLj90) · 2:26
+- [Clip! How to Plan LiveOps Updates with AbstractAlex, Usering & ImprobableAI](https://www.youtube.com/watch?v=AkJP8tR0w9Q) · 1:06
+- [Clip! Community Engagement with BlockfaceSteve and BlockfaceBob](https://www.youtube.com/watch?v=e9II73see-8) · 1:33
+- [Clip! Social Media Marketing with KreekCraft, WonderWorksZach & JoshWWS1](https://www.youtube.com/watch?v=HxqWoF_wfMQ) · 3:49
+- [Brand Partnerships and IP Games Roundtable](https://www.youtube.com/watch?v=14RMDByrG1U) · 1:12:24
+- [Designing For Youtube Engagement with KreekCraft, WonderWorksZach & JoshWWS1](https://www.youtube.com/watch?v=xBlHz30PMKo) · 1:24:43
+- [Clip! Key Performance Indicators with ruddev_ethan and x_o](https://www.youtube.com/watch?v=QYOaK1hXN1Y) · 1:49
+- [Clip! Smart Iteration with A/B Testing with BlockfaceSteve and BlockfaceBob](https://www.youtube.com/watch?v=5N84f1ZuwRc) · 1:33
+- [Level Design ft. MiniToon, Erythia, Cullen & Tohb](https://www.youtube.com/watch?v=czVxazdl0kg) · 1:28:39
+- [Analytics Essentials](https://www.youtube.com/watch?v=RfpMZZFy8Zw) · 11:56
+- [Social Features ft. Block Evolution](https://www.youtube.com/watch?v=BkQL2_DY9Mc) · 1:01:40
+- [Prototyping Essentials](https://www.youtube.com/watch?v=iI2t7Yd7Byc) · 12:09
+- [Core Loop Essentials](https://www.youtube.com/watch?v=bROouMt1b3g) · 7:15
+- [LiveOps on Roblox with Ruddev_Ethan and x_o](https://www.youtube.com/watch?v=oV8DKuAjQQs) · 1:02:19
+- [Designing Player Progression](https://www.youtube.com/watch?v=XTZxQvh1qkc) · 36:53
+- [Designing Player Goals](https://www.youtube.com/watch?v=hD2Ive5RqtE) · 44:58
+- [The Fundamentals Of User Experience \| RDC 2021](https://www.youtube.com/watch?v=cY1B5_x4RoU) · 13:38
+- [The Future of Avatars \| RDC 2021](https://www.youtube.com/watch?v=uiha3tzL-oc) · 25:55
+- [Creating Stunning Visual Effects with Simple Tools \| RDC 2021](https://www.youtube.com/watch?v=fmVKt8d_ivw) · 18:33
+- [Visual Fidelity & Immersion in Roblox \| RDC 2021](https://www.youtube.com/watch?v=NusvNCLjbgg) · 36:49
+- [How to Manage Your Community \| RDC 2021](https://www.youtube.com/watch?v=wrf6DRlfoO8) · 25:28
+- [Builderman Q&A \| RDC 2021](https://www.youtube.com/watch?v=vVVQ0D94Bo4) · 55:54
+- [Tips For Scaling Up A Company on Roblox \| RDC 2021](https://www.youtube.com/watch?v=TLRakuu4vd0) · 15:58
+- [Roblox Panel \| RDC 2021](https://www.youtube.com/watch?v=LCDJPaMylV0) · 35:50
+- [Game Jam Presentations and Awards Ceremony \| RDC 2021](https://www.youtube.com/watch?v=JtU0eYYwMOc) · 1:00:56
+- [Developer Panel \| RDC 2021](https://www.youtube.com/watch?v=D8scEdjtqf0) · 32:39
+- [Creating Opportunities to Connect \| RDC 2021](https://www.youtube.com/watch?v=-LsnvpHLNhw) · 12:17
+- [Live Ops with the Notorious Creators of Jailbreak \| RDC 2021](https://www.youtube.com/watch?v=bKvOPfp3oX0) · 20:47
+- [RDC 2021 Sizzle](https://www.youtube.com/watch?v=a63iradAeJE) · 2:58
+- [Tailoring Dynamic Content: Localization and Suitability \| RDC 2021](https://www.youtube.com/watch?v=ZhtTkuaSyVs) · 23:54
+- [Unlock Your Productivity with Roblox's Open Cloud \| RDC 2021](https://www.youtube.com/watch?v=Qkgxw6HoJ4M) · 22:05
+- [Driving Discovery on Roblox \| RDC 2021](https://www.youtube.com/watch?v=DHvfEB8myyU) · 30:16
+- [Tools & Resources for Collaboration \| RDC 2021](https://www.youtube.com/watch?v=0HlqqX29sRE) · 23:42
+- [Finding the Fun with Jandel and Foryxe](https://www.youtube.com/watch?v=rVr0IyfYkPg) · 1:08:20
+- [Writing Quests, Achievements & Dailies with BreakfastCandy](https://www.youtube.com/watch?v=iWSZJSE2NEc) · 38:59
+- [Designing Quests, Achievements & Dailies with BreakfastCandy](https://www.youtube.com/watch?v=1stxDQeHhr8) · 23:36
+- [Introduction to Quests, Achievements & Dailies with BreakfastCandy](https://www.youtube.com/watch?v=d4g30UupgKw) · 36:35
+- [Roleplay Design and Worldbuilding with Myzta](https://www.youtube.com/watch?v=UlKAoiFLgUo) · 1:27:37
+- [Designing Season Passes with Dspav and BreakfastCandy](https://www.youtube.com/watch?v=k2gbQI-ggB4) · 2:02:47
+- [UI/UX Design with GodzGalaxy, theloudscream & Repotted](https://www.youtube.com/watch?v=AG-3o_GdqKI) · 1:31:49
+- [Content Updates for Live Games](https://www.youtube.com/watch?v=kQIyqMdh7Os) · 58:45
+- [Narrative and Game Design with MiniToon](https://www.youtube.com/watch?v=dBlP8NdJQM0) · 1:23:37
+- [Supporting Game Expansions with Dspav](https://www.youtube.com/watch?v=4-vZkSrGAxI) · 44:22
+- [Balancing Game Expansions with Dspav](https://www.youtube.com/watch?v=pSjFYDEgRxs) · 37:03
+- [Producing Game Expansions with Dspav](https://www.youtube.com/watch?v=HKLRLhHHHVc) · 30:38
+- [What are Game Expansions? with Dspav](https://www.youtube.com/watch?v=UL4QaSbfyC4) · 42:12
+- [Designing Game Expansions with AbstractAlex, Usering & ImprobableAI](https://www.youtube.com/watch?v=Gv5OVVyWM10) · 1:23:05

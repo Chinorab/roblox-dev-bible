@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';object-src 'none'">
+<title>Roblox Dev Bible · Atelier hors ligne</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#171915;background:#f6f5f0;font:16px/1.53 Arial,system-ui,sans-serif;--red:#be3d14;--line:#d5d6ce}main{max-width:1190px;padding:0 32px;margin:auto}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:21px 0}header b{font-size:20px;letter-spacing:-.9px}header b:before{content:"";display:inline-block;background:var(--red);width:15px;height:15px;margin-right:10px;transform:rotate(12deg)}small,.mono,header span{font:600 11px/1.4 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:1.2px;color:#686a61}h1{font-size:clamp(34px,5vw,58px);letter-spacing:-.055em;line-height:1.06;margin:32px 0 20px}h1 em{font-style:normal;color:var(--red)}button,input,select{font:inherit;color:inherit}input{width:100%;border:1px solid #abaea6;background:white;padding:17px 18px;font-size:17px;border-radius:8px}button{border:none;cursor:pointer;background:transparent;padding:0}button:hover,a:hover{color:var(--red);text-decoration:underline}button:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #da5818;outline-offset:2px}.quick{display:flex;gap:7px;flex-wrap:wrap;margin:13px 0 28px}.quick button{font-size:13px;border:1px solid var(--line);border-radius:20px;padding:5px 13px}nav{display:flex;flex-wrap:wrap;gap:5px;align-items:center;padding-bottom:12px;border-bottom:1px solid var(--line)}nav button{padding:9px 14px;border-radius:6px;font-size:14px;font-weight:bold}nav button[aria-pressed=true]{color:white;background:#20251e}#count{margin-left:auto;font-size:12px}section{display:grid;grid-template-columns: minmax(270px,34%) minmax(0,1fr);gap:38px;margin:20px 0 36px}#list{max-height:70vh;overflow-y:auto;padding:3px;scrollbar-width:thin}#list button{display:block;width:100%;padding:14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px;font-weight:600;line-height:1.3}#list button small{display:block;margin-bottom:5px;color:var(--red);letter-spacing:.6px}#list button[aria-current=true]{border-left:4px solid var(--red);background:#f8e6d9}article{min-width:0;overflow-wrap:anywhere;padding:16px 0}h2{font-size:clamp(26px,3vw,36px);letter-spacing:-.04em;line-height:1.12;margin:9px 0 18px}h3{margin:25px 0 10px;font-size:19px;letter-spacing:-.5px}p{margin:12px 0}a{color:#943411;text-underline-offset:3px}article a{display:inline-block;margin:4px 14px 5px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1f2724;color:#edf7ef;padding:18px;border-radius:9px;font:14px/1.5 monospace}blockquote{margin:12px 0;font:italic 20px/1.45 Georgia,serif}article button{padding:9px 14px;border:1px solid #747a72;border-radius:6px;font-size:14px;margin:8px 8px 8px 0}aside{font-size:13px;color:#5a6259;border-top:1px solid var(--line);padding:16px 0 28px}details{margin-top:16px}summary{cursor:pointer;color:var(--red);font-weight:bold}strong{color:#8e3915}
+@media(max-width:730px){main{padding:0 17px}header span{font-size:9px}header b{font-size:17px}section{display:block;margin:10px 0}#list{max-height:31vh}article{border-top:1px solid var(--line);margin-top:10px}nav button{padding:8px;font-size:13px}#count{width:100%;margin:7px 0 0}.quick{margin-bottom:18px}#list button{padding:10px}h1{margin-top:24px}input{font-size:16px}}
+</style>
+<main><header><b>Roblox Dev Bible</b><span>Atelier hors ligne</span></header>
+<h1>Que veux-tu <em>résoudre ?</em></h1>
+<input type="search" aria-label="Recherche" placeholder="Un symptôme, une API, un tutoriel…" id="query" autocomplete="off">
+<div class="quick" id="quick"></div><nav id="nav" aria-label="Filtrer les résultats"></nav><section><div id="list" aria-label="Résultats"></div><article id="detail"></article></section>
+<aside>Bibliothèque indépendante, sans affiliation à Roblox. Recherche locale, sans télémétrie. Les liens externes nécessitent Internet. Les ateliers sont des interprétations de passages sous-titrés, pas des transcriptions. Teste le code dans une copie de ton projet.</aside></main>
+<script>
+'use strict';
+const data=/*PAYLOAD*/null;
+if(!data){document.querySelector('main').textContent="Ouvre Explorer.html pour consulter la bibliothèque.";throw Error('Modèle non compilé')}
+const [skills,videos,docs]=data,$=id=>document.getElementById(id);
+function tag(p,t,s,cls){const u=document.createElement(t);u.textContent=s;if(cls)u.className=cls;p.append(u);return u}
+function link(p,s,url){if(!/^https:\/\/(www.youtube.com|create.roblox.com|github.com)\//.test(url))return;let a=tag(p,'a',s+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer'}
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const items=[],names={S:'Skills',T:'Ateliers',V:'Vidéos',D:'Guides',A:'API',C:'Cloud'};
+const extra={chemins:'mon bot tourne en rond bloque boucles navigation pathfinding pnj npc bots coinces cercles',pas:'sons naturels de marche bruit pas sol naturel footstep pas metal bois',camp:'monter une tente montage camping placement orientation grille',pont:'barriere traverse collisions mur invisible',menu:'menu interface chevauchement salon ecran ui responsive',manches:'victoire defaite gagnant ecran de fin',mix:'vent bruit fort volume effets sonores',entrees:'sensibilite manette souris tactile clavier commandes',pluie:'meteo averse gouttes toit',ik:'rig blender jambes pieds R15',profil:'fps lag ralentit rame saccades lent'};
+function add(g,id,title,s,body){items.push({g,id,title,body,h:norm(title+' '+id),s:norm(s)})}
+for(const [k,v] of Object.entries(skills))add('S',k,v[0],(extra[k]||'')+' '+v[1]+' '+v[2],v);
+for(const v of videos){let n=v.note;if(n)add('T',v.id,n.title,n.idea+' '+n.test+' '+n.api+' '+v.title,v);add('V',v.id,v.title,n?n.title+' '+n.api:'',v)}
+for(const d of docs)add(d[0]==='API'?'A':d[0]==='Guide'?'D':'C',d[4],d[1],d[3],d);
+const search=$('query'),panel=$('detail'),list=$('list'),nav=$('nav');
+let group='',limit=60,results=[],active;
+function select(item,el){
+ if(active)active.removeAttribute('aria-current');el.setAttribute('aria-current','true');active=el;panel.replaceChildren();
+ let {g,id,body:b,title}=item;
+ tag(panel,'small',g==='S'?'rbx-'+id:names[g]);tag(panel,'h2',title);
+ if(g==='S'){
+  for(let l of b[2].split('\n').slice(1)){
+   if(!l.trim())continue;
+   if(l.startsWith('## '))tag(panel,'h3',l.slice(3));
+   else if(l.startsWith('> '))tag(panel,'blockquote',l.slice(2));
+   else if(l.startsWith('- [')){let a=l.match(/\[(.*?)\]\((.*?)\)/);if(a&&a[2].startsWith('https:'))link(panel,a[2].includes('roblox.com/docs/')?a[2].split('/docs/')[1]:a[1],a[2])}
+   else tag(panel,l.startsWith('**')?'strong':'p',l.replaceAll('**','').replaceAll(String.fromCharCode(96),''))
+  }
+  for(const [f,s] of Object.entries(b[3])){let d=tag(panel,'details','');tag(d,'summary','Luau · '+f);let box=tag(d,'pre',s),btn=tag(d,'button','Copier le code');btn.onclick=async()=>{try{await navigator.clipboard.writeText(s);btn.textContent='Copié'}catch{let r=document.createRange();r.selectNodeContents(box);let sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='Sélectionné : Ctrl+C ou ⌘C'}}}
+  let l=videos.filter(v=>v.note?.skill===id);if(l.length)tag(panel,'h3','À essayer en vidéo');for(let v of l)jump('T',v.id,v.note.title)
+ }else if(g==='V'||g==='T'){
+  let url='https://www.youtube.com/watch?v='+b.id,n=b.note;
+  tag(panel,'small',b.duration+' · '+(n?'Passage analysé':'Référence indexée'));
+  if(n){tag(panel,'p',n.idea);tag(panel,'h3','Essai dans Studio');tag(panel,'p',n.test);jump('S',n.skill,'Skill · '+n.skill);tag(panel,'h3',b.title);link(panel,'Voir à '+Math.floor(n.t/60)+':'+String(n.t%60).padStart(2,'0'),url+'&t='+n.t+'s')}
+  link(panel,'Vidéo complète',url)
+ }else{
+  tag(panel,'p',b[4]);link(panel,'Lire la référence officielle',b[2]);if(b[3]){tag(panel,'h3',g==='A'?'Membres indexés':'Notions associées');tag(panel,'p',b[3].split(' ').join(' · '))}
+ }
+}
+function jump(g,id,s){let btn=tag(panel,'button',s);btn.onclick=()=>{group=g;search.value='';render(id)}}
+function render(want){
+ let q=norm(search.value),ws=q.split(' ').filter(x=>x.length>1&&!['mon','ma','des','sur','les','le','une','mes','qui','en','de','du','the','je','ne','est'].includes(x));
+ let a=items.filter(i=>!group||i.g===group).map(o=>{
+ let rank=0;if(q){if(norm(o.title)===q||norm(o.id)===q)rank+=200;if(o.h.includes(q))rank+=45;if(o.s.includes(q))rank+=25;
+ for(let w of ws){if(o.h.split(' ').includes(w))rank+=14;else if(o.s.split(' ').includes(w))rank+=5;else if(w.length>=4&&o.h.includes(w))rank+=6;else if(w.length>=4&&o.s.includes(w))rank+=2}
+ if(ws.length>=2&&!o.h.includes(q)&&!o.s.includes(q)&&ws.filter(w=>o.h.includes(w)||o.s.includes(w)).length<Math.ceil(ws.length*0.67))rank=0;if(rank&&o.g==='S')rank+=7;if(o.g==='S'&&extra[o.id]&&norm(extra[o.id]).includes(q))rank+=65}
+ return [o,rank]}).filter(x=>!q||x[1]).sort((a,b)=>b[1]-a[1]);
+ results=a.map(x=>x[0]);nav.replaceChildren();list.replaceChildren();panel.replaceChildren();
+ for(const [k,name]of Object.entries({'':'Tout',...names})){let e=tag(nav,'button',name);e.setAttribute('aria-pressed',String(group===k));e.onclick=()=>{group=k;render()}}
+ tag(nav,'span',results.length.toLocaleString('fr-FR')+' résultat'+(results.length===1?'':'s')).id='count';
+ if(want)results.sort((a,b)=>Number(b.id===want)-Number(a.id===want));let pos=0;
+ function page(){for(let o of results.slice(pos,pos+limit)){let b=tag(list,'button','');tag(b,'small',o.g==='S'?'rbx-'+o.id:names[o.g]);tag(b,'span',o.title);b.onclick=()=>select(o,b);if((!want&&pos===0)||want===o.id)select(o,b);pos++}
+ if(pos<results.length){let more=tag(list,'button','Afficher la suite ↓');more.onclick=()=>{more.remove();page()}}}
+ page();list.scrollTop=0;if(active&&want)active.scrollIntoView({block:'nearest'});
+ if(!results.length){tag(panel,'h3','Aucun résultat');tag(panel,'p','Essaie un terme plus court ou enlève le filtre. Les titres de la documentation sont en anglais.')}
+}
+for(let s of ['Mon bot tourne en rond','Bruits de pas','Monter une tente','RemoteEvent','MicroProfiler']){
+ let b=tag($('quick'),'button',s);b.onclick=()=>{group='';search.value=s;render()}}
+search.oninput=()=>render();render();
+</script></html>
